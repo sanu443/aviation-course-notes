@@ -1,0 +1,529 @@
+{
+ "slug": "com",
+ "folder": "AR-NCCOM-ATO",
+ "source": "AR-NCCOM-ATO/AR-NCCOM-ATO.md",
+ "title_ro": "Comunicații",
+ "title_en": "Communications (radiotelephony)",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    91
+   ],
+   "leaves": [
+    {
+     "file": "01-aeroclubul-romaniei.md",
+     "title": "AEROCLUBUL ROMÂNIEI",
+     "lines": [
+      1,
+      91
+     ],
+     "chars": 6795,
+     "figures": 1,
+     "headings": [
+      "AEROCLUBUL ROMÂNIEI",
+      "NOTE DE CURS",
+      "COMUNICAȚII",
+      "Lista de evidență a amendamentelor",
+      "Cuprins",
+      "Introducere"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "01-generalitati",
+   "number": 1,
+   "part": 1,
+   "title": "1. Generalități",
+   "lines": [
+    92,
+    470
+   ],
+   "leaves": [
+    {
+     "file": "01-1-generalitati.md",
+     "title": "1. Generalități",
+     "lines": [
+      92,
+      186
+     ],
+     "chars": 9749,
+     "figures": 0,
+     "headings": [
+      "1. Generalități",
+      "1.1 Definiții"
+     ]
+    },
+    {
+     "file": "02-1-generalitati-cont.md",
+     "title": "1. Generalități (cont.)",
+     "lines": [
+      187,
+      292
+     ],
+     "chars": 9427,
+     "figures": 0,
+     "headings": []
+    },
+    {
+     "file": "03-1-generalitati-cont.md",
+     "title": "1. Generalități (cont.)",
+     "lines": [
+      293,
+      385
+     ],
+     "chars": 9519,
+     "figures": 0,
+     "headings": []
+    },
+    {
+     "file": "04-1-generalitati-cont.md",
+     "title": "1. Generalități (cont.)",
+     "lines": [
+      386,
+      470
+     ],
+     "chars": 7794,
+     "figures": 0,
+     "headings": []
+    }
+   ]
+  },
+  {
+   "dir": "02-radiotelefonie-si-comunicatii",
+   "number": 2,
+   "part": 1,
+   "title": "2. Radiotelefonie și comunicații",
+   "lines": [
+    471,
+    1571
+   ],
+   "leaves": [
+    {
+     "file": "01-2-radiotelefonie-si-comunicatii.md",
+     "title": "2. Radiotelefonie și comunicații",
+     "lines": [
+      471,
+      636
+     ],
+     "chars": 11065,
+     "figures": 4,
+     "headings": [
+      "2. Radiotelefonie și comunicații",
+      "2.1 Echipamentul radio de la bordul aeronavei",
+      "Stația radio VHF-COM"
+     ]
+    },
+    {
+     "file": "02-selectarea-frecventelor.md",
+     "title": "Selectarea frecvențelor",
+     "lines": [
+      637,
+      760
+     ],
+     "chars": 8478,
+     "figures": 2,
+     "headings": [
+      "Selectarea frecvențelor",
+      "Schimbarea frecvenței în timpul zborului",
+      "Utilizarea stației VHF-COM"
+     ]
+    },
+    {
+     "file": "03-tehnica-transmiterii.md",
+     "title": "Tehnica transmiterii",
+     "lines": [
+      761,
+      807
+     ],
+     "chars": 4548,
+     "figures": 1,
+     "headings": [
+      "Tehnica transmiterii"
+     ]
+    },
+    {
+     "file": "04-2-2-frazeologie-standard.md",
+     "title": "2.2 Frazeologie standard",
+     "lines": [
+      808,
+      962
+     ],
+     "chars": 6421,
+     "figures": 0,
+     "headings": [
+      "2.2 Frazeologie standard",
+      "Transmiterea numerelor",
+      "Exemplu:",
+      "Frazeologie:",
+      "Phraseology:",
+      "Transmiterea timpului",
+      "Timpul European Central"
+     ]
+    },
+    {
+     "file": "05-2-3-proceduri-si-frazeologie-standard.md",
+     "title": "2.3 Proceduri și frazeologie standard",
+     "lines": [
+      963,
+      1015
+     ],
+     "chars": 9562,
+     "figures": 0,
+     "headings": [
+      "2.3 Proceduri și frazeologie standard"
+     ]
+    },
+    {
+     "file": "06-2-3-proceduri-si-frazeologie-standard-cont.md",
+     "title": "2.3 Proceduri și frazeologie standard (cont.)",
+     "lines": [
+      1016,
+      1076
+     ],
+     "chars": 9891,
+     "figures": 0,
+     "headings": []
+    },
+    {
+     "file": "07-2-3-proceduri-si-frazeologie-standard-cont.md",
+     "title": "2.3 Proceduri și frazeologie standard (cont.)",
+     "lines": [
+      1077,
+      1100
+     ],
+     "chars": 4618,
+     "figures": 0,
+     "headings": []
+    },
+    {
+     "file": "08-2-4-abrevieri-ats.md",
+     "title": "2.4 Abrevieri ATS",
+     "lines": [
+      1101,
+      1177
+     ],
+     "chars": 9505,
+     "figures": 0,
+     "headings": [
+      "2.4 Abrevieri ATS"
+     ]
+    },
+    {
+     "file": "09-2-5-coduri-q-folosite-in-radiocomunicatie.md",
+     "title": "2.5 Coduri Q folosite în radiocomunicație",
+     "lines": [
+      1178,
+      1260
+     ],
+     "chars": 11660,
+     "figures": 0,
+     "headings": [
+      "2.5 Coduri Q folosite în radiocomunicație"
+     ]
+    },
+    {
+     "file": "10-2-6-categorii-de-mesaje-in-ordinea-prioritatii.md",
+     "title": "2.6 Categorii de mesaje în ordinea priorității:",
+     "lines": [
+      1261,
+      1322
+     ],
+     "chars": 4278,
+     "figures": 0,
+     "headings": [
+      "2.6 Categorii de mesaje în ordinea priorității:",
+      "Descrierea formelor abreviate ale indicativului de apel al unei stații de aeronavă",
+      "Stabilirea condițiilor în care un indicativ de apel poate fi abreviat",
+      "Greșeli întâlnite frecvent în abrevierea unui indicativ"
+     ]
+    },
+    {
+     "file": "11-2-7-schimbarea-frecventelor-transferul-comunicat.md",
+     "title": "2.7 Schimbarea frecvențelor. Transferul comunicațiilor",
+     "lines": [
+      1323,
+      1423
+     ],
+     "chars": 7176,
+     "figures": 1,
+     "headings": [
+      "2.7 Schimbarea frecvențelor. Transferul comunicațiilor",
+      "2.8 Operarea pe aerodrom",
+      "Cele 5 puncte de raportare din cadrul unui zbor",
+      "2.9 Tipuri de aerodromuri",
+      "2.10 Tipuri de Unități ATS"
+     ]
+    },
+    {
+     "file": "12-2-11-planificarea-zborului.md",
+     "title": "2.11 Planificarea zborului",
+     "lines": [
+      1424,
+      1505
+     ],
+     "chars": 4643,
+     "figures": 0,
+     "headings": [
+      "2.11 Planificarea zborului",
+      "Procedura de confirmare a mesajelor",
+      "Exemplu:",
+      "Informare meteorologică",
+      "ATIS (Automatic Terminal Information Service)"
+     ]
+    },
+    {
+     "file": "13-2-12-exemplu-comunicatii-standard-in-zona-de-aer.md",
+     "title": "2.12 Exemplu comunicații standard în zona de aerodrom",
+     "lines": [
+      1506,
+      1571
+     ],
+     "chars": 2752,
+     "figures": 0,
+     "headings": [
+      "2.12 Exemplu comunicații standard în zona de aerodrom",
+      "Exemplu:",
+      "- Instrucțiunile și autorizarea de decolare",
+      "- Instrucțiunile și autorizarea de aterizare",
+      "- Instrucțiuni pentru ratare",
+      "- Instrucțiuni pentru eliberarea pistei"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "03-proceduri-radio-in-situatii-speciale",
+   "number": 3,
+   "part": 1,
+   "title": "3. Proceduri radio în situații speciale",
+   "lines": [
+    1572,
+    1981
+   ],
+   "leaves": [
+    {
+     "file": "01-3-proceduri-radio-in-situatii-speciale.md",
+     "title": "3. Proceduri radio în situații speciale",
+     "lines": [
+      1572,
+      1647
+     ],
+     "chars": 5946,
+     "figures": 1,
+     "headings": [
+      "3. Proceduri radio în situații speciale",
+      "3.1 Proceduri de urgență/pericol",
+      "Pilotează, navighează, comunică!",
+      "Descrierea situației speciale apărute",
+      "Frecvența de urgență 121.5 Mhz",
+      "3.2 Clasificarea situaților de urgență"
+     ]
+    },
+    {
+     "file": "02-3-3-mesaje-pericol-si-urgenta.md",
+     "title": "3.3 Mesaje pericol și urgență",
+     "lines": [
+      1648,
+      1754
+     ],
+     "chars": 6203,
+     "figures": 0,
+     "headings": [
+      "3.3 Mesaje pericol și urgență",
+      "Conținutul mesajului de pericol MAY-DAY",
+      "Exemplu de mesaj MAY-DAY:",
+      "Conținutul mesajului de urgență PAN-PAN",
+      "Prioritatea",
+      "PAN medical",
+      "Exemplu de mesaj PAN PAN",
+      "Proceduri de interceptare a mesajelor de urgență de către pilotul comandant:",
+      "Terminarea situației de pericol / urgență"
+     ]
+    },
+    {
+     "file": "03-3-4-proceduri-in-cazul-pierderii-legaturii-radio.md",
+     "title": "3.4 Proceduri în cazul pierderii legăturii radio",
+     "lines": [
+      1755,
+      1795
+     ],
+     "chars": 3270,
+     "figures": 0,
+     "headings": [
+      "3.4 Proceduri în cazul pierderii legăturii radio",
+      "Măsurile luate de organele de trafic",
+      "Măsurile luate de aeronava care a pierdut legătura radio"
+     ]
+    },
+    {
+     "file": "04-3-5-proceduri-pe-timpul-zborului-in-concordanta.md",
+     "title": "3.5 Proceduri pe timpul zborului în concordanță cu spațiul aerian survolat",
+     "lines": [
+      1796,
+      1823
+     ],
+     "chars": 2793,
+     "figures": 0,
+     "headings": [
+      "3.5 Proceduri pe timpul zborului în concordanță cu spațiul aerian survolat"
+     ]
+    },
+    {
+     "file": "05-3-6-semne-si-semnale-pentru-traficul-de-aerodrom.md",
+     "title": "3.6 Semne și semnale pentru traficul de aerodrom",
+     "lines": [
+      1824,
+      1905
+     ],
+     "chars": 10930,
+     "figures": 8,
+     "headings": [
+      "3.6 Semne și semnale pentru traficul de aerodrom",
+      "Răspunsurile aeronavei",
+      "a. Când aeronava este în zbor:",
+      "b. Când aeronava este la sol",
+      "Semnale de pericol",
+      "Semnale de urgență"
+     ]
+    },
+    {
+     "file": "06-semne-vizuale-dispuse-la-sol.md",
+     "title": "Semne vizuale dispuse la sol",
+     "lines": [
+      1906,
+      1923
+     ],
+     "chars": 10944,
+     "figures": 8,
+     "headings": [
+      "Semne vizuale dispuse la sol"
+     ]
+    },
+    {
+     "file": "07-semnale-utilizate-in-caz-de-interceptare.md",
+     "title": "Semnale utilizate în caz de interceptare",
+     "lines": [
+      1924,
+      1970
+     ],
+     "chars": 9726,
+     "figures": 0,
+     "headings": [
+      "Semnale utilizate în caz de interceptare"
+     ]
+    },
+    {
+     "file": "08-semnale-utilizate-in-caz-de-interceptare-cont.md",
+     "title": "Semnale utilizate în caz de interceptare (cont.)",
+     "lines": [
+      1971,
+      1981
+     ],
+     "chars": 8151,
+     "figures": 0,
+     "headings": []
+    }
+   ]
+  },
+  {
+   "dir": "04-principii-de-propagare-a-undelor-radio",
+   "number": 4,
+   "part": 1,
+   "title": "4. Principii de propagare a undelor radio",
+   "lines": [
+    1982,
+    2310
+   ],
+   "leaves": [
+    {
+     "file": "01-4-principii-de-propagare-a-undelor-radio.md",
+     "title": "4. Principii de propagare a undelor radio",
+     "lines": [
+      1982,
+      2014
+     ],
+     "chars": 2742,
+     "figures": 2,
+     "headings": [
+      "4. Principii de propagare a undelor radio"
+     ]
+    },
+    {
+     "file": "02-4-1-transmiterea-undelor.md",
+     "title": "4.1 Transmiterea undelor",
+     "lines": [
+      2015,
+      2144
+     ],
+     "chars": 8976,
+     "figures": 6,
+     "headings": [
+      "4.1 Transmiterea undelor"
+     ]
+    },
+    {
+     "file": "03-4-2-ecarturi-de-frecventa.md",
+     "title": "4.2 Ecarturi de frecvență",
+     "lines": [
+      2145,
+      2206
+     ],
+     "chars": 4183,
+     "figures": 2,
+     "headings": [
+      "4.2 Ecarturi de frecvență",
+      "Propagarea unelor radio pe distanțe mari"
+     ]
+    },
+    {
+     "file": "04-4-3-proprietatile-undelor-radio.md",
+     "title": "4.3 Proprietățile undelor radio",
+     "lines": [
+      2207,
+      2310
+     ],
+     "chars": 7018,
+     "figures": 4,
+     "headings": [
+      "4.3 Proprietățile undelor radio",
+      "Reflexia",
+      "Refracția",
+      "Atenuarea undelor radio",
+      "Căi de propagare ale undelor radio"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "05-bibliografie",
+   "number": 5,
+   "part": 1,
+   "title": "5. Bibliografie",
+   "lines": [
+    2311,
+    2315
+   ],
+   "leaves": [
+    {
+     "file": "01-5-bibliografie.md",
+     "title": "5. Bibliografie",
+     "lines": [
+      2311,
+      2315
+     ],
+     "chars": 158,
+     "figures": 0,
+     "headings": [
+      "5. Bibliografie"
+     ]
+    }
+   ]
+  }
+ ]
+}

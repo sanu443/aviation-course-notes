@@ -1,0 +1,57 @@
+🧭 Path: [KB](../../../INDEX.md) › [Navigație](../INDEX.md) › 6. Radarul
+
+# 6. Radarul
+
+> Sursă: `AR-NCN-ATO/AR-NCN-ATO.md` liniile 8660–9104
+
+**Summary:** Radarul: acronim și aplicații (ATC, radar aer/sol, radar meteo), de ce se folosesc frecvențe înalte, timp și distanță, raza de acțiune și formulele ei, radarul primar (PPI, dezavantaje, MTI), radarul secundar SSR și utilizarea transponderului în cabină (moduri, coduri 7700/7600, IDENT).
+
+## Key facts
+
+- Radar este acronim de la RAdio Detection And Ranging, dezvoltat înainte de al Doilea Război Mondial; în aviația civilă radarele de sol servesc la controlul, separația și navigația aeronavelor, iar cele de bord la navigație și detectarea vremii. → [01](01-6-radarul.md)
+- Aplicații radar în controlul traficului aerian: monitorizarea aeronavelor în zone de control și lângă aeroporturi și vectorizarea lor; controlul aeronavelor când ILS nu funcționează sau la apropieri instrumentale; informații meteo, de ex. nori orajoși. → [01](01-6-radarul.md)
+- Sisteme radar aer/sol: Radarul Secundar de Urmărire dă ATC callsign, altitudine, viteză, istoricul traiectului, destinația și tipul urgenței; DME dă pilotului distanța oblică precisă față de un transponder terestru; radarul Doppler (aerian, fără echipament de sol) dă indicația continuă a derivei și a vitezei față de sol. → [01](01-6-radarul.md)
+- Radarul de vreme descifrează distanța și direcția norilor, indică zonele cu cele mai intense precipitații și turbulențele aferente și calculează înălțimea norilor. → [01](01-6-radarul.md)
+- Radarele funcționează în banda VHF sau benzi superioare deoarece: frecvențele nu sunt afectate de factori externi; lungimile de undă scurte dau raze înguste, eficiente pentru direcții, și pulsuri mai scurte; obiectele reflectă mai eficient undele scurte (reflexia depinde de mărimea obiectului raportată la lungimea de undă). → [01](01-6-radarul.md)
+- Mijloace de radionavigație cu instrumente în cabină: NDB împreună cu ADF (afișat pe RBI = gisment radio GR, sau pe RMI), VOR și DME; RNAV (navigația pe rută) este combinația VOR și DME. → [01](01-6-radarul.md)
+- Radioul în aviație are două utilizări: comunicații voce aer-sol și navigație radio (ADF/NDB, VOR, ILS). → [01](01-6-radarul.md)
+- Reflectarea undelor radio: unele frecvențe se reflectă de pe suprafețe nu doar metalice, iar o parte a energiei se întoarce la punctul de emisie ca ecou; lemnul nu reflectă undele radio, ele trec prin el; detectarea undelor reflectate în punctul de emisie se numește radar. → [01](01-6-radarul.md)
+- Energia electromagnetică se deplasează cu viteza luminii, 300.000 km/s (aproape 8 circumferințe ale Pământului pe secundă); radarul convertește timpul dintre emisia pulsului și ecou în distanță, iar timpul măsurat se înjumătățește electronic, fiindcă distanța este parcursă de două ori (dus-întors). → [01](01-6-radarul.md)
+- Radarul folosește frecvențe UHF, deci propagarea e blocată de clădiri, relief înalt și curbura Pământului; apar umbre radar, iar obiectele din ele pot să nu fie detectate; cu cât avionul zboară mai sus, cu atât e detectat de la distanță mai mare. → [02](02-6-2-raza-de-actiune-a-unui-radar.md)
+- Raza maximă aproximativă de acoperire radar (NM) = rădăcina pătrată din (1,5 x înălțimea AGL în ft); cu antena ridicată: raza = rădăcina pătrată din (1,5 x înălțimea antenei) + rădăcina pătrată din (1,5 x înălțimea aeronavei); amplasarea antenei sus reduce umbrele și mărește acoperirea. → [02](02-6-2-raza-de-actiune-a-unui-radar.md)
+- Radarul primar (folosește energia radio reflectată) servește la supraveghere radar și la apropieri prin supraveghere radar (SRA, azimut și ghidare verticală la apropierea finală) și la radarul de apropiere de precizie (PAR, azimut foarte exact și ghidare pe panta de apropiere finală). → [02](02-6-2-raza-de-actiune-a-unui-radar.md)
+- Radarul primar de supraveghere dă controlorului o vedere de ansamblu; emite un fascicul rotit 360°, nu în toate direcțiile simultan, deci aeronava e detectată doar dacă fasciculul e îndreptat aproximativ spre ea; fasciculul prea sus poate rata avioane mici îndepărtate, prea jos poate rata avioane mari apropiate. → [03](03-6-3-radarul-de-supraveghere-primar.md)
+- Ecranul radar (indicator de poziție a planului, PPI) este de obicei un tub catodic (CRT) circular cu antena în centru și inele de distanță; antena poate fi departe de controlor (deal, turn); fasciculul de pe ecran se rotește odată cu antena, iar punctul rămâne vizibil câteva secunde și își pierde progresiv intensitatea, iar urmele arată direcția și viteza țintei. → [03](03-6-3-radarul-de-supraveghere-primar.md)
+- În zone cu trafic intens, responsabilitatea radar se împarte între controlori, cu ecrane și frecvențe separate, în două zone: Control de Apropiere (Approach) și Control de Zonă; pe ecran pot fi marcate spații aeriene controlate, aerodromuri, VOR, NDB, zone restricționate. → [03](03-6-3-radarul-de-supraveghere-primar.md)
+- Radarul primar nu cere echipament special în avion (avantaj), dar are dezavantaje: perturbații din cauza precipitațiilor și reliefului înalt, indicații inegale de la diferite aeronave și locuri invizibile. → [04](04-6-4-dezavantajele-radarului-primar.md)
+- Un radar foarte sensibil prinde și semnale de la relief și precipitații, ceea ce dă confuzii pe ecran (ground/weather clutter); în ploi torențiale radarul primar poate fi serios perturbat; indicatorul de mișcare a țintei (MTI) filtrează și lasă pe ecran doar țintele în mișcare. → [04](04-6-4-dezavantajele-radarului-primar.md)
+- Cu radar primar singur controlorul poate cere un viraj pentru identificare, de ex. „for identification turn left thirty degrees heading zero six zero”, apoi confirmă „identified” cu poziția (ex. „one two miles northwest of Bucharest”). → [04](04-6-4-dezavantajele-radarului-primar.md)
+- Radarul primar primește ecoul pulsului emis, iar radarul secundar (SSR) primește pulsuri emise de țintă ca urmare a unui puls de interogare; primarul dă direcția și distanța mai bine decât SSR, dar nu poate detecta aeronavele individual, ceea ce ATC cere mai ales în spațiu congestionat. → [05](05-6-5-radarul-de-supraveghere-secundar-ssr.md)
+- SSR cere aeronavei un emițător/receptor numit transponder: pilotul setează un cod din 4 cifre alocat de ATC, iar transponderul răspunde automat cu un impuls codificat când e interogat de stația de sol (interogator); emisiile sunt unidirecționale. → [05](05-6-5-radarul-de-supraveghere-secundar-ssr.md)
+- Avantajele SSR față de radarul primar: putere de transmisie mult mai mică pentru acoperire de până la 200-250 nm; nu depinde de suprafața aeronavei; afișează codul și callsign-ul, traseul, viteza, altitudinea și destinația; arată urgență, pierderea comunicațiilor radio sau deturnarea. → [05](05-6-5-radarul-de-supraveghere-secundar-ssr.md)
+- Transponderul se pune de obicei pe STANDBY în timpul rulajului, se introduce codul din 4 cifre și se trece pe ON înainte de decolare. → [06](06-6-6-folosirea-transponderului-in-cabina.md)
+- Selectorul de mod al transponderului: OFF (oprit); STANDBY (pregătit, poziția normală până la decolare); ON (transmite codul în Modul A, identificarea aeronavei, la putere normală); ALT (Modul C, raportează și altitudinea printr-un altimetru de decodare, dacă e instalat; fără el transmite oricum Modul A); TST (autotest cu autointerogare și lumină de confirmare). → [06](06-6-6-folosirea-transponderului-in-cabina.md)
+- La schimbarea codului squawk se evită trecerea prin coduri speciale (7700 urgență, 7600 pierderea comunicațiilor radio) cât timp transponderul e pe ON; se face prin trecerea pe STANDBY în timpul schimbării. → [06](06-6-6-folosirea-transponderului-in-cabina.md)
+- Butonul IDENT, apăsat la cererea controlorului „SQUAWK IDENT”, adaugă un impuls special la răspunsul transponderului și face să apară un semn special câteva secunde pe ecranul radar, pentru identificarea precisă a aeronavei. → [06](06-6-6-folosirea-transponderului-in-cabina.md)
+- Termenul squawk se folosește la transponder, urmat de obicei de ceva clar: „Squawk ident”, „Squawk code 4000”, „Squawk Mayday” (7700); unele transpondere au selector separat pentru Modul A și Modul C. → [06](06-6-6-folosirea-transponderului-in-cabina.md)
+
+## Leaves
+
+| File | Covers | Keywords (RO / EN) | Fig. |
+|---|---|---|---|
+| [01-6-radarul.md](01-6-radarul.md) | Radarul: acronim, aplicații (ATC, aer/sol, meteo), de ce frecvențe înalte, mijloace de radionavigație din cabină, reflectarea undelor și relația timp-distanță. | radar, RAdio Detection And Ranging, Doppler, radar meteo, VHF, UHF, ecou, viteza luminii, ADF, NDB, VOR, DME, RNAV, RBI, RMI | 1 |
+| [02-6-2-raza-de-actiune-a-unui-radar.md](02-6-2-raza-de-actiune-a-unui-radar.md) | Raza de acțiune a radarului: umbre radar, formulele razei de acoperire, radar primar SRA și PAR. | raza de acoperire, umbră radar, linia orizontului, radar primar, SRA, PAR, apropiere de precizie, curbura Pământului, UHF | 2 |
+| [03-6-3-radarul-de-supraveghere-primar.md](03-6-3-radarul-de-supraveghere-primar.md) | Radarul primar de supraveghere: fasciculul rotativ, ecranul PPI/CRT, urme, Approach și Zone control. | radar primar, PPI, CRT, plan position indicator, fascicul, antena, ecran radar, Approach Control, Zone Control, ținta | 3 |
+| [04-6-4-dezavantajele-radarului-primar.md](04-6-4-dezavantajele-radarului-primar.md) | Dezavantajele radarului primar: perturbații (clutter), MTI, identificare prin viraj. | clutter, ground clutter, weather clutter, MTI, moving target indicator, precipitații, identificare, viraj, locuri invizibile | 1 |
+| [05-6-5-radarul-de-supraveghere-secundar-ssr.md](05-6-5-radarul-de-supraveghere-secundar-ssr.md) | Radarul secundar SSR: diferența față de primar, transponder, cod din 4 cifre, avantaje. | SSR, radar secundar, secondary surveillance radar, transponder, interogator, cod 4 cifre, squawk, 200-250 nm, urgență | 2 |
+| [06-6-6-folosirea-transponderului-in-cabina.md](06-6-6-folosirea-transponderului-in-cabina.md) | Transponderul în cabină: moduri OFF/STANDBY/ON/ALT/TST, Modul A și C, selectarea codului, IDENT, squawk. | transponder, STANDBY, ALT, Mod A, Mod C, TST, IDENT, squawk, 7700, 7600, 4000, Mayday, cod | 2 |
+
+## Terms
+
+- **radar** (EN: radar; RAdio Detection And Ranging) — sistem care detectează obiecte prin ecoul undelor radio și măsoară distanța din timpul dus-întors → [01](01-6-radarul.md)
+- **umbră radar** (EN: radar shadow) — zonă în spatele clădirilor, reliefului sau curburii Pământului în care obiectele pot să nu fie detectate → [02](02-6-2-raza-de-actiune-a-unui-radar.md)
+- **indicator de poziție a planului** (EN: plan position indicator; PPI) — ecran radar circular cu antena în centru și inele de distanță → [03](03-6-3-radarul-de-supraveghere-primar.md)
+- **indicator de mișcare a țintei** (EN: moving target indicator; MTI) — filtru electronic care lasă pe ecran doar semnalele țintelor în mișcare → [04](04-6-4-dezavantajele-radarului-primar.md)
+- **radar de supraveghere secundar** (EN: secondary surveillance radar; SSR) — radar care primește răspunsul codificat al transponderului unei aeronave la un puls de interogare → [05](05-6-5-radarul-de-supraveghere-secundar-ssr.md)
+- **transponder** (EN: transponder) — emițător/receptor de bord care răspunde automat interogării SSR cu codul setat de pilot → [06](06-6-6-folosirea-transponderului-in-cabina.md)
+- **squawk** (EN: squawk) — termen pentru setarea unui cod sau a unei funcții a transponderului la cererea ATC → [06](06-6-6-folosirea-transponderului-in-cabina.md)

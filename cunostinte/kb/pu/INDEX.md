@@ -1,0 +1,24 @@
+🧭 Path: [KB](../../INDEX.md) › Performanțe umane
+
+# Performanțe umane — Human Performance
+
+> Sursă: `AR-NCPU-ATO Performanțe Umane - Ed.2 2024/AR-NCPU-ATO Performanțe Umane - Ed.md` · 12 capitole · 49 fișiere · [Figuri](FIGURES.md)
+
+Factori umani: hipoxie, oxigen, vedere, auz, dezorientare, igienă, procesarea informației, decizii, stres.
+
+Alege capitolul și deschide-i `INDEX.md`; deschide un fișier (leaf) doar dacă indexul nu e suficient. Scurtătură: `python tools/kb.py facts <adresă>`.
+
+| Adresă | Capitol | Conținut | Fișiere |
+|---|---|---|---|
+| `pu/00` | [Front matter: cuprins, amendamente, introducere](00-front-matter/INDEX.md) | Front matter of the Aeroclubul României (AR) course notes "Performanțe Umane" (Human Performance, AR-NCPU-ATO Ed.2 2024): ownership/copyright notice, empty amendment record table and the full table of contents. Use it to find which chapter covers a physiology (Part I) or psychology (Part II) topic. | 1 |
+| `pu/01` | [1. Concepte](01-concepte/INDEX.md) | Noțiuni de fiziologie pentru pilot: organismul și mediul, respirația și alimentația, factorul uman, sistemul nervos, atmosfera (straturi, compoziție, presiune, radiații, temperatură, zgomot, accelerație), ecuația continuității și legea Bernoulli, efectele altitudinii asupra respirației și circulației. | 3 |
+| `pu/02` | [2. Obținerea unui certificat medical](02-obtinerea-unui-certificat-medical/INDEX.md) | Certificatul medical al pilotului: cine trebuie să îl aibă, examinatorul medical (AME), clasele I, a II-a și a III-a, valabilitatea după vârstă, dizabilități, pierderea valabilității și afecțiunile care împiedică obținerea certificatului. | 1 |
+| `pu/03` | [3. Efectele presiunii parțiale](03-efectele-presiunii-partiale/INDEX.md) | Efectele presiunii parțiale și ale altitudinii asupra pilotului: urechea medie, hipoxia (cauze, simptome, 4 zone), prevenire cu oxigen, presurizare și decompresie, timp conștient util, monoxidul de carbon, hiperventilația, accelerațiile (g), hipertensiunea și hipotensiunea. | 5 |
+| `pu/04` | [4. Oxigenul](04-oxigenul/INDEX.md) | Oxigenul în zbor: rolul lui în metabolismul creierului (ATP), scăderea oxigenului util cu altitudinea și tabelul procentului de O2 necesar, reguli pentru oxigen suplimentar, lista PRICE, sistemele cu flux continuu și EDS (modurile N, D, F, R/M), hiperventilația la altitudine. | 1 |
+| `pu/05` | [5. Vederea](05-vederea/INDEX.md) | Fiziologia vederii și limitele ei în zbor: câmp vizual, acomodare, adaptare la întuneric, acuitate (6/6), pata oarbă, lumină strălucitoare și intermitentă, percepția adâncimii, scanarea cerului ziua și noaptea, iluzii optice (autokinezie, orizont fals, pistă în pantă, apropiere întunecată) și dezorientarea spațială. | 4 |
+| `pu/06` | [6. Auzul](06-auzul/INDEX.md) | Auzul și echilibrul: urechea externă, medie și internă, domeniul de frecvențe, decibeli, barotrauma la urcare și coborâre, zgomotul, pierderea auzului și protecția (căști), accelerația liniară și unghiulară, dezorientarea spațială și iluziile vestibulare în viraj, vertijul, reacția acută la stres. | 5 |
+| `pu/07` | [7. Afecțiuni de mișcare](07-afectiuni-de-miscare/INDEX.md) | Afecțiunile de mișcare: cum simte corpul mișcarea și echilibrul prin aparatul vestibular, răul de zbor (kinetoza), cauzele, cele trei faze de simptome, măsurile de prevenire înainte și în timpul zborului și ce face pilotul când se simte rău. | 1 |
+| `pu/08` | [8. Zborul, sănătatea și igiena](08-zborul-sanatatea-si-igiena/INDEX.md) | Igiena și sănătatea pilotului: control medical și obligația de a anunța boli, scufundări, alcool, droguri, medicamente, tutun, răceli, stomac, obezitate, oboseală, riscul la toxine și monoxid de carbon, barotraumă (sinusuri, dinți, gaze), dureri, leșin, somn și ritm circadian, boli care interzic zborul și grija față de pasageri. | 13 |
+| `pu/09` | [9. Procesul de informare](09-procesul-de-informare/INDEX.md) | Psihologia pilotului: procesul de informare, modelul de procesare, atenția și vigilența, percepția și iluziile perceptive, tipurile de memorie, eroarea umană și generarea ei, luarea deciziilor și evaluarea riscului, conștientizarea situației, comunicarea, personalitatea și modurile părinte-copil-adult, excitarea și curba … | 10 |
+| `pu/10` | [10. Stresul](10-stresul/INDEX.md) | Stresul pilotului: cauze și definiție (eustress, distress, acut, cronic), reacțiile la stres (alarmă, rezistență, epuizare, anxietate), efectele psihologice și fizice (omisiune, eroare, queuing, filtrare, regresie, scăpare), cum se gestionează stresul și oboseala, concluzia manualului. | 4 |
+| `pu/11` | [11. BIBLIOGRAFIE](11-bibliografie/INDEX.md) | Bibliografia cursului de performanțe umane: Performanțe umane (Aeroclubul României, 2015) și Pooley's Air Pilot's Manual, capitolul Human Performance & Operational Procedures. | 1 |

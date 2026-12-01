@@ -1,0 +1,393 @@
+{
+ "slug": "po",
+ "folder": "AR-NCPO-ATO-A Proceduri Operaționale - Ed.2 2024",
+ "source": "AR-NCPO-ATO-A Proceduri Operaționale - Ed.2 2024/AR-NCPO-ATO-A Proceduri Operaționale - Ed.md",
+ "title_ro": "Proceduri operaționale",
+ "title_en": "Operational Procedures",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    78
+   ],
+   "leaves": [
+    {
+     "file": "01-aeroclubul-romaniei.md",
+     "title": "AEROCLUBUL ROMÂNIEI",
+     "lines": [
+      1,
+      78
+     ],
+     "chars": 5359,
+     "figures": 1,
+     "headings": [
+      "AEROCLUBUL ROMÂNIEI",
+      "NOTE DE CURS",
+      "PROCEDURI OPERAȚIONALE",
+      "AVION",
+      "SPAȚIU LĂSAT INTENȚIONAT LIBER",
+      "Listă evidență amendamente",
+      "CUPRINS",
+      "SPAȚIU LĂSAT INTENȚIONAT LIBER"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "01-generalitati",
+   "number": 1,
+   "part": 1,
+   "title": "1. Generalități",
+   "lines": [
+    79,
+    195
+   ],
+   "leaves": [
+    {
+     "file": "01-1-generalitati.md",
+     "title": "1. Generalități",
+     "lines": [
+      79,
+      195
+     ],
+     "chars": 9585,
+     "figures": 0,
+     "headings": [
+      "1. Generalități",
+      "1.1 Definiții",
+      "1.2. Aplicabilitate"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "02-proceduri-operationale-speciale",
+   "number": 2,
+   "part": 1,
+   "title": "2. Proceduri operaționale speciale",
+   "lines": [
+    196,
+    274
+   ],
+   "leaves": [
+    {
+     "file": "01-2-proceduri-operationale-speciale.md",
+     "title": "2. Proceduri operaționale speciale",
+     "lines": [
+      196,
+      274
+     ],
+     "chars": 5303,
+     "figures": 1,
+     "headings": [
+      "2. Proceduri operaționale speciale",
+      "2.1. MEL",
+      "2.2. Manualul de zbor al aeronavei",
+      "2.3. Degivrare și protecția la givraj",
+      "2.4. Impactul cu păsări",
+      "2.5. Responsabilitatea pilotului commandant"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "03-foc-sau-fum",
+   "number": 3,
+   "part": 1,
+   "title": "3. Foc sau fum",
+   "lines": [
+    275,
+    402
+   ],
+   "leaves": [
+    {
+     "file": "01-3-foc-sau-fum.md",
+     "title": "3. Foc sau fum",
+     "lines": [
+      275,
+      402
+     ],
+     "chars": 10312,
+     "figures": 1,
+     "headings": [
+      "3. Foc sau fum",
+      "3.1. Stingerea incendiilor",
+      "Extinctoare",
+      "Extinctoare cu BCF (Halon), colorate în verde",
+      "Extinctoare cu substanțe chimice uscate (colorate în albastru)",
+      "Extinctoare cu CO2 (colorate în negru)",
+      "Stingătoare cu apă (colorate în roșu)",
+      "Stingătoare cu spumă (colorate în roșu)",
+      "Utilizarea unui extinctor",
+      "3.2. Incendiu la carburator",
+      "3.3. Incendiu la motor",
+      "Incendiu la motor în zbor",
+      "3.4. Incendiu în cabină",
+      "3.5. Fum în cabină"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "04-prevenirea-si-reducerea-zgomotului",
+   "number": 4,
+   "part": 1,
+   "title": "4. Prevenirea și reducerea zgomotului",
+   "lines": [
+    403,
+    492
+   ],
+   "leaves": [
+    {
+     "file": "01-4-prevenirea-si-reducerea-zgomotului.md",
+     "title": "4. Prevenirea și reducerea zgomotului",
+     "lines": [
+      403,
+      492
+     ],
+     "chars": 3073,
+     "figures": 1,
+     "headings": [
+      "4. Prevenirea și reducerea zgomotului"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "05-incursiuni-neautorizate-la-pista",
+   "number": 5,
+   "part": 1,
+   "title": "5. Incursiuni neautorizate la pistă",
+   "lines": [
+    493,
+    582
+   ],
+   "leaves": [
+    {
+     "file": "01-5-incursiuni-neautorizate-la-pista.md",
+     "title": "5. Incursiuni neautorizate la pistă",
+     "lines": [
+      493,
+      582
+     ],
+     "chars": 7403,
+     "figures": 4,
+     "headings": [
+      "5. Incursiuni neautorizate la pistă",
+      "Cauze ale incursiunilor pe pistă",
+      "Confuzia pistelor",
+      "Factorii care cauzeaza confuzia pistelor:",
+      "Rulajul",
+      "Poziția de așteptare la pistă (Runway holding position)"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "06-marcaje-si-semnale",
+   "number": 6,
+   "part": 1,
+   "title": "6. Marcaje si semnale",
+   "lines": [
+    583,
+    698
+   ],
+   "leaves": [
+    {
+     "file": "01-6-marcaje-si-semnale.md",
+     "title": "6. Marcaje si semnale",
+     "lines": [
+      583,
+      698
+     ],
+     "chars": 7926,
+     "figures": 12,
+     "headings": [
+      "6. Marcaje si semnale",
+      "Lumini de semnalizare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "07-microrafale-microburst-si-curentii-de-fo",
+   "number": 7,
+   "part": 1,
+   "title": "7. Microrafale (Microburst) și curenții de forfecare",
+   "lines": [
+    699,
+    754
+   ],
+   "leaves": [
+    {
+     "file": "01-7-microrafale-microburst-si-curentii-de-forfecar.md",
+     "title": "7. Microrafale (Microburst) și curenții de forfecare",
+     "lines": [
+      699,
+      754
+     ],
+     "chars": 5264,
+     "figures": 1,
+     "headings": [
+      "7. Microrafale (Microburst) și curenții de forfecare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "08-turbulenta-de-siaj",
+   "number": 8,
+   "part": 1,
+   "title": "8. Turbulența de siaj",
+   "lines": [
+    755,
+    881
+   ],
+   "leaves": [
+    {
+     "file": "01-8-turbulenta-de-siaj.md",
+     "title": "8. Turbulența de siaj",
+     "lines": [
+      755,
+      881
+     ],
+     "chars": 8543,
+     "figures": 4,
+     "headings": [
+      "8. Turbulența de siaj",
+      "8.1. Cauze",
+      "8.2. Caracteristici",
+      "8.3. Deplasarea și evitarea turbulenței de siaj",
+      "Deplasarea turbulenței de siaj",
+      "Evitarea turbulenței de siaj",
+      "8.4. Recuperarea din turbulența de siaj",
+      "8.5. Separarea aeronavelor una față de cealaltă, în funcție de categorie"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "09-aterizarea-de-urgenta-si-aterizarea-prev",
+   "number": 9,
+   "part": 1,
+   "title": "9. Aterizarea de urgență și aterizarea preventivă",
+   "lines": [
+    882,
+    956
+   ],
+   "leaves": [
+    {
+     "file": "01-9-aterizarea-de-urgenta-si-aterizarea-preventiva.md",
+     "title": "9. Aterizarea de urgență și aterizarea preventivă",
+     "lines": [
+      882,
+      956
+     ],
+     "chars": 4744,
+     "figures": 0,
+     "headings": [
+      "9. Aterizarea de urgență și aterizarea preventivă",
+      "9.1. Definiții",
+      "9.2. Cauze",
+      "Aterizarea de urgență planificată",
+      "Aterizarea de urgență neplanificată",
+      "9.3. Acțiuni luate după ce aeronava s-a oprit și evacuarea",
+      "9.4. Informarea pasagerilor",
+      "Înainte de zbor",
+      "Informarea pasagerilor în timpul urgenței"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "10-proceduri-privind-utilizarea-echipamentu",
+   "number": 10,
+   "part": 1,
+   "title": "10. Proceduri privind utilizarea echipamentului de salvare și oxigen",
+   "lines": [
+    957,
+    1054
+   ],
+   "leaves": [
+    {
+     "file": "01-10-proceduri-privind-utilizarea-echipamentului-d.md",
+     "title": "10. Proceduri privind utilizarea echipamentului de salvare și oxigen",
+     "lines": [
+      957,
+      1054
+     ],
+     "chars": 9390,
+     "figures": 3,
+     "headings": [
+      "10. Proceduri privind utilizarea echipamentului de salvare și oxigen",
+      "Verificarea echipamentului de urgență înainte de zbor",
+      "Vestele de salvare",
+      "Bărcile de salvare",
+      "Echipamentul cu oxigen"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "11-contaminarea-pistelor",
+   "number": 11,
+   "part": 1,
+   "title": "11. Contaminarea pistelor",
+   "lines": [
+    1055,
+    1173
+   ],
+   "leaves": [
+    {
+     "file": "01-11-contaminarea-pistelor.md",
+     "title": "11. Contaminarea pistelor",
+     "lines": [
+      1055,
+      1173
+     ],
+     "chars": 9699,
+     "figures": 0,
+     "headings": [
+      "11. Contaminarea pistelor",
+      "11.1. Definiții",
+      "11.2. Contaminații",
+      "11.3. Coeficientului de frânare pe suprafețele de mișcare",
+      "Natura contaminării pistei",
+      "Gradul de contaminare",
+      "Grosimea depunerii",
+      "Coeficientul de frânare/ Acțiunea de frânare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "12-bibliografie",
+   "number": 12,
+   "part": 1,
+   "title": "12. Bibliografie",
+   "lines": [
+    1174,
+    1178
+   ],
+   "leaves": [
+    {
+     "file": "01-12-bibliografie.md",
+     "title": "12. Bibliografie",
+     "lines": [
+      1174,
+      1178
+     ],
+     "chars": 148,
+     "figures": 0,
+     "headings": [
+      "12. Bibliografie"
+     ]
+    }
+   ]
+  }
+ ]
+}

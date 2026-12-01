@@ -1,0 +1,1451 @@
+{
+ "slug": "nav",
+ "folder": "AR-NCN-ATO",
+ "source": "AR-NCN-ATO/AR-NCN-ATO.md",
+ "title_ro": "Navigație",
+ "title_en": "Navigation (VFR + radio navigation)",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    178
+   ],
+   "leaves": [
+    {
+     "file": "01-aeroclubul-romaniei.md",
+     "title": "AEROCLUBUL ROMÂNIEI",
+     "lines": [
+      1,
+      106
+     ],
+     "chars": 10805,
+     "figures": 1,
+     "headings": [
+      "AEROCLUBUL ROMÂNIEI",
+      "NOTE DE CURS",
+      "NAVIGAȚIE",
+      "Lista de evidență a amendamentelor",
+      "CUPRINS"
+     ]
+    },
+    {
+     "file": "02-aeroclubul-romaniei-cont.md",
+     "title": "AEROCLUBUL ROMÂNIEI (cont.)",
+     "lines": [
+      107,
+      178
+     ],
+     "chars": 7244,
+     "figures": 0,
+     "headings": []
+    }
+   ]
+  },
+  {
+   "dir": "p1-01-elemente-de-baza-ale-navigatiei-aeriene",
+   "number": 1,
+   "part": 1,
+   "title": "1. Elemente de bază ale navigației aeriene",
+   "lines": [
+    179,
+    626
+   ],
+   "leaves": [
+    {
+     "file": "01-1-elemente-de-baza-ale-navigatiei-aeriene.md",
+     "title": "1. Elemente de bază ale navigației aeriene",
+     "lines": [
+      179,
+      240
+     ],
+     "chars": 4669,
+     "figures": 2,
+     "headings": [
+      "PARTEA 1. NAVIGAȚIA EFECTUATĂ LA VEDERE",
+      "1. Elemente de bază ale navigației aeriene",
+      "1.1 Considerente generale",
+      "1.2. Axe și poli"
+     ]
+    },
+    {
+     "file": "02-1-3-miscarea-aparenta-si-sezoniera-a-soarelui.md",
+     "title": "1.3. Mișcarea aparentă și sezonieră a Soarelui",
+     "lines": [
+      241,
+      298
+     ],
+     "chars": 2828,
+     "figures": 2,
+     "headings": [
+      "1.3. Mișcarea aparentă și sezonieră a Soarelui"
+     ]
+    },
+    {
+     "file": "03-1-4-cercuri-mari-cercuri-mici-si-linii-ortodromi.md",
+     "title": "1.4. Cercuri mari, cercuri mici și linii ortodromice",
+     "lines": [
+      299,
+      368
+     ],
+     "chars": 4538,
+     "figures": 3,
+     "headings": [
+      "1.4. Cercuri mari, cercuri mici și linii ortodromice"
+     ]
+    },
+    {
+     "file": "04-1-5-meridiane-de-longitudine.md",
+     "title": "1.5. Meridiane de longitudine",
+     "lines": [
+      369,
+      488
+     ],
+     "chars": 5774,
+     "figures": 3,
+     "headings": [
+      "1.5. Meridiane de longitudine",
+      "1.6. Paralele de latitudine"
+     ]
+    },
+    {
+     "file": "05-1-7-utilizarea-coordonatelor-de-latitudine-si-lo.md",
+     "title": "1.7. Utilizarea coordonatelor de latitudine și longitudine pentru localizarea unei anumite poziții",
+     "lines": [
+      489,
+      546
+     ],
+     "chars": 3205,
+     "figures": 2,
+     "headings": [
+      "1.7. Utilizarea coordonatelor de latitudine și longitudine pentru localizarea unei anumite poziții"
+     ]
+    },
+    {
+     "file": "06-1-8-unghiuri.md",
+     "title": "1.8. Unghiuri",
+     "lines": [
+      547,
+      626
+     ],
+     "chars": 4643,
+     "figures": 4,
+     "headings": [
+      "1.8. Unghiuri",
+      "1.9. Emisferele Pământului"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-02-timpul-si-conversia-timpului",
+   "number": 2,
+   "part": 1,
+   "title": "2. Timpul și conversia timpului",
+   "lines": [
+    627,
+    1133
+   ],
+   "leaves": [
+    {
+     "file": "01-2-timpul-si-conversia-timpului.md",
+     "title": "2. Timpul și conversia timpului",
+     "lines": [
+      627,
+      736
+     ],
+     "chars": 7272,
+     "figures": 1,
+     "headings": [
+      "2. Timpul și conversia timpului",
+      "2.1. Timpul aparent",
+      "2.2 Ora medie locală, LMT (Local Mean Time)",
+      "2.3 Ora locală (LT)",
+      "2.4 Ora universală coordonată (UTC)",
+      "2.5 Fusele orare"
+     ]
+    },
+    {
+     "file": "02-2-6-linia-de-schimbare-a-datei.md",
+     "title": "2.6 Linia de schimbare a datei",
+     "lines": [
+      737,
+      928
+     ],
+     "chars": 11773,
+     "figures": 4,
+     "headings": [
+      "2.6 Linia de schimbare a datei",
+      "2.7 Ore standard sau ore locale",
+      "2.8 Măsurarea și exprimarea timpului",
+      "Grupul de 6 cifre: DATA / TIMP (ZZHHMM)",
+      "Grupul de 8 cifre: DATA / TIMP (LLZZHHMM)",
+      "2.9 Relația dintre longitudine și timp",
+      "2.10 Transformări din timp în arc",
+      "2.11 Transformări din arc în timp",
+      "2.12 Lumina provenită de la Soare"
+     ]
+    },
+    {
+     "file": "03-2-13-rasaritul-si-apusul.md",
+     "title": "2.13 Răsăritul și apusul",
+     "lines": [
+      929,
+      1079
+     ],
+     "chars": 8426,
+     "figures": 6,
+     "headings": [
+      "2.13 Răsăritul și apusul",
+      "2.14 Ora apusului și răsăritului"
+     ]
+    },
+    {
+     "file": "04-2-15-efectul-latitudinii-asupra-rasaritului-si-a.md",
+     "title": "2.15 Efectul latitudinii asupra răsăritului și apusului",
+     "lines": [
+      1080,
+      1133
+     ],
+     "chars": 6961,
+     "figures": 0,
+     "headings": [
+      "2.15 Efectul latitudinii asupra răsăritului și apusului",
+      "2.16 Efectul longitudinii asupra răsăritului și apusului",
+      "2.17 Ora de vară"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-03-distante-unitati-de-masura-si-conversie",
+   "number": 3,
+   "part": 1,
+   "title": "3. Distanțe. Unități de măsură și conversie: mile nautice, mile statuare, kilometri, metri și picioare (ft)",
+   "lines": [
+    1134,
+    1194
+   ],
+   "leaves": [
+    {
+     "file": "01-3-distante-unitati-de-masura-si-conversie-mile-n.md",
+     "title": "3. Distanțe. Unități de măsură și conversie: mile nautice, mile statuare, kilometri, metri și picioare (ft)",
+     "lines": [
+      1134,
+      1194
+     ],
+     "chars": 3144,
+     "figures": 1,
+     "headings": [
+      "3. Distanțe. Unități de măsură și conversie: mile nautice, mile statuare, kilometri, metri și picioare (ft)"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-04-directii-magnetism-si-busola-magnetica",
+   "number": 4,
+   "part": 1,
+   "title": "4. Direcții. Magnetism și busola magnetică",
+   "lines": [
+    1195,
+    1726
+   ],
+   "leaves": [
+    {
+     "file": "01-4-directii-magnetism-si-busola-magnetica.md",
+     "title": "4. Direcții. Magnetism și busola magnetică",
+     "lines": [
+      1195,
+      1388
+     ],
+     "chars": 12365,
+     "figures": 7,
+     "headings": [
+      "4. Direcții. Magnetism și busola magnetică",
+      "4.1 Generalități",
+      "4.2 Nordul adevărat",
+      "4.3 Câmpul magnetic al Pământului",
+      "4.4 Nordul magnetic al Pământului, declinația magnetică"
+     ]
+    },
+    {
+     "file": "02-4-5-componentele-verticala-si-orizontala-ale-cam.md",
+     "title": "4.5 Componentele verticală și orizontală ale câmpului magnetic",
+     "lines": [
+      1389,
+      1464
+     ],
+     "chars": 6898,
+     "figures": 4,
+     "headings": [
+      "4.5 Componentele verticală și orizontală ale câmpului magnetic",
+      "4.6 Busola magnetică"
+     ]
+    },
+    {
+     "file": "03-4-7-nordul-compas-deviatia-compas.md",
+     "title": "4.7 Nordul compas. Deviația compas",
+     "lines": [
+      1465,
+      1563
+     ],
+     "chars": 8447,
+     "figures": 4,
+     "headings": [
+      "4.7 Nordul compas. Deviația compas",
+      "4.8 Influențele magnetice ale structurii aeronavei",
+      "4.9 Evitarea influențelor magnetice la busolă"
+     ]
+    },
+    {
+     "file": "04-4-10-erori-cauzate-de-viraje.md",
+     "title": "4.10 Erori cauzate de viraje",
+     "lines": [
+      1564,
+      1623
+     ],
+     "chars": 3788,
+     "figures": 2,
+     "headings": [
+      "4.10 Erori cauzate de viraje"
+     ]
+    },
+    {
+     "file": "05-4-11-erori-cauzate-de-acceleratii.md",
+     "title": "4.11 Erori cauzate de accelerații",
+     "lines": [
+      1624,
+      1726
+     ],
+     "chars": 5522,
+     "figures": 2,
+     "headings": [
+      "4.11 Erori cauzate de accelerații"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-05-harti",
+   "number": 5,
+   "part": 1,
+   "title": "5. Hărți",
+   "lines": [
+    1727,
+    1957
+   ],
+   "leaves": [
+    {
+     "file": "01-5-harti.md",
+     "title": "5. Hărți",
+     "lines": [
+      1727,
+      1850
+     ],
+     "chars": 8274,
+     "figures": 2,
+     "headings": [
+      "5. Hărți",
+      "5.1 Proprietăți generale și diferite tipuri de proiecții"
+     ]
+    },
+    {
+     "file": "02-5-2-proiectia-mercator.md",
+     "title": "5.2 Proiecția Mercator",
+     "lines": [
+      1851,
+      1900
+     ],
+     "chars": 4075,
+     "figures": 2,
+     "headings": [
+      "5.2 Proiecția Mercator"
+     ]
+    },
+    {
+     "file": "03-5-3-proiectia-conica-conforma-lambert.md",
+     "title": "5.3 Proiecția conică conformă Lambert",
+     "lines": [
+      1901,
+      1957
+     ],
+     "chars": 4731,
+     "figures": 2,
+     "headings": [
+      "5.3 Proiecția conică conformă Lambert"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-06-harti-de-navigatie-vfr",
+   "number": 6,
+   "part": 1,
+   "title": "6. Hărți de navigație VFR",
+   "lines": [
+    1958,
+    2774
+   ],
+   "leaves": [
+    {
+     "file": "01-6-harti-de-navigatie-vfr.md",
+     "title": "6. Hărți de navigație VFR",
+     "lines": [
+      1958,
+      2028
+     ],
+     "chars": 3152,
+     "figures": 2,
+     "headings": [
+      "6. Hărți de navigație VFR"
+     ]
+    },
+    {
+     "file": "02-6-1-masurarea-latitudinii-si-longitudinii.md",
+     "title": "6.1 Măsurarea latitudinii și longitudinii",
+     "lines": [
+      2029,
+      2091
+     ],
+     "chars": 3050,
+     "figures": 2,
+     "headings": [
+      "6.1 Măsurarea latitudinii și longitudinii",
+      "Determinarea latitudinii și longitudinii unui loc",
+      "Graficul unei poziții"
+     ]
+    },
+    {
+     "file": "03-6-2-analiza-hartilor.md",
+     "title": "6.2 Analiza hărților",
+     "lines": [
+      2092,
+      2368
+     ],
+     "chars": 9766,
+     "figures": 5,
+     "headings": [
+      "6.2 Analiza hărților"
+     ]
+    },
+    {
+     "file": "04-6-3-informatii-topografice.md",
+     "title": "6.3 Informații topografice",
+     "lines": [
+      2369,
+      2633
+     ],
+     "chars": 6717,
+     "figures": 2,
+     "headings": [
+      "6.3 Informații topografice"
+     ]
+    },
+    {
+     "file": "05-6-4-relieful.md",
+     "title": "6.4 Relieful",
+     "lines": [
+      2634,
+      2730
+     ],
+     "chars": 5161,
+     "figures": 2,
+     "headings": [
+      "6.4 Relieful"
+     ]
+    },
+    {
+     "file": "06-6-5-caracteristici-culturale.md",
+     "title": "6.5 Caracteristici culturale",
+     "lines": [
+      2731,
+      2774
+     ],
+     "chars": 3556,
+     "figures": 1,
+     "headings": [
+      "6.5 Caracteristici culturale",
+      "Caracteristici care pot suferi modificări",
+      "Caracteristici permanente"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-07-simboluri-folosite-in-hartile-de-aviatie",
+   "number": 7,
+   "part": 1,
+   "title": "7. Simboluri folosite în hărțile de aviație VFR",
+   "lines": [
+    2775,
+    3291
+   ],
+   "leaves": [
+    {
+     "file": "01-7-simboluri-folosite-in-hartile-de-aviatie-vfr.md",
+     "title": "7. Simboluri folosite în hărțile de aviație VFR",
+     "lines": [
+      2775,
+      2847
+     ],
+     "chars": 4710,
+     "figures": 2,
+     "headings": [
+      "7. Simboluri folosite în hărțile de aviație VFR",
+      "7.1. Simboluri folosite în aviație",
+      "AERODRME INFORMATION",
+      "NAVAID INFORMATION:",
+      "AIRSPACE INFORMATION:",
+      "WAYPOINTS:"
+     ]
+    },
+    {
+     "file": "02-obstacles.md",
+     "title": "OBSTACLES:",
+     "lines": [
+      2848,
+      3144
+     ],
+     "chars": 9987,
+     "figures": 7,
+     "headings": [
+      "OBSTACLES:",
+      "Drenaj și caracteristici hidrografice",
+      "Zone de risc pentru aviație",
+      "Zona de pericol (D = danger)",
+      "Zona interzisă (P = prohibited)",
+      "Zona restricționată (R = restricted)",
+      "Zone cu intensitate ridicată a transmisiilor radio",
+      "Informații despre magnetism pe harta 1:500.000"
+     ]
+    },
+    {
+     "file": "03-7-2-orientare-si-distanta.md",
+     "title": "7.2. Orientare și distanța",
+     "lines": [
+      3145,
+      3291
+     ],
+     "chars": 11272,
+     "figures": 4,
+     "headings": [
+      "7.2. Orientare și distanța",
+      "Măsurarea distanței pe hartă",
+      "Pregătirea la sol a zborului de deplasare",
+      "7.3 Strângerea hărților"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-08-principiile-navigatiei",
+   "number": 8,
+   "part": 1,
+   "title": "8. Principiile Navigației",
+   "lines": [
+    3292,
+    3842
+   ],
+   "leaves": [
+    {
+     "file": "01-8-principiile-navigatiei.md",
+     "title": "8. Principiile Navigației",
+     "lines": [
+      3292,
+      3409
+     ],
+     "chars": 11384,
+     "figures": 4,
+     "headings": [
+      "8. Principiile Navigației",
+      "8.1 IAS, CAS, EAS, TAS și GS (viteza indicată, viteza calibrată, viteza echivalentă, viteza adevărată și viteza față de sol)",
+      "Relația dintre TAS și IAS",
+      "Temperatura",
+      "Presiunea"
+     ]
+    },
+    {
+     "file": "02-ce-se-intampla-cand-urcam-cu-ias-constant.md",
+     "title": "Ce se întâmplă când urcăm cu IAS constant?",
+     "lines": [
+      3410,
+      3507
+     ],
+     "chars": 5219,
+     "figures": 2,
+     "headings": [
+      "Ce se întâmplă când urcăm cu IAS constant?"
+     ]
+    },
+    {
+     "file": "03-8-2-capul-adevarat-ca-si-capul-magnetic-cm-drumu.md",
+     "title": "8.2 Capul Adevărat (CA) și Capul Magnetic (CM); Drumul Adevărat (DA) și Drumul Magnetic (DM), Drumul Compas (DC)",
+     "lines": [
+      3508,
+      3617
+     ],
+     "chars": 4396,
+     "figures": 3,
+     "headings": [
+      "8.2 Capul Adevărat (CA) și Capul Magnetic (CM); Drumul Adevărat (DA) și Drumul Magnetic (DM), Drumul Compas (DC)",
+      "Drumul MAGNETIC și drumul ADEVĂRAT:"
+     ]
+    },
+    {
+     "file": "04-8-3-capul-compas-cc.md",
+     "title": "8.3 Capul compas (CC)",
+     "lines": [
+      3618,
+      3702
+     ],
+     "chars": 4116,
+     "figures": 2,
+     "headings": [
+      "8.3 Capul compas (CC)",
+      "8.4 Determinarea triunghiului vitezelor",
+      "8.5 Deriva, unghiul de derivă"
+     ]
+    },
+    {
+     "file": "05-8-6-utilizarea-tas-si-a-vitezei-vantului-pentru.md",
+     "title": "8.6 Utilizarea TAS și a vitezei vântului pentru determinarea drumului real",
+     "lines": [
+      3703,
+      3842
+     ],
+     "chars": 5819,
+     "figures": 2,
+     "headings": [
+      "8.6 Utilizarea TAS și a vitezei vântului pentru determinarea drumului real",
+      "Rezolvarea analitică a triunghiului de navigație al vitezelor",
+      "\\Formule de calcul",
+      "\\Relații de calcul între drumuri și capuri"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-09-calculatorul-de-navigatie",
+   "number": 9,
+   "part": 1,
+   "title": "9. Calculatorul de navigație",
+   "lines": [
+    3843,
+    5277
+   ],
+   "leaves": [
+    {
+     "file": "01-9-calculatorul-de-navigatie.md",
+     "title": "9. Calculatorul de navigație",
+     "lines": [
+      3843,
+      3913
+     ],
+     "chars": 2761,
+     "figures": 2,
+     "headings": [
+      "9. Calculatorul de navigație"
+     ]
+    },
+    {
+     "file": "02-9-1-reguli-de-utilizare-pentru-calculatorul-anal.md",
+     "title": "9.1 Reguli de utilizare pentru calculatorul analog",
+     "lines": [
+      3914,
+      3979
+     ],
+     "chars": 4812,
+     "figures": 5,
+     "headings": [
+      "9.1 Reguli de utilizare pentru calculatorul analog",
+      "Riglă scalară"
+     ]
+    },
+    {
+     "file": "03-rigla-logaritmica.md",
+     "title": "Riglă logaritmică",
+     "lines": [
+      3980,
+      4157
+     ],
+     "chars": 8878,
+     "figures": 10,
+     "headings": [
+      "Riglă logaritmică",
+      "Exemplul 1",
+      "Exemplul 2"
+     ]
+    },
+    {
+     "file": "04-9-2-rate-de-urcare-coborare-si-rapoarte.md",
+     "title": "9.2 Rate de urcare/coborâre și rapoarte",
+     "lines": [
+      4158,
+      4301
+     ],
+     "chars": 4874,
+     "figures": 3,
+     "headings": [
+      "9.2 Rate de urcare/coborâre și rapoarte"
+     ]
+    },
+    {
+     "file": "05-9-3-calculul-distantei-timpului-si-vitezei.md",
+     "title": "9.3 Calculul distanței, timpului și vitezei",
+     "lines": [
+      4302,
+      4730
+     ],
+     "chars": 7620,
+     "figures": 3,
+     "headings": [
+      "9.3 Calculul distanței, timpului și vitezei"
+     ]
+    },
+    {
+     "file": "06-9-4-calculul-consumului-de-combustibil.md",
+     "title": "9.4 Calculul consumului de combustibil",
+     "lines": [
+      4731,
+      4783
+     ],
+     "chars": 3961,
+     "figures": 2,
+     "headings": [
+      "9.4 Calculul consumului de combustibil"
+     ]
+    },
+    {
+     "file": "07-9-5-conversia-distantelor.md",
+     "title": "9.5 Conversia distanțelor",
+     "lines": [
+      4784,
+      4864
+     ],
+     "chars": 3763,
+     "figures": 3,
+     "headings": [
+      "9.5 Conversia distanțelor"
+     ]
+    },
+    {
+     "file": "08-9-6-calculul-tas.md",
+     "title": "9.6 Calculul TAS",
+     "lines": [
+      4865,
+      5023
+     ],
+     "chars": 8184,
+     "figures": 5,
+     "headings": [
+      "9.6 Calculul TAS"
+     ]
+    },
+    {
+     "file": "09-9-7-calculul-altitudinii-adevarate-cu-ajutorul-a.md",
+     "title": "9.7 Calculul altitudinii adevărate cu ajutorul altitudinii indicate și a temperaturii",
+     "lines": [
+      5024,
+      5081
+     ],
+     "chars": 3527,
+     "figures": 2,
+     "headings": [
+      "9.7 Calculul altitudinii adevărate cu ajutorul altitudinii indicate și a temperaturii"
+     ]
+    },
+    {
+     "file": "10-9-8-calculul-vitezei-vantului.md",
+     "title": "9.8 Calculul vitezei vântului",
+     "lines": [
+      5082,
+      5277
+     ],
+     "chars": 8671,
+     "figures": 6,
+     "headings": [
+      "9.8 Calculul vitezei vântului"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-10-navigatia-aplicata",
+   "number": 10,
+   "part": 1,
+   "title": "10. Navigația aplicată",
+   "lines": [
+    5278,
+    5922
+   ],
+   "leaves": [
+    {
+     "file": "01-10-navigatia-aplicata.md",
+     "title": "10. Navigația aplicată",
+     "lines": [
+      5278,
+      5356
+     ],
+     "chars": 7106,
+     "figures": 2,
+     "headings": [
+      "10. Navigația aplicată",
+      "10.1 Determinarea unei viteze corespunzătoare",
+      "10.2 Calculul altitudinii corespunzătoare"
+     ]
+    },
+    {
+     "file": "02-10-3-revizuirea-vitezei-fata-de-sol.md",
+     "title": "10.3 Revizuirea vitezei față de sol",
+     "lines": [
+      5357,
+      5413
+     ],
+     "chars": 3178,
+     "figures": 3,
+     "headings": [
+      "10.3 Revizuirea vitezei față de sol",
+      "Exemplu:",
+      "Exemplu:"
+     ]
+    },
+    {
+     "file": "03-10-4-corectarea-abaterilor-de-la-traiect.md",
+     "title": "10.4 Corectarea abaterilor de la traiect",
+     "lines": [
+      5414,
+      5467
+     ],
+     "chars": 5575,
+     "figures": 2,
+     "headings": [
+      "10.4 Corectarea abaterilor de la traiect",
+      "Metoda indicatorilor de drum",
+      "10.5 Estime de timp - ETA"
+     ]
+    },
+    {
+     "file": "04-10-6-metode-de-citire-a-hartilor.md",
+     "title": "10.6 Metode de citire a hărților",
+     "lines": [
+      5468,
+      5491
+     ],
+     "chars": 4483,
+     "figures": 0,
+     "headings": [
+      "10.6 Metode de citire a hărților",
+      "10.7 Orientarea după hartă"
+     ]
+    },
+    {
+     "file": "05-10-8-puncte-de-verificare.md",
+     "title": "10.8 Puncte de verificare",
+     "lines": [
+      5492,
+      5665
+     ],
+     "chars": 9378,
+     "figures": 4,
+     "headings": [
+      "10.8 Puncte de verificare",
+      "10.9 Anticiparea punctelor de verificare",
+      "Zborul efectuat cu contact vizual continuu",
+      "Fără contact vizual continuu"
+     ]
+    },
+    {
+     "file": "06-cand-exista-dubii-asupra-pozitiei.md",
+     "title": "Când există dubii asupra poziției",
+     "lines": [
+      5666,
+      5737
+     ],
+     "chars": 8440,
+     "figures": 0,
+     "headings": [
+      "Când există dubii asupra poziției",
+      "Vizibilitate scazută",
+      "Nesigur de poziție sau rătăcit?",
+      "Procedura urmată atunci când sunteți nesiguri de poziția în care vă aflați",
+      "Procedura în cazul rătăcirii"
+     ]
+    },
+    {
+     "file": "07-stabilirea-ariei-probabile.md",
+     "title": "Stabilirea ariei “probabile”",
+     "lines": [
+      5738,
+      5823
+     ],
+     "chars": 5783,
+     "figures": 2,
+     "headings": [
+      "Stabilirea ariei “probabile”",
+      "Stabilirea celei mai probabile poziții",
+      "Sfaturi",
+      "De ce v-ați rătăcit?"
+     ]
+    },
+    {
+     "file": "08-10-10-informatii-aeronautice.md",
+     "title": "10.10 Informații aeronautice",
+     "lines": [
+      5824,
+      5922
+     ],
+     "chars": 7083,
+     "figures": 0,
+     "headings": [
+      "10.10 Informații aeronautice",
+      "A.I.P. - AERONAUTICAL INFORMATION PUBLICATION",
+      "Partea 1 - Generalități (GEN)",
+      "Partea 2 - En-route (ENR)",
+      "Partea 3 - Aerodromuri (AD)",
+      "10.11 Jurnalul de navigație/crochiul"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p2-01-teoria-propagarii-undelor-radio",
+   "number": 1,
+   "part": 2,
+   "title": "1. Teoria propagării undelor radio",
+   "lines": [
+    5923,
+    6006
+   ],
+   "leaves": [
+    {
+     "file": "01-1-teoria-propagarii-undelor-radio.md",
+     "title": "1. Teoria propagării undelor radio",
+     "lines": [
+      5923,
+      6006
+     ],
+     "chars": 9760,
+     "figures": 2,
+     "headings": [
+      "PARTEA 2: RADIONAVIGAȚIE",
+      "1. Teoria propagării undelor radio",
+      "Factori ce afecteaza propagarea",
+      "1.1 Antenele",
+      "1.2 Undele radio"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p2-02-dispozitivul-de-localizare-a-directiei-v",
+   "number": 2,
+   "part": 2,
+   "title": "2. Dispozitivul de localizare a direcției VHF (VDF)",
+   "lines": [
+    6007,
+    6549
+   ],
+   "leaves": [
+    {
+     "file": "01-2-dispozitivul-de-localizare-a-directiei-vhf-vdf.md",
+     "title": "2. Dispozitivul de localizare a direcției VHF (VDF)",
+     "lines": [
+      6007,
+      6070
+     ],
+     "chars": 3931,
+     "figures": 2,
+     "headings": [
+      "2. Dispozitivul de localizare a direcției VHF (VDF)",
+      "2.1 Principiul de funcționare"
+     ]
+    },
+    {
+     "file": "02-2-2-informatii-disponibile-de-la-adf.md",
+     "title": "2.2 Informații disponibile de la ADF",
+     "lines": [
+      6071,
+      6173
+     ],
+     "chars": 5481,
+     "figures": 3,
+     "headings": [
+      "2.2 Informații disponibile de la ADF",
+      "2.3 Acuratețea relevmentului VDF",
+      "2.4 Zborul pe rută prin VDF"
+     ]
+    },
+    {
+     "file": "03-zborul-catre-o-statie-vdf-folosind-qdm.md",
+     "title": "Zborul către o stație VDF folosind QDM",
+     "lines": [
+      6174,
+      6320
+     ],
+     "chars": 8809,
+     "figures": 7,
+     "headings": [
+      "Zborul către o stație VDF folosind QDM",
+      "Atunci când zburați pe rută către stația VDF:"
+     ]
+    },
+    {
+     "file": "04-zborul-dinspre-o-statie-vdf.md",
+     "title": "Zborul dinspre o stație VDF",
+     "lines": [
+      6321,
+      6549
+     ],
+     "chars": 9633,
+     "figures": 7,
+     "headings": [
+      "Zborul dinspre o stație VDF",
+      "Alte utilizari ale VDF"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p2-03-ndb-adf",
+   "number": 3,
+   "part": 2,
+   "title": "3. NDB/ADF",
+   "lines": [
+    6550,
+    7489
+   ],
+   "leaves": [
+    {
+     "file": "01-3-ndb-adf.md",
+     "title": "3. NDB/ADF",
+     "lines": [
+      6550,
+      6698
+     ],
+     "chars": 12139,
+     "figures": 5,
+     "headings": [
+      "3. NDB/ADF",
+      "3.1 Descriere generală",
+      "3.2 Principiul de operare",
+      "3.3 Modalitățile de prezentare ale ADF în cabină"
+     ]
+    },
+    {
+     "file": "02-indicatorul-gismentului-rbi.md",
+     "title": "Indicatorul gismentului (RBI)",
+     "lines": [
+      6699,
+      7014
+     ],
+     "chars": 13439,
+     "figures": 8,
+     "headings": [
+      "Indicatorul gismentului (RBI)",
+      "Orientarea folosind indicatorul gismentului",
+      "Vizualizarea relevmentului magnetic de la NDB (QDR)",
+      "Roza rotativă ADF",
+      "Indicatorul radio magnetic (RMI)",
+      "Indicatorul Gismentului Zborul de apropiere către un NDB",
+      "Zborul direct către NDB, cu vânt lateral zero"
+     ]
+    },
+    {
+     "file": "03-zborul-de-apropiere-in-conditii-de-vant-lateral.md",
+     "title": "Zborul de apropiere în condiții de vânt lateral",
+     "lines": [
+      7015,
+      7188
+     ],
+     "chars": 10133,
+     "figures": 5,
+     "headings": [
+      "Zborul de apropiere în condiții de vânt lateral"
+     ]
+    },
+    {
+     "file": "04-mentinerea-drumului.md",
+     "title": "Menținerea drumului",
+     "lines": [
+      7189,
+      7303
+     ],
+     "chars": 5990,
+     "figures": 3,
+     "headings": [
+      "Menținerea drumului",
+      "Viraje de corectare a HDG pentru revenirea la drum"
+     ]
+    },
+    {
+     "file": "05-zborul-deasupra-unui-ndb.md",
+     "title": "Zborul deasupra unui NDB",
+     "lines": [
+      7304,
+      7389
+     ],
+     "chars": 5148,
+     "figures": 4,
+     "headings": [
+      "Zborul deasupra unui NDB",
+      "Zborul dinspre un NDB",
+      "Zborul dinspre un NDB în condiții de vânt zero"
+     ]
+    },
+    {
+     "file": "06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md",
+     "title": "Zborul dinspre un NDB în condiții de vânt lateral",
+     "lines": [
+      7390,
+      7489
+     ],
+     "chars": 5458,
+     "figures": 2,
+     "headings": [
+      "Zborul dinspre un NDB în condiții de vânt lateral",
+      "Erori și acuratețe",
+      "3.4 Factori ce afectează raza de acoperire a ADF și acuratețea"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p2-04-vor",
+   "number": 4,
+   "part": 2,
+   "title": "4.VOR",
+   "lines": [
+    7490,
+    8531
+   ],
+   "leaves": [
+    {
+     "file": "01-4-vor.md",
+     "title": "4.VOR",
+     "lines": [
+      7490,
+      7621
+     ],
+     "chars": 7637,
+     "figures": 5,
+     "headings": [
+      "4.VOR",
+      "4.1 Aplicații ale VOR",
+      "4.2 Principiul de funcționare al VOR",
+      "4.3 Raza de acoperire a VOR",
+      "Exercițiu:"
+     ]
+    },
+    {
+     "file": "02-4-4-prezentarea-si-interpretarea-unui-vor.md",
+     "title": "4.4 Prezentarea și interpretarea unui VOR",
+     "lines": [
+      7622,
+      7810
+     ],
+     "chars": 9748,
+     "figures": 5,
+     "headings": [
+      "4.4 Prezentarea și interpretarea unui VOR",
+      "Deplasarea pe drum după un VOR",
+      "Radialele VOR",
+      "VOR pe hărțile aeronautice",
+      "Alte informații despre VOR"
+     ]
+    },
+    {
+     "file": "03-4-5-instrumentele-vor-din-cabina.md",
+     "title": "4.5 Instrumentele VOR din cabină",
+     "lines": [
+      7811,
+      7932
+     ],
+     "chars": 8445,
+     "figures": 4,
+     "headings": [
+      "4.5 Instrumentele VOR din cabină",
+      "Indicatorul de deviere de la curs (CDI - course deviation indicator)",
+      "Spre și Dinspre un VOR",
+      "4.6 Folosirea VOR",
+      "Pregătirea VOR pentru operare"
+     ]
+    },
+    {
+     "file": "04-orientarea.md",
+     "title": "Orientarea",
+     "lines": [
+      7933,
+      7992
+     ],
+     "chars": 2871,
+     "figures": 2,
+     "headings": [
+      "Orientarea",
+      "Exemplu:"
+     ]
+    },
+    {
+     "file": "05-vor-dme.md",
+     "title": "VOR/DME",
+     "lines": [
+      7993,
+      8109
+     ],
+     "chars": 6545,
+     "figures": 3,
+     "headings": [
+      "VOR/DME",
+      "Exemplu:"
+     ]
+    },
+    {
+     "file": "06-traversarea-unui-radial-cunoscut-de-la-un-vor-di.md",
+     "title": "Traversarea unui radial cunoscut de la un VOR din afara drumului (off-track)",
+     "lines": [
+      8110,
+      8199
+     ],
+     "chars": 4674,
+     "figures": 3,
+     "headings": [
+      "Traversarea unui radial cunoscut de la un VOR din afara drumului (off-track)",
+      "Exemplu:",
+      "4.7 Afișajul VOR",
+      "Drumul LA și DE LA un VOR"
+     ]
+    },
+    {
+     "file": "07-drumul-catre-un-vor.md",
+     "title": "Drumul către un VOR",
+     "lines": [
+      8200,
+      8255
+     ],
+     "chars": 3662,
+     "figures": 1,
+     "headings": [
+      "Drumul către un VOR",
+      "Exemplu:"
+     ]
+    },
+    {
+     "file": "08-determinarea-unghiului-de-deriva.md",
+     "title": "Determinarea unghiului de deriva",
+     "lines": [
+      8256,
+      8345
+     ],
+     "chars": 4262,
+     "figures": 2,
+     "headings": [
+      "Determinarea unghiului de deriva"
+     ]
+    },
+    {
+     "file": "09-drumul-de-la-un-vor.md",
+     "title": "Drumul de la un VOR",
+     "lines": [
+      8346,
+      8397
+     ],
+     "chars": 2881,
+     "figures": 1,
+     "headings": [
+      "Drumul de la un VOR",
+      "Exemplu:"
+     ]
+    },
+    {
+     "file": "10-interceptarea-unui-drum-folosind-vor.md",
+     "title": "Interceptarea unui drum folosind VOR",
+     "lines": [
+      8398,
+      8531
+     ],
+     "chars": 6313,
+     "figures": 2,
+     "headings": [
+      "Interceptarea unui drum folosind VOR",
+      "Interceptarea unui drum dinspre (From) un VOR",
+      "Exemplu:",
+      "Interceptarea unui drum spre (To) un VOR",
+      "Exemplu:",
+      "4.8 Factori ce afectează raza operațională a unui VOR"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p2-05-dme-distance-measuring-equipment",
+   "number": 5,
+   "part": 2,
+   "title": "5.DME (Distance Measuring Equipment)",
+   "lines": [
+    8532,
+    8659
+   ],
+   "leaves": [
+    {
+     "file": "01-5-dme-distance-measuring-equipment.md",
+     "title": "5.DME (Distance Measuring Equipment)",
+     "lines": [
+      8532,
+      8659
+     ],
+     "chars": 7614,
+     "figures": 3,
+     "headings": [
+      "5.DME (Distance Measuring Equipment)",
+      "5.1 Principiul de funcționare al DME",
+      "5.2 Raza de acțiune și acoperirea unui DME",
+      "5.3 Acuratețea DME"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p2-06-radarul",
+   "number": 6,
+   "part": 2,
+   "title": "6. Radarul",
+   "lines": [
+    8660,
+    9104
+   ],
+   "leaves": [
+    {
+     "file": "01-6-radarul.md",
+     "title": "6. Radarul",
+     "lines": [
+      8660,
+      8725
+     ],
+     "chars": 5040,
+     "figures": 1,
+     "headings": [
+      "6. Radarul",
+      "6.1 Principiul de funcționare al radarulului",
+      "Reflectarea undelor radio",
+      "Relația dintre timp și distanță"
+     ]
+    },
+    {
+     "file": "02-6-2-raza-de-actiune-a-unui-radar.md",
+     "title": "6.2 Raza de acțiune a unui radar",
+     "lines": [
+      8726,
+      8779
+     ],
+     "chars": 3060,
+     "figures": 2,
+     "headings": [
+      "6.2 Raza de acțiune a unui radar"
+     ]
+    },
+    {
+     "file": "03-6-3-radarul-de-supraveghere-primar.md",
+     "title": "6.3 Radarul de supraveghere primar",
+     "lines": [
+      8780,
+      8874
+     ],
+     "chars": 5218,
+     "figures": 3,
+     "headings": [
+      "6.3 Radarul de supraveghere primar",
+      "Ecranul radarului"
+     ]
+    },
+    {
+     "file": "04-6-4-dezavantajele-radarului-primar.md",
+     "title": "6.4 Dezavantajele radarului primar",
+     "lines": [
+      8875,
+      8918
+     ],
+     "chars": 2660,
+     "figures": 1,
+     "headings": [
+      "6.4 Dezavantajele radarului primar"
+     ]
+    },
+    {
+     "file": "05-6-5-radarul-de-supraveghere-secundar-ssr.md",
+     "title": "6.5 Radarul de Supraveghere Secundar (SSR)",
+     "lines": [
+      8919,
+      8991
+     ],
+     "chars": 3649,
+     "figures": 2,
+     "headings": [
+      "6.5 Radarul de Supraveghere Secundar (SSR)"
+     ]
+    },
+    {
+     "file": "06-6-6-folosirea-transponderului-in-cabina.md",
+     "title": "6.6 Folosirea transponderului în cabină",
+     "lines": [
+      8992,
+      9104
+     ],
+     "chars": 4506,
+     "figures": 2,
+     "headings": [
+      "6.6 Folosirea transponderului în cabină",
+      "Butonul de selectare a modului",
+      "Selectarea codului",
+      "Butonul IDENT"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p2-07-gnss-global-navigation-satellite-systems",
+   "number": 7,
+   "part": 2,
+   "title": "7.GNSS (Global Navigation Satellite Systems)",
+   "lines": [
+    9105,
+    9215
+   ],
+   "leaves": [
+    {
+     "file": "01-7-gnss-global-navigation-satellite-systems.md",
+     "title": "7.GNSS (Global Navigation Satellite Systems)",
+     "lines": [
+      9105,
+      9157
+     ],
+     "chars": 4526,
+     "figures": 1,
+     "headings": [
+      "7.GNSS (Global Navigation Satellite Systems)",
+      "7.1 Sistemul Global de Poziționare (GPS)",
+      "Principiul de operare"
+     ]
+    },
+    {
+     "file": "02-7-2-galileo.md",
+     "title": "7.2 Galileo",
+     "lines": [
+      9158,
+      9215
+     ],
+     "chars": 7395,
+     "figures": 1,
+     "headings": [
+      "7.2 Galileo",
+      "7.3 GLONASS",
+      "7.4 Erori și factori de afectează GNSS",
+      "Bibliografie"
+     ]
+    }
+   ]
+  }
+ ]
+}

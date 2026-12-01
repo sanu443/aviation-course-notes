@@ -1,0 +1,429 @@
+{
+ "slug": "chest",
+ "folder": "AR-Chestionare-ULM",
+ "source": "AR-Chestionare-ULM/AR-Chestionare-ULM.md",
+ "title_ro": "Chestionare de examen ULM",
+ "title_en": "Exam question bank (multiple choice)",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    15
+   ],
+   "leaves": [
+    {
+     "file": "01-chestionare-de-examen-pilot-aeronave-ultrausoare.md",
+     "title": "Chestionare de examen – pilot aeronave ultraușoare motorizate (ULM)",
+     "lines": [
+      1,
+      15
+     ],
+     "chars": 1629,
+     "figures": 0,
+     "headings": [
+      "Chestionare de examen – pilot aeronave ultraușoare motorizate (ULM)"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "01-legislatie-aeronautica",
+   "number": 1,
+   "part": 1,
+   "title": "1. Legislație aeronautică",
+   "lines": [
+    16,
+    246
+   ],
+   "leaves": [
+    {
+     "file": "01-1-legislatie-aeronautica.md",
+     "title": "1. Legislație aeronautică",
+     "lines": [
+      16,
+      246
+     ],
+     "chars": 14800,
+     "figures": 0,
+     "headings": [
+      "1. Legislație aeronautică",
+      "1.1. Care sunt caracteristicile spațiului aerian de clasă C?",
+      "1.2. Când este obligatoriu să dețineți un certificat de operator radiotelefonist?",
+      "1.3. Activitatea aeronautică civilă, pe teritoriul și în spațiul aerian național al României, este reglementată prin:",
+      "1.4. Care sunt clasele de spaţiu aerian din România şi în care dintre acestea este permis zborul VFR?",
+      "1.5. Documentele medicale necesare exercitării privilegiilor oferite de licența de pilot de aeronave ultraușoare motorizate sunt:",
+      "1.6. În caz de pericol de coliziune între două aeronave care rulează pe suprafața de mișcare a unui aerodrom, se vor aplica următoarele reguli:",
+      "1.7. Accesul traficului aerian VFR în interiorul spațiului aerian de clasă C este permis, fără autorizații speciale, aeronavelor care au la bord următoarele echipamente:",
+      "1.8. Conform prevederilor din Codul Aerian al României, certificatul de înmatriculare al aeronavei se află în mod obligatoriu la:",
+      "1.9. Ce reprezintă o zonă interzisă?",
+      "1.10. Convenția ICAO, semnată în anul 1944, cuprinde un număr de:",
+      "1.11. Ce reprezintă abrevierea aeronautică RACR?",
+      "1.12. Faza de pericol - DETRESFA - se înștiințează atunci când:",
+      "1.13. AACR este abrevierea pentru ...",
+      "1.14. O zonă de spațiu aerian restricționat reprezintă:",
+      "1.15. În condiții meteorologice de zbor la vedere, într-o regiune de informare a zborurilor, un pilot de aeronavă ultraușoară motorizată, vede în fața lui la aproximativ același nivel o altă aeronavă care se îndreaptă direct spre el. Ce manevră trebuie să execute pilotul pentru a evita abordajul cu cealaltă aeronavă?",
+      "1.16. Deținătorul unei licențe de pilot de aeronave ultraușoare motorizate, atunci când își exercită privilegiile asociate licenței, este obligat să poarte întotdeauna asupra sa:",
+      "1.17. Conform Codului aerian, în România, autoritatea unică în domeniul investigaţiilor şi analizelor privind siguranţa aviaţiei civile la nivel naţional cu atribuţii în organizarea, conducerea, coordonarea, controlul şi efectuarea investigaţiilor privind siguranţa aviaţiei civile, în condiţiile legii şi ale Regulamentului (UE) nr. 996/2010, este:",
+      "1.18. Conform Codului Aerian, scopul investigaţiei privind siguranţa în aviaţia civilă îl reprezintă:",
+      "1.19. Lansarea de parașutiști din aeronave ultraușoare motorizate:",
+      "1.20. Experiența de zbor a unui pilot, înregistrată în carnetul de zbor, reprezintă suma tuturor timpilor bloc ai fiecărui zbor. Cum este definit timpul bloc?",
+      "1.21. Pentru zborurile desfășurate după regulile de zbor la vedere, responsabili pentru menținerea eșalonării între aeronave și obstacolele de la sol:",
+      "1.22. Ce reprezintă o zonă periculoasă?",
+      "1.23. Aeronavele care execută zboruri VFR, nu vor decola sau ateriza pe un aerodrom situat într-o zonă de control de aerodrom dacă vizibilitatea la sol este mai mică de:",
+      "1.24. Conform Codului Aerian, toate persoanele fizice şi juridice au obligaţia:",
+      "1.25. Ce categorii de zboruri se pot desfășura în spațiul aerian de clasă G?"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "02-cunoasterea-aeronavei",
+   "number": 2,
+   "part": 1,
+   "title": "2. Cunoașterea aeronavei",
+   "lines": [
+    247,
+    554
+   ],
+   "leaves": [
+    {
+     "file": "01-2-cunoasterea-aeronavei.md",
+     "title": "2. Cunoașterea aeronavei",
+     "lines": [
+      247,
+      554
+     ],
+     "chars": 13961,
+     "figures": 0,
+     "headings": [
+      "2. Cunoașterea aeronavei",
+      "2.1. Care dintre următoarele tipuri de motoare este predispus la un incendiu al carburatorului?",
+      "2.2. Care dintre următoarele afirmații este falsă?",
+      "2.3. Care dintre următoarele afirmații este adevărată?",
+      "2.4. Cum se va mișca fiecare piston în timpul unui ciclu complet al unui motor cu combustie internă în 4 timpi?",
+      "2.5. Care dintre următoarele afirmații este falsă?",
+      "2.6. Turbulența de siaj este cauza …",
+      "2.7. La ce reacționează capsula manometrică a vitezometrului (ASI - airspeed indicator) unei aeronave?",
+      "2.8. Dacă ambele magnetouri cedează în timpul zborului:",
+      "2.9. Când citim un vitezometru, acesta ne arată ce viteză a aeronavei?",
+      "2.10. Care dintre următoarele afirmații este falsă?",
+      "2.11. Dacă circuitul de punere la masă dintre magnetouri și comutatorul de operare al acestora este întrerupt, motorul:",
+      "2.12. În timpul zborului este permisă folosirea pre-lansatorului?",
+      "2.13. Elementele principale care formează structura unei aripi sunt:",
+      "2.14. În timpul pre-lansării, pilotul va trebui:",
+      "2.15. Ampenajul orizontal al unui girocopter:",
+      "2.16. Un litrometru:",
+      "2.17. Dacă elicea nu este echilibrată …",
+      "2.18. Motorul nu pornește. După verificarea bujiilor se constată că acestea au capătul maroniu deschis. Înseamnă că …",
+      "2.19. Litrometrul cu care este echipată o aeronavă ultraușoară motorizată este calibrat să ofere cea mai mare acuratețe atunci când:",
+      "2.20. Altimetrul aeronavei este cuplat la prizele de presiune:",
+      "2.21. Dacă, în timpul unui zbor în coborâre, priza statică la care este conectat variometrul se blochează, instrumentul va indica:",
+      "2.22. Care dintre următoarele afirmații este falsă?",
+      "2.23. Creșterea înălțimii de zbor are efect asupra carburației, rezultând o scădere relativă a puterii motorului, datorită:",
+      "2.24. Care dintre următoarele afirmații este falsă?",
+      "2.25. Butonul de oprire al motorului (kill switch) nu funcționează. Care este cea mai probabilă cauză?",
+      "2.26. Cum se măsoară temperatura unui cilindru?",
+      "2.27. În timpul decolării, pe panta de urcare, un pilot suspectează detonații ale motorului. Care este prima acțiune pe care trebuie să o facă acesta?",
+      "2.28. Care dintre următoarele afirmații este greșită?",
+      "2.29. Unde este amplasat senzorul de temperatură al uleiului într-un motor cu piston?",
+      "2.30. Dacă elicea se rotește invers acelor de ceasornic , în timpul zborului veți observa …",
+      "2.31. Aripa și triciclul unui motodeltaplan sunt conectate prin intermediul:",
+      "2.32. Aeronavele ultraușoare motorizate sunt echipate de obicei cu motoare cu piston. Care este scopul piesei denumite arbore cotit într-un astfel de motor?",
+      "2.33. În cazul unui aparat de zbor pendular, înclinarea se realizează prin:",
+      "2.34. Pentru a înclina un aparat de zbor spre dreapta:"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "03-performante-de-zbor-si-planificarea-zbor",
+   "number": 3,
+   "part": 1,
+   "title": "3. Performanțe de zbor și planificarea zborului",
+   "lines": [
+    555,
+    696
+   ],
+   "leaves": [
+    {
+     "file": "01-3-performante-de-zbor-si-planificarea-zborului.md",
+     "title": "3. Performanțe de zbor și planificarea zborului",
+     "lines": [
+      555,
+      696
+     ],
+     "chars": 6303,
+     "figures": 0,
+     "headings": [
+      "3. Performanțe de zbor și planificarea zborului",
+      "3.1. Viteza de angajare crește în timpul unui viraj sau în timpul redresării dintr-un picaj deoarece...",
+      "3.2. Ce indică linia roșie de la capătul arcului galben al unui vitezometru?",
+      "3.3. O diminuare a densității aerului va duce la:",
+      "3.4. Viteza indicată este de 130 km/h, eroarea vitezometrului este de 5 km/h (indică cu 5 km/h mai mult), vântul bate din faţă cu 15 km/h. Care este viteza aeronavei faţă de fileurile de aer? Dar faţă de sol?",
+      "3.5. Motoparapanta dvs. are o suprafață alară de 26 mp , masa sa vidă este de 23 kg , cantitatea de benzina din rezervor este de 10 l , pilotul cântărește 70 kg , accesoriile cântăresc 3 kg. Încărcarea alară este de:",
+      "3.6. Cum este afectată distanța de decolare într-o zi în care densitatea aerului este scăzută?",
+      "3.7. Vă pregătiți să decolați în condiții de temperatură exterioară foarte ridicată. Puterea generată de motor va fi:",
+      "3.8. Cum este viteza indicată (IAS) față de viteza adevărată (TAS), în funcție de altitudine?",
+      "3.9. Zburând în urcare utilizând viteza VX obținem:",
+      "3.10. Raportat la sol, cum sunt afectate unghiul și distanța de planare în cazul unui vânt care suflă din față?",
+      "3.11. Dacă zburăm în urcare cu flapsul scos (bracat/coborât), unul dintre efecte este:",
+      "3.12. În timpul aterizării, dacă o aeronavă are o viteză față de sol (GS) mai mare decât cea indicată (IAS) de vitezometrul acesteia, înseamnă că:",
+      "3.13. Ce indică începutul liniei verzi de pe un vitezometru?",
+      "3.14. Care este relația dintre forțele care acționează asupra unei aeronave motorizate în timpul unui zbor neaccelerat, la orizontală?",
+      "3.15. Pe măsură ce altitudinea crește și densitatea aerului scade:"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "04-performante-umane",
+   "number": 4,
+   "part": 1,
+   "title": "4. Performanțe umane",
+   "lines": [
+    697,
+    882
+   ],
+   "leaves": [
+    {
+     "file": "01-4-performante-umane.md",
+     "title": "4. Performanțe umane",
+     "lines": [
+      697,
+      882
+     ],
+     "chars": 6670,
+     "figures": 0,
+     "headings": [
+      "4. Performanțe umane",
+      "4.1. Unde are loc degajarea căilor respiratorii ale victimei unui accident de aviație?",
+      "4.2. Substanțele antiseptice se folosesc pentru:",
+      "4.3. Ce tehnică trebuie să folosească un pilot pentru a scana eficient spațiul aerian în care zboară şi a observa traficul aerian din apropiere?",
+      "4.4. Care sunt cele două simțuri ai căror receptori se află în ureche?",
+      "4.5. Unde se verifică dacă victima unui accident are puls?",
+      "4.6. Care este prima măsură pe care o luați în cazul accidentării unei persoane pe aerodrom?",
+      "4.7. Cu toate că un pilot deține un certificat medical valabil, cine decide dacă acesta este apt pentru un zbor?",
+      "4.8. Lipsa unei cantități suficiente de oxigen în corp poartă denumirea de:",
+      "4.9. Ce criterii trebuie să îndeplinească o atelă?",
+      "4.10. Ce măsuri se iau în cazul victimelor cu fracturi de claviculă (umărul victimei este deplasat ușor înainte și în jos)?",
+      "4.11. Care sistem al corpului este responsabil pentru distribuția oxigenului în întreg organismul?",
+      "4.12. Pentru a putea desfășura activități de zbor în siguranță, pilotul trebuie să fie:",
+      "4.13. Cum se poate reduce răul de mișcare?",
+      "4.14. Ce funcție a organismului suferă cel mai mult din cauza scăderii presiunii atmosferice?",
+      "4.15. Pentru a reduce stresul într-o situație de urgență, este necesar ca pilotul să:",
+      "4.16. Referitor la eroarea umană, ce variantă poate duce la situații periculoase?",
+      "4.17. Cum trebuie așezată victima unui accident care prezintă hemoragie externă?",
+      "4.18. Ce reprezintă conștientizarea situațională pentru un pilot?",
+      "4.19. Cum pot fi recunoscute fracturile de membre la victimele unui accident?",
+      "4.20. Ce măsuri de prim ajutor se iau în cazul victimelor cu traumatisme ale coloanei vertebrale, dacă funcțiile vitale ale acestuia sunt asigurate?"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "05-meteorologie",
+   "number": 5,
+   "part": 1,
+   "title": "5. Meteorologie",
+   "lines": [
+    883,
+    1019
+   ],
+   "leaves": [
+    {
+     "file": "01-5-meteorologie.md",
+     "title": "5. Meteorologie",
+     "lines": [
+      883,
+      1019
+     ],
+     "chars": 4501,
+     "figures": 0,
+     "headings": [
+      "5. Meteorologie",
+      "5.1. Ce caracteristici are o masă de aer instabilă?",
+      "5.2. Atmosfera standard internațională definește o scădere a presiunii atmosferice pe măsură ce înălțimea crește. Pentru piloții de aviație generală, aceasta este de aproximativ:",
+      "5.3. Valoarea densității în atmosfera standard internațională (ISA) este de:",
+      "5.4. Estimați ora aterizării la aeroportul Băneasa la ora 12:00 UTC . Prognoza meteo este următoarea: TAF LRBS 250900Z 2510/2519 18007KT 9999 SCT020 BKN100 BECMG 2511/2514 8000 RA SCT010 OVC020 PROB30 TEMPO 2510/2518 VRB10G25KT TSRA SCT005 BKN015 CB. Care este baza norilor cei mai joși prognozați? Puteți zbura în aceste condiții?\"",
+      "5.5. Care este viteza aproximativă a uni vânt de 20 de noduri, exprimată în m/s?",
+      "5.6. La ce temperatură va ajunge o masă de aer uscat cu temperatura inițială de 10˚C care se răcește adiabatic până la 1000m?",
+      "5.7. Vântul de forfecare este …",
+      "5.8. Care dintre următoarele mesaje meteorologice poate fi abreviat CAVOK, în conformitate cu reglementările specifice?",
+      "5.9. Treapta barică, de la nivelul mării până la 5000 ft., scade cu:",
+      "5.10. Printre vânturile locale se numără și briza marină. Când și din ce direcție suflă aceasta, în cazul zborului după regulile de zbor aplicabile aeronavelor ultraușoare motorizate?",
+      "5.11. Vântul care suflă spre vârful unui obstacol orografic, pe timp de zi, datorită încălzirii regiunilor joase ale acestuia, se numește:",
+      "5.12. Cantitatea de vapori de apă pe care aerul o poate reține depinde de:",
+      "5.13. Faptul că o masă de aer încălzită de soare urmează o traiectorie ascendentă este urmarea:",
+      "5.14. Direcția vântului este indicată de unghiul format între nordul geografic și:",
+      "5.15. Fenomenele meteorologice care reduc vizibilitatea se produc atunci când:"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "06-navigatie",
+   "number": 6,
+   "part": 1,
+   "title": "6. Navigație",
+   "lines": [
+    1020,
+    1066
+   ],
+   "leaves": [
+    {
+     "file": "01-6-navigatie.md",
+     "title": "6. Navigație",
+     "lines": [
+      1020,
+      1066
+     ],
+     "chars": 1390,
+     "figures": 0,
+     "headings": [
+      "6. Navigație",
+      "6.1. Navigația cu compasul de aviație pe distante mici se face pe ce drum?",
+      "6.2. Cum se exprimă latitudinea unei locații?",
+      "6.3. Care este distanța pe teren dintre două puncte dacă pe o hartă aeronautică cu scara de 1:500.000 distanța între acestea este de 10 cm?",
+      "6.4. Ce direcție compas trebuie urmată pentru a obține un cap magnetic de 029 grade M, dacă deviația compas este de 2 grade Vest?",
+      "6.5. Transformă 100 grade adevărate într-o direcție magnetică, într-o zonă unde declinația magnetică este de 10 grade est:"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "07-proceduri-operationale",
+   "number": 7,
+   "part": 1,
+   "title": "7. Proceduri operaționale",
+   "lines": [
+    1067,
+    1293
+   ],
+   "leaves": [
+    {
+     "file": "01-7-proceduri-operationale.md",
+     "title": "7. Proceduri operaționale",
+     "lines": [
+      1067,
+      1293
+     ],
+     "chars": 10385,
+     "figures": 0,
+     "headings": [
+      "7. Proceduri operaționale",
+      "7.1. Cum se recunoaște vântul de forfecare în zbor?",
+      "7.2. Imediat după decolare, în panta de urcare, întâlniți un curent descendent foarte puternic. Ce acțiuni trebuie să luați pentru a evita coborârea neintenționată a aeronavei?",
+      "7.3. În care secțiune din AIP România găsiți informații despre aerodromuri?",
+      "7.4. Ce înseamnă abrevierea aeronautică TWR?",
+      "7.5. Dacă setați ......... la fereastra altimetrului, atunci altimetrul va indica nivelul de zbor.",
+      "7.6. Dacă setați ......... la fereastra altimetrului, atunci altimetrul va indica înălțimea.",
+      "7.7. Doriți să decolați la ora 15:00 LT în luna iunie. Până la ce oră UTC trebuie să depuneți planul de zbor pentru respectivul zbor?",
+      "7.8. Dacă nu ați decolat în maxim 30 min de când planul de zbor a fost depus aveți obligația să:",
+      "7.9. Calajul altimetric pe QFE permite cunoaşterea:",
+      "7.10. Cum se execută apropierea pentru aterizarea pe un teren necunoscut?",
+      "7.11. Ce înseamnă abrevierea aeronautică FIS?",
+      "7.12. La depunerea unui plan de zbor pentru o aeronavă ultraușoară motorizată, la rubrica TYPE OF FLIGHT completăm:",
+      "7.13. Când vedeți pe un aerodrom un T, mare alb, înseamnă că:",
+      "7.14. Cea mai puternică turbulență de siaj este cauzată de:",
+      "7.15. În care secțiune din AIP România se găsesc informații referitoare la căile aeriene?",
+      "7.16. Aterizarea preventivă este …",
+      "7.17. Care este, conform ICAO și reglementărilor naționale, definiția termenului „timp de zbor”?",
+      "7.18. Ce reprezintă abrevierea aeronautică NOTAM?",
+      "7.19. Planul de zbor se depune cu  înainte de decolare.",
+      "7.20. La depunerea unui plan de zbor pentru o aeronavă ultraușoară motorizată, la rubrica aferentă clasei de siaj a aeronavei, completăm:",
+      "7.21. Care este ordinea corectă a acțiunilor ce trebuie urmate pentru a ateriza fără tracțiune?",
+      "7.22. Motivul pentru care parașuta de rezervă nu este recomandată pentru motoparapantă este …",
+      "7.23. În cazul zborului VFR al aeronavelor ultraușoare motorizate, putem zbura între răsăritul și apusul soarelui. Orele oficiale pentru apus și răsărit sunt publicate în:",
+      "7.24. Zburați de obicei de pe o plajă de la țărmul unei mări. Sunteți în vacanță într-o zonă montană a cărei cotă este de peste 1500 de metri față de cea a nivelului mării și călătoriți împreună cu motoparapanta dumneavoastră. Ce trebuie să aveți în vedere dacă doriți să zburați cu aceasta?",
+      "7.25. Care este cel mai bun indicator pentru direcția vântului în timpul aterizării?"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "08-principiile-zborului",
+   "number": 8,
+   "part": 1,
+   "title": "8. Principiile zborului",
+   "lines": [
+    1294,
+    1475
+   ],
+   "leaves": [
+    {
+     "file": "01-8-principiile-zborului.md",
+     "title": "8. Principiile zborului",
+     "lines": [
+      1294,
+      1475
+     ],
+     "chars": 6460,
+     "figures": 0,
+     "headings": [
+      "8. Principiile zborului",
+      "8.1. Viteza de angajare a unei aeronave este proporțională cu:",
+      "8.2. Menținând un unghi de atac constant și mărind viteza:",
+      "8.3. Folosind unghiuri de bracaj mici (puțin coborât) ale flaps-ului la decolare:",
+      "8.4. Viteza maximă la care bracarea (acționarea) totală a suprafețelor de comandă este posibilă fără a supune structura aeronavei la forțe periculoase este cunoscută ca:",
+      "8.5. Ce efect va avea bracarea (coborârea) flaps-ului asupra unghiului de atac?",
+      "8.6. În condiții ideale, distanța maximă care poate fi planată va fi obținută prin zborul la ce viteză?",
+      "8.7. Forța produsă de grupul motor-elice se numește:",
+      "8.8. În ce atitudine de zbor trebuie să se afle o aeronavă pentru a intra în vrie?",
+      "8.9. Apropierea de unghiul de incidență critic se manifestă prin:",
+      "8.10. Dacă greutatea aeronavei în zbor orizontal este de 450 kg, atunci la ce greutate va fi supusă structura aeronavei într-un viraj cu înclinare de 60 de grade la orizontală?",
+      "8.11. În zbor orizontal echilibrat, dacă centrul de presiune se află în spatele centrului de greutate, este generată o atitudine cu botul ....(i).... , fiind necesar ca ampenajul orizontal să producă o forță orientată în ....(ii)....",
+      "8.12. Pentru a face o motoparapantă să zboare în linie dreaptă trebuie:",
+      "8.13. Fileurile de aer curg pe o aripă dreptunghiulară în așa fel încât:",
+      "8.14. Unghiul de incidență al profilului este unghiul format de:",
+      "8.15. Trebuie accelerat motorul în cazul unei aripi care se ridică cu înclinare laterală pentru a:",
+      "8.16. Cuplul motor se corectează:",
+      "8.17. Virajele sunt mai ușor de realizat:",
+      "8.18. Intradosul aripii este partea:",
+      "8.19. Angajarea unei aripi corespunde cel mai direct cu:",
+      "8.20. Redresarea (frânarea aerodinamică) la aterizare:"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "09-comunicatii",
+   "number": 9,
+   "part": 1,
+   "title": "9. Comunicații",
+   "lines": [
+    1476,
+    1576
+   ],
+   "leaves": [
+    {
+     "file": "01-9-comunicatii.md",
+     "title": "9. Comunicații",
+     "lines": [
+      1476,
+      1576
+     ],
+     "chars": 2769,
+     "figures": 0,
+     "headings": [
+      "9. Comunicații",
+      "9.1. Planul de zbor trebuie depus la biroul de informare aeronautică înainte de ora de decolare cu .......... de minute:",
+      "9.2. Frecvența aeronautică internațională de urgență este:",
+      "9.3. În spațiul aerian de Clasa A sunt premise:",
+      "9.4. Folosind alfabetul fonetic ICAO, literele E, X și B se pronunță astfel:",
+      "9.5. O unitate ATC transmite următoarea informare către un pilot care zboară pe direcția 360 grade: \"TRAFIC LA ORA 10, 2 MILE, CU DIRECȚIA SUD\" În ce direcție ar trebui să se uite pilotul pentru a vedea traficul respectiv?",
+      "9.6. Frecvența radio a TWR de la LRCN este?",
+      "9.7. Cum se numește procedura de repetare a indicațiilor importante transmise de un conducător de zbor?",
+      "9.8. Care este frecvența utilizată în primă instanță pentru a transmite un mesaj MAYDAY?",
+      "9.9. Un raport de poziție transmis de aeronavă trebuie să conțină:",
+      "9.10. Pentru a transmite în mod A, un transponder trebuie setat pe poziția:",
+      "9.11. Care este ecartul între frecvențele consecutive din banda de frecvențe VHF?"
+     ]
+    }
+   ]
+  }
+ ]
+}

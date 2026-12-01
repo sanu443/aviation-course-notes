@@ -1,0 +1,1355 @@
+{
+ "slug": "cga",
+ "folder": "AR-NCCGA-ATO-A Cunoașterea Generală a Aeronavei - Ed.2 2024",
+ "source": "AR-NCCGA-ATO-A Cunoașterea Generală a Aeronavei - Ed.2 2024/AR-NCCGA-ATO-A Cunoașterea Generală a Aeronavei - Ed.md",
+ "title_ro": "Cunoașterea generală a aeronavei",
+ "title_en": "Aircraft General Knowledge",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    157
+   ],
+   "leaves": [
+    {
+     "file": "01-aeroclubul-romaniei.md",
+     "title": "AEROCLUBUL ROMÂNIEI",
+     "lines": [
+      1,
+      157
+     ],
+     "chars": 11271,
+     "figures": 1,
+     "headings": [
+      "AEROCLUBUL ROMÂNIEI",
+      "NOTE DE CURS",
+      "CUNOAȘTEREA GENERALĂ A AERONAVEI",
+      "AVION",
+      "Lista de evidență a amendamentelor",
+      "CUPRINS"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "01-celula",
+   "number": 1,
+   "part": 1,
+   "title": "1. Celula",
+   "lines": [
+    158,
+    274
+   ],
+   "leaves": [
+    {
+     "file": "01-1-celula.md",
+     "title": "1. Celula",
+     "lines": [
+      158,
+      274
+     ],
+     "chars": 3924,
+     "figures": 4,
+     "headings": [
+      "1. Celula",
+      "1.1 Prezentare generală",
+      "1.1.1. IAR 46S",
+      "1.1.2. Zlin 142"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "02-tipuri-de-structuri",
+   "number": 2,
+   "part": 1,
+   "title": "2. Tipuri de structuri",
+   "lines": [
+    275,
+    494
+   ],
+   "leaves": [
+    {
+     "file": "01-2-tipuri-de-structuri.md",
+     "title": "2. Tipuri de structuri",
+     "lines": [
+      275,
+      340
+     ],
+     "chars": 4361,
+     "figures": 3,
+     "headings": [
+      "2. Tipuri de structuri",
+      "2.1. Fuzelajul."
+     ]
+    },
+    {
+     "file": "02-2-1-1-structura-tip-semi-monococa.md",
+     "title": "2.1.1. Structura tip: semi-monococă",
+     "lines": [
+      341,
+      439
+     ],
+     "chars": 9460,
+     "figures": 6,
+     "headings": [
+      "2.1.1. Structura tip: semi-monococă",
+      "Aripile",
+      "2.1.2. Avioanele cu aripi monoplan în consolă",
+      "2.1.3. Monoplan cu aripă în consolă poziționată jos",
+      "2.1.4. Monoplan cu aripă în consolă poziționată sus",
+      "2.1.5. Monoplane cu aripă în consolă poziționată median",
+      "2.1.6. Biplane"
+     ]
+    },
+    {
+     "file": "03-2-1-7-monoplan-cu-aripa-sustinuta-de-hobane.md",
+     "title": "2.1.7. Monoplan cu aripă susținută de hobane",
+     "lines": [
+      440,
+      494
+     ],
+     "chars": 3807,
+     "figures": 4,
+     "headings": [
+      "2.1.7. Monoplan cu aripă susținută de hobane"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "03-materiale-de-constructie-utilizate-in-av",
+   "number": 3,
+   "part": 1,
+   "title": "3. Materiale de construcție utilizate în aviație",
+   "lines": [
+    495,
+    1119
+   ],
+   "leaves": [
+    {
+     "file": "01-3-materiale-de-constructie-utilizate-in-aviatie.md",
+     "title": "3. Materiale de construcție utilizate în aviație",
+     "lines": [
+      495,
+      602
+     ],
+     "chars": 7535,
+     "figures": 2,
+     "headings": [
+      "3. Materiale de construcție utilizate în aviație",
+      "3.1. Materiale de aviație",
+      "Lemnul",
+      "Oțelurile",
+      "Aliajele de aluminiu",
+      "Magneziul",
+      "Titanul"
+     ]
+    },
+    {
+     "file": "02-materiale-compozite.md",
+     "title": "Materiale compozite",
+     "lines": [
+      603,
+      733
+     ],
+     "chars": 11022,
+     "figures": 3,
+     "headings": [
+      "Materiale compozite",
+      "Materiale termoplastice",
+      "Cauciucurile (elastomerii)",
+      "Materiale spongioase sau structuri de tip \"fagure\"",
+      "Diverse alte materiale"
+     ]
+    },
+    {
+     "file": "03-3-2-incarcari-aplicate-pe-structura-celulei-aero.md",
+     "title": "3.2. Încărcări aplicate pe structura celulei aeronavei",
+     "lines": [
+      734,
+      921
+     ],
+     "chars": 14787,
+     "figures": 7,
+     "headings": [
+      "3.2. Încărcări aplicate pe structura celulei aeronavei",
+      "Factorul de siguranță",
+      "3.3. Asamblări de aviație",
+      "Asamblări nedemontabile",
+      "Asamblări nituite",
+      "Asamblări sudate",
+      "Asamblări lipite",
+      "Asamblări încleiate",
+      "Asamblări demontabile",
+      "Asamblări cu filet",
+      "Asamblări cu element deformabil (cu șplint)"
+     ]
+    },
+    {
+     "file": "04-asamblari-cu-element-elastic-cu-arc.md",
+     "title": "Asamblări cu element elastic (cu arc)",
+     "lines": [
+      922,
+      1072
+     ],
+     "chars": 8264,
+     "figures": 9,
+     "headings": [
+      "Asamblări cu element elastic (cu arc)",
+      "Siguranțarea asamblărilor filetate",
+      "3.4. Tratamente termice",
+      "3.5. Acoperiri de suprafață"
+     ]
+    },
+    {
+     "file": "05-3-6-constructia-aripii-in-consola.md",
+     "title": "3.6. Construcția aripii în consolă",
+     "lines": [
+      1073,
+      1119
+     ],
+     "chars": 2837,
+     "figures": 1,
+     "headings": [
+      "3.6. Construcția aripii în consolă",
+      "3.6.1. Învelișul",
+      "3.6.2. Lisele (grinzi longitudinale)",
+      "3.6.3. Nervurile",
+      "Suprafețe de stabilizare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "04-ampenajul",
+   "number": 4,
+   "part": 1,
+   "title": "4. Ampenajul",
+   "lines": [
+    1120,
+    1649
+   ],
+   "leaves": [
+    {
+     "file": "01-4-ampenajul.md",
+     "title": "4. Ampenajul",
+     "lines": [
+      1120,
+      1276
+     ],
+     "chars": 12561,
+     "figures": 11,
+     "headings": [
+      "4. Ampenajul",
+      "Deriva",
+      "Axele avionului",
+      "Axa longitudinală",
+      "Axa transversală",
+      "Axa verticală",
+      "4.1. Suprafețe de control",
+      "Suprafețe de control primare",
+      "Controlul tangajului"
+     ]
+    },
+    {
+     "file": "02-controlul-ruliului.md",
+     "title": "Controlul ruliului",
+     "lines": [
+      1277,
+      1352
+     ],
+     "chars": 5970,
+     "figures": 4,
+     "headings": [
+      "Controlul ruliului",
+      "Controlul girației",
+      "Limitele de mișcare ale suprafețelor de control"
+     ]
+    },
+    {
+     "file": "03-rezonanta-suprafetelor-de-control-flutter.md",
+     "title": "Rezonanța suprafețelor de control (Flutter)",
+     "lines": [
+      1353,
+      1387
+     ],
+     "chars": 3329,
+     "figures": 2,
+     "headings": [
+      "Rezonanța suprafețelor de control (Flutter)"
+     ]
+    },
+    {
+     "file": "04-compensatoarele-de-efort.md",
+     "title": "Compensatoarele de efort",
+     "lines": [
+      1388,
+      1489
+     ],
+     "chars": 9735,
+     "figures": 7,
+     "headings": [
+      "Compensatoarele de efort",
+      "Compensatorul balansier",
+      "Compensatorul contra-balansier",
+      "Suprafețe secundare (de hipersustentație)"
+     ]
+    },
+    {
+     "file": "05-flapsurile.md",
+     "title": "Flapsurile",
+     "lines": [
+      1490,
+      1557
+     ],
+     "chars": 5336,
+     "figures": 6,
+     "headings": [
+      "Flapsurile"
+     ]
+    },
+    {
+     "file": "06-voletii-de-bord-de-atac.md",
+     "title": "Voleții de bord de atac",
+     "lines": [
+      1558,
+      1609
+     ],
+     "chars": 6049,
+     "figures": 4,
+     "headings": [
+      "Voleții de bord de atac",
+      "Frânele aerodinamice"
+     ]
+    },
+    {
+     "file": "07-blocaje-ale-suprafetelor-de-comanda.md",
+     "title": "Blocaje ale suprafețelor de comandă",
+     "lines": [
+      1610,
+      1649
+     ],
+     "chars": 3242,
+     "figures": 4,
+     "headings": [
+      "Blocaje ale suprafețelor de comandă"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "05-trenul-de-aterizare",
+   "number": 5,
+   "part": 1,
+   "title": "5. Trenul de aterizare",
+   "lines": [
+    1650,
+    2243
+   ],
+   "leaves": [
+    {
+     "file": "01-5-trenul-de-aterizare.md",
+     "title": "5. Trenul de aterizare",
+     "lines": [
+      1650,
+      1805
+     ],
+     "chars": 11441,
+     "figures": 10,
+     "headings": [
+      "5. Trenul de aterizare",
+      "5.1. Funcțiile trenului de aterizare",
+      "Trenul de aterizare, în funcție de configurație poate fi:",
+      "Trenul de aterizare indiferent de configurație poate fi fix sau escamotabil"
+     ]
+    },
+    {
+     "file": "02-5-2-roata-de-bot.md",
+     "title": "5.2. Roata de bot",
+     "lines": [
+      1806,
+      1885
+     ],
+     "chars": 7344,
+     "figures": 5,
+     "headings": [
+      "5.2. Roata de bot",
+      "Roata de coadă (bechia)",
+      "5.3. Trenul de aterizare escamotabil"
+     ]
+    },
+    {
+     "file": "03-5-4-anvelope.md",
+     "title": "5.4. Anvelope",
+     "lines": [
+      1886,
+      1959
+     ],
+     "chars": 5606,
+     "figures": 2,
+     "headings": [
+      "5.4. Anvelope"
+     ]
+    },
+    {
+     "file": "04-5-5-acvaplanarea.md",
+     "title": "5.5. Acvaplanarea",
+     "lines": [
+      1960,
+      2007
+     ],
+     "chars": 3186,
+     "figures": 2,
+     "headings": [
+      "5.5. Acvaplanarea",
+      "5.6. Sistemul de frânare"
+     ]
+    },
+    {
+     "file": "05-5-6-1-elemente-de-hidraulica.md",
+     "title": "5.6.1. Elemente de hidraulică",
+     "lines": [
+      2008,
+      2179
+     ],
+     "chars": 11402,
+     "figures": 4,
+     "headings": [
+      "5.6.1. Elemente de hidraulică",
+      "Fluidele minerale",
+      "Fluidele sintetice (polialfaoleine)",
+      "Fluidele pe bază de fosfați esterici",
+      "Amestecarea fluidelor:",
+      "Verificarea regulată a sistemului hidraulic:"
+     ]
+    },
+    {
+     "file": "06-sisteme-anti-givraj.md",
+     "title": "Sisteme anti givraj",
+     "lines": [
+      2180,
+      2243
+     ],
+     "chars": 5854,
+     "figures": 4,
+     "headings": [
+      "Sisteme anti givraj",
+      "Mod de prevenire:"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "06-motoare-prezentare-generala",
+   "number": 6,
+   "part": 1,
+   "title": "6. Motoare - Prezentare generală",
+   "lines": [
+    2244,
+    3909
+   ],
+   "leaves": [
+    {
+     "file": "01-6-motoare-prezentare-generala.md",
+     "title": "6. Motoare - Prezentare generală",
+     "lines": [
+      2244,
+      2448
+     ],
+     "chars": 15357,
+     "figures": 8,
+     "headings": [
+      "6. Motoare - Prezentare generală",
+      "6.2. Motorul cu ardere internă cu piston în 4 timpi",
+      "6.2.1. Construcția generală"
+     ]
+    },
+    {
+     "file": "02-6-2-2-compresia-motorului.md",
+     "title": "6.2.2. Compresia motorului",
+     "lines": [
+      2449,
+      2486
+     ],
+     "chars": 3766,
+     "figures": 1,
+     "headings": [
+      "6.2.2. Compresia motorului",
+      "6.2.3. Supapele și distribuția"
+     ]
+    },
+    {
+     "file": "03-6-2-4-aprinderea-si-arderea.md",
+     "title": "6.2.4. Aprinderea și Arderea",
+     "lines": [
+      2487,
+      2556
+     ],
+     "chars": 7860,
+     "figures": 3,
+     "headings": [
+      "6.2.4. Aprinderea și Arderea",
+      "6.2.5. Sistemul de evacuare"
+     ]
+    },
+    {
+     "file": "04-6-2-6-sistemul-de-racire-al-motorului.md",
+     "title": "6.2.6. Sistemul de răcire al motorului",
+     "lines": [
+      2557,
+      2697
+     ],
+     "chars": 10413,
+     "figures": 5,
+     "headings": [
+      "6.2.6. Sistemul de răcire al motorului",
+      "Răcirea cu aer",
+      "Mecanismul de control al răcirii cu aer",
+      "Temperatura chiulaselor cilindrilor"
+     ]
+    },
+    {
+     "file": "05-6-2-7-ventilarea-cabinei-sistemul-de-incalzire.md",
+     "title": "6.2.7. Ventilarea cabinei, sistemul de încălzire",
+     "lines": [
+      2698,
+      2816
+     ],
+     "chars": 8930,
+     "figures": 2,
+     "headings": [
+      "6.2.7. Ventilarea cabinei, sistemul de încălzire",
+      "Prezența monoxidului de carbon",
+      "Sistemul de ungere al motorului",
+      "Rolul uleiului din motor",
+      "Proprietățile uleiului"
+     ]
+    },
+    {
+     "file": "06-6-2-8-sisteme-de-ungere.md",
+     "title": "6.2.8. Sisteme de ungere",
+     "lines": [
+      2817,
+      2848
+     ],
+     "chars": 3138,
+     "figures": 1,
+     "headings": [
+      "6.2.8. Sisteme de ungere"
+     ]
+    },
+    {
+     "file": "07-filtrele-de-ulei.md",
+     "title": "Filtrele de ulei",
+     "lines": [
+      2849,
+      2985
+     ],
+     "chars": 10768,
+     "figures": 3,
+     "headings": [
+      "Filtrele de ulei",
+      "Schimburile de ulei",
+      "Funcționarea anormală a sistemului de ungere",
+      "Tipul uleiului",
+      "Cantitatea de ulei",
+      "Presiunea scăzută a uleiului",
+      "Temperatura ridicată a uleiului",
+      "Aparatul indicator al presiunii uleiului - defect",
+      "Presiune ridicată a uleiului",
+      "Presiune scăzută sau fluctuantă a uleiului",
+      "Pierderea treptată a uleiului",
+      "Sistemul de aprindere al motorului"
+     ]
+    },
+    {
+     "file": "08-starterul-demarorul.md",
+     "title": "Starterul (demarorul)",
+     "lines": [
+      2986,
+      3045
+     ],
+     "chars": 6982,
+     "figures": 1,
+     "headings": [
+      "Starterul (demarorul)",
+      "Atenționare:",
+      "Cuplajul de impuls"
+     ]
+    },
+    {
+     "file": "09-utilizarea-comutatorului-aprinderii-cheia-magnet.md",
+     "title": "Utilizarea comutatorului aprinderii (cheia magnetourilor)",
+     "lines": [
+      3046,
+      3137
+     ],
+     "chars": 10706,
+     "figures": 5,
+     "headings": [
+      "Utilizarea comutatorului aprinderii (cheia magnetourilor)",
+      "Atenționare:",
+      "ANSAMBLU RUPTOR-DISTRIBUITOR CU AVANS CENTRIFUGAL ȘI VACUUMATIC",
+      "Sisteme moderne de aprindere"
+     ]
+    },
+    {
+     "file": "10-6-2-9-carburatorul-motorului.md",
+     "title": "6.2.9. Carburatorul motorului",
+     "lines": [
+      3138,
+      3175
+     ],
+     "chars": 3960,
+     "figures": 1,
+     "headings": [
+      "6.2.9. Carburatorul motorului"
+     ]
+    },
+    {
+     "file": "11-carburatorul-cu-plutitor.md",
+     "title": "Carburatorul cu plutitor",
+     "lines": [
+      3176,
+      3281
+     ],
+     "chars": 8019,
+     "figures": 3,
+     "headings": [
+      "Carburatorul cu plutitor",
+      "Pompa de repriză",
+      "Sistemul de ralanti",
+      "Controlul amestecului",
+      "Folosirea controlului amestecului în urcare"
+     ]
+    },
+    {
+     "file": "12-folosirea-controlului-amestecului-la-altitudinea.md",
+     "title": "Folosirea controlului amestecului la altitudinea de croazieră",
+     "lines": [
+      3282,
+      3398
+     ],
+     "chars": 8600,
+     "figures": 4,
+     "headings": [
+      "Folosirea controlului amestecului la altitudinea de croazieră",
+      "Folosirea controlului amestecului în urcare și decolare",
+      "Amestecuri bogate și sărace",
+      "Zborul la altitudini mari",
+      "Exemplu:",
+      "Combustia anormală"
+     ]
+    },
+    {
+     "file": "13-detonatia.md",
+     "title": "Detonația",
+     "lines": [
+      3399,
+      3493
+     ],
+     "chars": 9723,
+     "figures": 2,
+     "headings": [
+      "Detonația",
+      "Autoaprinderea",
+      "Givrajul carburatorului",
+      "Gheața de impact",
+      "Gheața de depunere (datorită vaporizării benzinei)",
+      "Depunerea de gheață pe clapeta de admisie",
+      "Apariția gheții la carburator"
+     ]
+    },
+    {
+     "file": "14-incalzirea-carburatorului.md",
+     "title": "Încălzirea carburatorului",
+     "lines": [
+      3494,
+      3548
+     ],
+     "chars": 4746,
+     "figures": 1,
+     "headings": [
+      "Încălzirea carburatorului",
+      "Încălzirea carburatorului la coborâre și apropiere",
+      "Încălzirea carburatorului la sol"
+     ]
+    },
+    {
+     "file": "15-sistemul-de-injectie-a-combustibilului.md",
+     "title": "Sistemul de injecție a combustibilului",
+     "lines": [
+      3549,
+      3637
+     ],
+     "chars": 7773,
+     "figures": 1,
+     "headings": [
+      "Sistemul de injecție a combustibilului",
+      "Avantajele sistemului de injecție cu benzină:",
+      "Dezavantajele sistemului de injecție:",
+      "Combustibili de aviație",
+      "6.2.10. Tipuri de combustibili",
+      "Benzina de aviație AVGAS",
+      "Benzina auto MOGAS"
+     ]
+    },
+    {
+     "file": "16-calitatea-combustibilului.md",
+     "title": "Calitatea combustibilului",
+     "lines": [
+      3638,
+      3705
+     ],
+     "chars": 5199,
+     "figures": 1,
+     "headings": [
+      "Calitatea combustibilului",
+      "Condensul și impuritățile",
+      "Apa în rezervoarele de combustibil"
+     ]
+    },
+    {
+     "file": "17-managementul-combustibilului.md",
+     "title": "Managementul combustibilului",
+     "lines": [
+      3706,
+      3723
+     ],
+     "chars": 2504,
+     "figures": 0,
+     "headings": [
+      "Managementul combustibilului"
+     ]
+    },
+    {
+     "file": "18-sistemul-de-combustibil.md",
+     "title": "Sistemul de combustibil",
+     "lines": [
+      3724,
+      3797
+     ],
+     "chars": 3928,
+     "figures": 2,
+     "headings": [
+      "Sistemul de combustibil"
+     ]
+    },
+    {
+     "file": "19-rezervoarele-de-combustibil.md",
+     "title": "Rezervoarele de combustibil",
+     "lines": [
+      3798,
+      3909
+     ],
+     "chars": 10541,
+     "figures": 1,
+     "headings": [
+      "Rezervoarele de combustibil",
+      "Selectarea rezervorului de combustibil",
+      "Pompe auxiliare de combustibil",
+      "Litrometrul de combustibil",
+      "Realimentarea cu combustibil"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "07-elicea",
+   "number": 7,
+   "part": 1,
+   "title": "7. Elicea",
+   "lines": [
+    3910,
+    4470
+   ],
+   "leaves": [
+    {
+     "file": "01-7-elicea.md",
+     "title": "7. Elicea",
+     "lines": [
+      3910,
+      4131
+     ],
+     "chars": 15651,
+     "figures": 11,
+     "headings": [
+      "7. Elicea",
+      "7.2. Principiu de funcționare",
+      "Eficiența elicelor",
+      "7.3. Pasul geometric al elicei",
+      "7.4. Pasul adevărat al elicei",
+      "7.5. Momente și forte generate de elice"
+     ]
+    },
+    {
+     "file": "02-7-5-1-cuplul-motor.md",
+     "title": "7.5.1. Cuplul motor",
+     "lines": [
+      4132,
+      4285
+     ],
+     "chars": 13411,
+     "figures": 6,
+     "headings": [
+      "7.5.1. Cuplul motor",
+      "7.5.2. Efectul giroscopic",
+      "Efectul de spirală",
+      "Efectul de încărcare asimetrică a palei(factorul \"P\"):",
+      "7.6. Tipuri de elice în funcție de pas"
+     ]
+    },
+    {
+     "file": "03-7-6-1-elicea-cu-pas-fix.md",
+     "title": "7.6.1. Elicea cu pas fix",
+     "lines": [
+      4286,
+      4323
+     ],
+     "chars": 2925,
+     "figures": 1,
+     "headings": [
+      "7.6.1. Elicea cu pas fix",
+      "Eficienta acestui tip de elice",
+      "7.6.2. Elicea cu pas variabil"
+     ]
+    },
+    {
+     "file": "04-elicea-cu-pas-reglabil-in-aer.md",
+     "title": "Elicea cu pas reglabil în aer",
+     "lines": [
+      4324,
+      4366
+     ],
+     "chars": 2990,
+     "figures": 2,
+     "headings": [
+      "Elicea cu pas reglabil în aer"
+     ]
+    },
+    {
+     "file": "05-elicea-de-tip-viteaza-constanta.md",
+     "title": "Elicea de tip vitează constantă",
+     "lines": [
+      4367,
+      4440
+     ],
+     "chars": 6197,
+     "figures": 2,
+     "headings": [
+      "Elicea de tip vitează constantă"
+     ]
+    },
+    {
+     "file": "06-tipuri-de-mecanisme-de-schimbare-a-pasului-elice.md",
+     "title": "Tipuri de Mecanisme de schimbare a pasului elicei",
+     "lines": [
+      4441,
+      4470
+     ],
+     "chars": 3143,
+     "figures": 2,
+     "headings": [
+      "Tipuri de Mecanisme de schimbare a pasului elicei",
+      "Cedarea regulatorului de ture"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "08-sistemele-aeronavei",
+   "number": 8,
+   "part": 1,
+   "title": "8. Sistemele aeronavei",
+   "lines": [
+    4471,
+    4998
+   ],
+   "leaves": [
+    {
+     "file": "01-8-sistemele-aeronavei.md",
+     "title": "8. Sistemele aeronavei",
+     "lines": [
+      4471,
+      4520
+     ],
+     "chars": 4526,
+     "figures": 1,
+     "headings": [
+      "8. Sistemele aeronavei",
+      "8.1. Sistemul electric",
+      "Definiții",
+      "8.1.1. Introducere",
+      "8.1.2. Bara colectoare"
+     ]
+    },
+    {
+     "file": "02-8-1-3-bateria.md",
+     "title": "8.1.3. Bateria",
+     "lines": [
+      4521,
+      4607
+     ],
+     "chars": 9559,
+     "figures": 4,
+     "headings": [
+      "8.1.3. Bateria"
+     ]
+    },
+    {
+     "file": "03-8-1-4-alternatorul-si-generatorul.md",
+     "title": "8.1.4. Alternatorul și generatorul",
+     "lines": [
+      4608,
+      4650
+     ],
+     "chars": 4708,
+     "figures": 2,
+     "headings": [
+      "8.1.4. Alternatorul și generatorul",
+      "Avantajele unui alternator:",
+      "Dezavantajele unui alternator"
+     ]
+    },
+    {
+     "file": "04-8-1-5-energia-statica.md",
+     "title": "8.1.5. Energia statică",
+     "lines": [
+      4651,
+      4686
+     ],
+     "chars": 4198,
+     "figures": 1,
+     "headings": [
+      "8.1.5. Energia statică",
+      "Sisteme de descărcare a energiei statice",
+      "Descărcarea energiei statice la aterizare",
+      "Protecție împotriva interferențelor"
+     ]
+    },
+    {
+     "file": "05-8-1-6-ampermetrul.md",
+     "title": "8.1.6. Ampermetrul",
+     "lines": [
+      4687,
+      4786
+     ],
+     "chars": 7688,
+     "figures": 3,
+     "headings": [
+      "8.1.6. Ampermetrul",
+      "Ampermetrul de zero - stânga",
+      "Ampermetrul de centru-zero",
+      "Componente electrice",
+      "Contactul general"
+     ]
+    },
+    {
+     "file": "06-8-1-7-alarme-disjunctoare-si-sigurante.md",
+     "title": "8.1.7. Alarme, disjunctoare și siguranțe",
+     "lines": [
+      4787,
+      4816
+     ],
+     "chars": 2931,
+     "figures": 2,
+     "headings": [
+      "8.1.7. Alarme, disjunctoare și siguranțe"
+     ]
+    },
+    {
+     "file": "07-releele.md",
+     "title": "Releele",
+     "lines": [
+      4817,
+      4868
+     ],
+     "chars": 5778,
+     "figures": 1,
+     "headings": [
+      "Releele",
+      "Mufă externă de energie",
+      "Defecțiuni electrice"
+     ]
+    },
+    {
+     "file": "08-sisteme-electrice-tipice.md",
+     "title": "Sisteme electrice tipice",
+     "lines": [
+      4869,
+      4951
+     ],
+     "chars": 3902,
+     "figures": 1,
+     "headings": [
+      "Sisteme electrice tipice"
+     ]
+    },
+    {
+     "file": "09-8-2-sistemul-de-vacuum.md",
+     "title": "8.2. Sistemul de vacuum",
+     "lines": [
+      4952,
+      4998
+     ],
+     "chars": 3115,
+     "figures": 2,
+     "headings": [
+      "8.2. Sistemul de vacuum",
+      "8.2.1. Pompa de vacuum",
+      "Defecțiuni ale sistemului de vacuum",
+      "Filtrul de aer blocat",
+      "Insuficiența pompei de vacuum",
+      "Presiune în exces"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "09-instrumentele-aeronavei",
+   "number": 9,
+   "part": 1,
+   "title": "9. Instrumentele aeronavei",
+   "lines": [
+    4999,
+    5578
+   ],
+   "leaves": [
+    {
+     "file": "01-9-instrumentele-aeronavei.md",
+     "title": "9. Instrumentele aeronavei",
+     "lines": [
+      4999,
+      5082
+     ],
+     "chars": 6371,
+     "figures": 3,
+     "headings": [
+      "9. Instrumentele aeronavei",
+      "9.1. Instrumente și sisteme de indicare",
+      "9.2. Instrumente pentru măsurarea presiunii",
+      "9.2.1. Indicatorul de presiune al uleiului",
+      "9.2.2. Manometru de presiune în galeria de admisie",
+      "9.2.3. Indicatorul de presiune combustibil"
+     ]
+    },
+    {
+     "file": "02-9-3-instrumente-monitorizare-temperatura.md",
+     "title": "9.3. Instrumente monitorizare temperatură",
+     "lines": [
+      5083,
+      5158
+     ],
+     "chars": 7243,
+     "figures": 3,
+     "headings": [
+      "9.3. Instrumente monitorizare temperatură",
+      "9.3.1. Indicatorul de temperatură a uleiului",
+      "9.3.2. Indicatorul temperaturii chiulaselor cilindrilor (CHT).",
+      "9.3.3. Temperatura gazelor de evacuare (EGT)",
+      "9.4. Sistemul de măsurare a combustibilului",
+      "9.4.1. Litrometrele",
+      "9.4.2. Debitmetrul de combustibil (fuel flow)"
+     ]
+    },
+    {
+     "file": "03-9-5-echipamente-de-transmitere-a-pozitiei-aerona.md",
+     "title": "9.5. Echipamente de transmitere a poziției aeronavei sau transponder",
+     "lines": [
+      5159,
+      5206
+     ],
+     "chars": 4983,
+     "figures": 2,
+     "headings": [
+      "9.5. Echipamente de transmitere a poziției aeronavei sau transponder",
+      "9.6. Indicator RPM"
+     ]
+    },
+    {
+     "file": "04-9-7-masurarea-presiunii.md",
+     "title": "9.7. Măsurarea presiunii",
+     "lines": [
+      5207,
+      5294
+     ],
+     "chars": 8907,
+     "figures": 2,
+     "headings": [
+      "9.7. Măsurarea presiunii",
+      "Presiunea Statică",
+      "Presiunea Dinamică",
+      "Formula presiunii dinamice:",
+      "Presiunea totală",
+      "9.7.1. Sistemul static și tubul pitot",
+      "9.7.2. Măsurarea temperaturii",
+      "Marje de eroare"
+     ]
+    },
+    {
+     "file": "05-9-8-altimetrul.md",
+     "title": "9.8. Altimetrul",
+     "lines": [
+      5295,
+      5383
+     ],
+     "chars": 7111,
+     "figures": 1,
+     "headings": [
+      "9.8. Altimetrul",
+      "Atmosfera standard Internațională (ISA)",
+      "Eroare de Poziție (presiune)",
+      "Eroare indusă de manevră",
+      "Eroare barometrică",
+      "Eroare de temperatură",
+      "Blocaj și scurgeri"
+     ]
+    },
+    {
+     "file": "06-9-9-indicatorul-de-viteza-verticala.md",
+     "title": "9.9. Indicatorul de viteză verticală",
+     "lines": [
+      5384,
+      5443
+     ],
+     "chars": 9012,
+     "figures": 0,
+     "headings": [
+      "9.9. Indicatorul de viteză verticală",
+      "Principiul de funcționare",
+      "Indicator de viteză verticală bazat pe capsulă",
+      "9.9.1. Indicator de viteză verticală instantanee",
+      "Blocarea sistemului Pitot-static",
+      "Blocarea sistemul Pitot"
+     ]
+    },
+    {
+     "file": "07-9-10-indicatorul-de-viteza-a-aerului-vitezometru.md",
+     "title": "9.10. Indicatorul de viteză a aerului (vitezometrul)",
+     "lines": [
+      5444,
+      5522
+     ],
+     "chars": 7124,
+     "figures": 2,
+     "headings": [
+      "9.10. Indicatorul de viteză a aerului (vitezometrul)",
+      "Descrierea sistemului",
+      "Principiul de funcționare",
+      "Marcaje"
+     ]
+    },
+    {
+     "file": "08-9-10-1-viteza-indicata-ias-si-viteza-adevarata-t.md",
+     "title": "9.10.1. Viteza indicată (IAS) și Viteza adevărată (TAS)",
+     "lines": [
+      5523,
+      5578
+     ],
+     "chars": 5126,
+     "figures": 0,
+     "headings": [
+      "9.10.1. Viteza indicată (IAS) și Viteza adevărată (TAS)",
+      "Viteza indicată (IAS)",
+      "Viteza de aer calibrată (CAS)",
+      "Viteza adevărată (TAS)",
+      "Viteza față de sol (GS)",
+      "Sursa statică alternativă",
+      "Toleranțe și erori"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "10-magnetism-si-busole",
+   "number": 10,
+   "part": 1,
+   "title": "10. Magnetism și busole",
+   "lines": [
+    5579,
+    5678
+   ],
+   "leaves": [
+    {
+     "file": "01-10-magnetism-si-busole.md",
+     "title": "10. Magnetism și busole",
+     "lines": [
+      5579,
+      5678
+     ],
+     "chars": 9210,
+     "figures": 2,
+     "headings": [
+      "10. Magnetism și busole",
+      "10.1. Câmpul magnetic al pământului",
+      "Variații",
+      "Deviații",
+      "Declinații",
+      "10.2. Busola magnetică cu citire directă",
+      "Principii de funcționare",
+      "Înclinația magnetică și erorile busolei",
+      "Erori de indicare la accelerare",
+      "Erori de indicare la virare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "11-instrumente-giroscopice",
+   "number": 11,
+   "part": 1,
+   "title": "11. Instrumente giroscopice",
+   "lines": [
+    5679,
+    5815
+   ],
+   "leaves": [
+    {
+     "file": "01-11-instrumente-giroscopice.md",
+     "title": "11. Instrumente giroscopice",
+     "lines": [
+      5679,
+      5700
+     ],
+     "chars": 4631,
+     "figures": 0,
+     "headings": [
+      "11. Instrumente giroscopice",
+      "Precesia",
+      "Giroscop vacuumatic",
+      "Giroscop electric"
+     ]
+    },
+    {
+     "file": "02-11-1-1-indicator-de-viraj-si-glisada.md",
+     "title": "11.1.1. Indicator de viraj și glisadă",
+     "lines": [
+      5701,
+      5726
+     ],
+     "chars": 3372,
+     "figures": 1,
+     "headings": [
+      "11.1.1. Indicator de viraj și glisadă"
+     ]
+    },
+    {
+     "file": "03-11-1-2-giroorizont.md",
+     "title": "11.1.2. Giroorizont",
+     "lines": [
+      5727,
+      5769
+     ],
+     "chars": 4035,
+     "figures": 1,
+     "headings": [
+      "11.1.2. Giroorizont",
+      "Construcție",
+      "Limitări"
+     ]
+    },
+    {
+     "file": "04-11-1-3-girodirectional.md",
+     "title": "11.1.3. Girodirecțional",
+     "lines": [
+      5770,
+      5815
+     ],
+     "chars": 4245,
+     "figures": 1,
+     "headings": [
+      "11.1.3. Girodirecțional",
+      "Principiul de funcționare",
+      "Eroi de indicare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "12-sisteme-de-comunicare",
+   "number": 12,
+   "part": 1,
+   "title": "12. Sisteme de comunicare",
+   "lines": [
+    5816,
+    5868
+   ],
+   "leaves": [
+    {
+     "file": "01-12-sisteme-de-comunicare.md",
+     "title": "12. Sisteme de comunicare",
+     "lines": [
+      5816,
+      5868
+     ],
+     "chars": 3706,
+     "figures": 1,
+     "headings": [
+      "12. Sisteme de comunicare",
+      "12.1 Moduri de transmisie:",
+      "12.1.1. VHF, HF și SATCOM",
+      "12.1.2. VHF-COM"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "13-echipamente-de-radio-navigatie",
+   "number": 13,
+   "part": 1,
+   "title": "13. Echipamente de radio navigație",
+   "lines": [
+    5869,
+    5908
+   ],
+   "leaves": [
+    {
+     "file": "01-13-echipamente-de-radio-navigatie.md",
+     "title": "13. Echipamente de radio navigație",
+     "lines": [
+      5869,
+      5908
+     ],
+     "chars": 2391,
+     "figures": 1,
+     "headings": [
+      "13. Echipamente de radio navigație"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "14-sisteme-de-alerta-si-sisteme-de-proximit",
+   "number": 14,
+   "part": 1,
+   "title": "14. Sisteme de alertă și sisteme de proximitate",
+   "lines": [
+    5909,
+    5974
+   ],
+   "leaves": [
+    {
+     "file": "01-14-sisteme-de-alerta-si-sisteme-de-proximitate.md",
+     "title": "14. Sisteme de alertă și sisteme de proximitate",
+     "lines": [
+      5909,
+      5974
+     ],
+     "chars": 7945,
+     "figures": 2,
+     "headings": [
+      "14. Sisteme de alertă și sisteme de proximitate",
+      "14.1.1. Sisteme de avertizare în zbor",
+      "Avertizare de viteză limită",
+      "Bibliografie"
+     ]
+    }
+   ]
+  }
+ ]
+}

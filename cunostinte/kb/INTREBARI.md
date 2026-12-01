@@ -1,0 +1,315 @@
+# Întrebări obișnuite → unde e răspunsul
+
+Folosit de `tools/kb.py` la căutare: `adresă: întrebare | întrebare`. Întrebări scrise ca de cineva care nu știe materia.
+
+- cga/01/01: care sunt părțile avionului | din ce părți e compus un avion | ce e celula avionului
+- cga/02/01: ce e fuzelajul | corpul avionului din ce e făcut
+- cga/02/02: de ce unele avioane au aripa sus și altele jos | ce tipuri de aripi există | aripa jos sau aripa sus
+- cga/02/03: la ce sunt barele care țin aripa | ce e hobana
+- cga/03/01: din ce sunt făcute avioanele | din ce material e avionul | avionul e din lemn sau din metal | de ce sunt avioanele din aluminiu
+- cga/03/02: avioane din fibră de sticlă sau carbon | ce e materialul compozit
+- cga/03/03: cât rezistă aripa până se rupe | se poate rupe aripa | ce e factorul de siguranță
+- cga/04/01: cum se mișcă avionul în sus jos stânga dreapta | cele trei axe ale avionului | ce e coada avionului | la ce e bună coada
+- cga/04/02: ce fac pedalele | la ce folosesc pedalele avionului | cum se înclină avionul | ce fac eleroanele
+- cga/04/03: tremură manșa la viteză mare | vibrează avionul | de ce vibrează comenzile | ce e flutter
+- cga/04/04: ce e trimul | cum fac să nu mai țin manșa apăsată
+- cga/04/05: ce sunt flapsurile | chestiile care coboară de pe aripi la aterizare | la ce folosesc părțile care ies din aripă la aterizare și decolare
+- cga/04/06: plăcile care se ridică pe aripă și frânează | ce sunt frânele aerodinamice
+- cga/04/07: de ce se blochează comenzile când e parcat | cum asigur avionul parcat
+- cga/05/01: ce tipuri de roți are avionul | trenul de aterizare la ce e bun
+- cga/05/02: roata în față sau roata în spate care e mai bună | ce e bechia | de ce se ascund roțile
+- cga/05/03: cum verific cauciucurile avionului | anvelope uzate
+- cga/05/04: nu pot frâna pe pista udă | roțile alunecă pe apă | cum frânează avionul | alunecă avionul pe pistă udă | ce e acvaplanarea
+- cga/05/05: ce lichid de frână se pune | ulei hidraulic
+- cga/05/06: cum scap de gheața de pe avion | sistem antigheață dezgheț
+- cga/06/01: cum funcționează motorul avionului | ce fel de motor are un avion mic | motor în patru timpi
+- cga/06/03: cum se aprinde benzina în motor | bujii
+- cga/06/04: motorul s-a încins la urcare | cum se răcește motorul | motorul se supraîncălzește ce fac | de ce se încălzește motorul
+- cga/06/05: cum dau căldură în cabină | ce face uleiul în motor | miros de gaze în cabină
+- cga/06/07: când schimb uleiul | presiunea uleiului scade ce fac | ce fac dacă nu mai am ulei | cât ulei pun
+- cga/06/08: cum se învârte motorul la pornire | demarorul
+- cga/06/09: verific bujiile și scânteile înainte de decolare | scade turația la verificare | de ce are motorul două magnetouri | cum verific magnetourile | cheia de contact
+- cga/06/10: ce e carburatorul | cum se amestecă benzina cu aerul
+- cga/06/11: cum funcționează carburatorul | ce face maneta de gaze | amestecul la urcare
+- cga/06/12: la ce e maneta de amestec | cum fac să consum mai puțină benzină | când sărăcesc amestecul | cât scade puterea motorului la înălțime
+- cga/06/13: de ce bate motorul | detonație | de ce îngheață carburatorul vara
+- cga/06/14: când trag încălzirea carburatorului | butonul de încălzire carburator
+- cga/06/15: ce benzină se pune în avion | de ce nu pot pune orice benzină | pot pune benzină de mașină în avion | ce culoare are benzina de avion
+- cga/06/16: apă în benzină | de ce se scurge benzină înainte de zbor | cum verific benzina
+- cga/06/17: cum nu rămân fără benzină | rămân fără benzină în zbor | cum știu cât combustibil mai am
+- cga/06/19: pot avea încredere în indicatorul de combustibil | litrometrul | cum alimentez avionul | din ce rezervor consum | cum schimb rezervorul | indicatorul de benzină minte
+- cga/07/01: cum trage elicea avionul | de ce are elice
+- cga/07/02: de ce apăs pedala când pun gaz | de ce trage avionul într-o parte din cauza elicei | de ce fuge avionul la stânga | efectul elicei asupra avionului
+- cga/07/03: ce e pasul elicei | elice fixă sau variabilă
+- cga/07/05: elice cu turație constantă | la ce e maneta albastră
+- cga/08/01: cum are avionul curent electric | sistemul electric al avionului
+- cga/08/02: cât ține bateria avionului | bateria
+- cga/08/03: ce face alternatorul | cum se încarcă bateria
+- cga/08/04: de ce se aud pârâituri în căști | electricitate statică avion
+- cga/08/05: cum citesc ampermetrul | de unde știu că nu încarcă bateria
+- cga/08/06: a sărit o siguranță ce fac
+- cga/08/07: s-a aprins becul roșu de alternator | ce fac dacă rămân fără curent în zbor | s-a stricat alternatorul | pană de curent în avion
+- cga/08/09: ce e pompa de vid | nu mai merg instrumentele cu giroscop
+- cga/09/01: ce instrumente are avionul | ce sunt ceasurile din bord
+- cga/09/02: ce temperatură trebuie să aibă motorul | indicatoare de temperatură
+- cga/09/03: ce e transponderul | cum arată turația
+- cga/09/04: la ce e țeava de pe aripă | ce e tubul pitot | ce se întâmplă dacă se înfundă tubul pitot
+- cga/09/05: cum știe avionul la ce înălțime e | cum merge altimetrul | de ce arată altimetrul greșit | instrumentul care arată înălțimea
+- cga/09/06: nu se mai mișcă acul vitezometrului | instrumente blocate pitot înfundat | de unde știu cât de repede urc sau cobor | variometru
+- cga/09/07: cum știe avionul cu ce viteză merge | ce înseamnă culorile de pe vitezometru | cum merge vitezometrul | de ce are verde galben și roșu ceasul de viteză
+- cga/09/08: de ce viteza de pe ceas nu e viteza reală | care e viteza adevărată
+- cga/10/01: cum funcționează busola avionului | de ce se învârte busola aiurea în viraj | de ce greșește busola
+- cga/11/01: ce e un giroscop | cum merge giroscopul
+- cga/11/02: ce e bila de pe bord | instrumentul pentru viraj | cum știu că virajul e corect
+- cga/11/03: cum știu dacă avionul e drept când nu văd afară | ce e orizontul artificial
+- cga/11/04: ceasul care arată direcția | de ce trebuie reglat girodirecționalul
+- cga/13/01: cu ce se orientează avionul | aparate de navigație radio
+- cga/14/01: ce avertizări sună în avion | cum mă avertizează avionul că merg prea încet | alarmă de coliziune
+- com/02/01: cum merge radioul din avion | stația radio
+- com/02/02: cum schimb frecvența la radio | ce frecvență pun
+- com/02/03: cum vorbesc corect la radio | cum țin microfonul | radioul nu mai merge ce verific
+- com/02/04: de ce zic piloții alfa bravo charlie | cum se spun literele și cifrele la radio | alfabetul piloților | cum spun ora la radio
+- com/02/06: ce înseamnă roger wilco standby | cuvinte folosite de piloți la radio
+- com/02/09: ce înseamnă qnh qfe qdm
+- com/02/10: ce mesaje au prioritate la radio | cum îmi spun indicativul pe scurt | cât de bine mă aude turnul | verificare radio cum se aude de la unu la cinci
+- com/02/11: când raportez turnului | puncte de raportare pe tur de pistă | trec pe altă frecvență
+- com/02/12: ce e atis | ce trebuie să repet turnului | vremea la aeroport prin radio
+- com/02/13: ce zic la stație când vreau să aterizez | cer aterizarea | cum vorbesc prima dată cu turnul | ce zic turnului ca să decolez | ce spun la radio la decolare și aterizare | cum cer voie să pornesc motorul | exemplu de convorbire cu turnul
+- com/03/01: ce fac întâi dacă am o urgență | ce fac dacă apare o problemă în zbor | când cer ajutor la radio
+- com/03/02: ce spun la radio dacă am o problemă gravă | ce înseamnă mayday | cum cer ajutor | diferența dintre mayday și pan pan | exemplu de mesaj de pericol
+- com/03/03: ce fac dacă nu mai merge radioul | nu mai aud turnul
+- com/03/05: ce înseamnă luminile de la turn | turnul îmi face semne cu lumina | lumină roșie de la turn | lumină verde de la turn
+- com/03/06: ce înseamnă semnele desenate pe jos la aerodrom | pătratul roșu cu cruce galbenă
+- com/03/07: un avion militar zboară lângă mine ce vrea | mă interceptează un avion | dă din aripi lângă mine
+- com/04/04: de ce nu se aude radioul de departe | până unde bate radioul
+- la/p1-01/01: cine face regulile în aviație | ce e icao | cine controlează aviația
+- la/p1-02/01: pot să zbor oriunde vreau | am voie să zbor în altă țară
+- la/p1-02/03: ce acte trebuie să am în avion | ce documente iau la bord | hârtii la mine când zbor
+- la/p1-03/02: ce îmi trebuie ca să devin pilot | câți ani trebuie să am ca să fiu pilot | pot să iau pasageri | pot lua un prieten în avion | am voie să câștig bani ca pilot particular | cât e valabilă licența de pilot | ce materii sunt la examenul de pilot
+- la/p1-03/03: cum devin pilot de planor | licență de planor
+- la/p1-03/04: cum devin pilot de balon
+- la/p1-04/01: îmi trebuie certificat ca să vorbesc la radio | examen de radiotelefonist
+- la/p1-04/02: cât e valabil certificatul medical | ce fel de medical îmi trebuie | la ce doctor merg ca să fiu pilot | zbor cu ochelari certificat medical
+- la/p1-05/01: ce reguli am de respectat în zbor | cine e responsabil în avion | am voie să arunc ceva din avion | formații acrobații voie | la ce altitudini zbor în croazieră
+- la/p1-05/02: vine un avion drept spre mine | cine trece primul planor sau avion cu motor | cine are prioritate | doi piloți vin unul spre altul ce fac | cum depășesc alt avion | ce lumini aprind pe avion | cum evit ciocnirea
+- la/p1-05/03: trebuie să anunț pe cineva înainte să zbor | când depun plan de zbor | ce scriu în planul de zbor | trebuie plan de zbor | cât timp înainte de decolare anunț
+- la/p1-05/04: zbor razant peste casă | cât de aproape de case pot zbura | cât de jos am voie să zbor | cât de departe de nori trebuie să stau | pe ce vreme am voie să zbor | ce vizibilitate îmi trebuie | pot zbura noaptea | ce fac dacă se strică vremea în zbor
+- la/p1-05/05: ce e spațiul aerian controlat | ce clase de spațiu aerian sunt | unde am nevoie de voie de la turn
+- la/p1-06/01: ce înseamnă literele scrise pe avion | ce înseamnă yr | numărul de înmatriculare al avionului
+- la/p1-07/01: cum știu că avionul are voie să zboare | certificat de navigabilitate
+- la/p1-08/01: când trec pe altitudine standard | nivel de zbor
+- la/p1-08/02: ce cod pun pe transponder | cod de urgență pe transponder
+- la/p1-08/05: cine mă ghidează în zbor | ce face controlorul de trafic
+- la/p1-08/06: mi se termină combustibilul ce spun | sunt deturnat | avion răpit
+- la/p1-08/07: ce face turnul de control | cum zbor în jurul aerodromului
+- la/p1-09/01: cine îmi dă informații în zbor
+- la/p1-09/02: ce e aip | unde găsesc informații despre aeroporturi
+- la/p1-09/03: ce e un notam | cum aflu dacă e închisă o pistă
+- la/p1-10/01: ce e un aerodrom | aerodrom sau aeroport diferența
+- la/p1-10/02: cât de lungă e pista | ce distanțe are pista
+- la/p1-10/03: ce e mâneca aia de vânt | cum arată pista | ce e ciorapul de vânt
+- la/p1-10/04: ce înseamnă semnele de pe aerodrom | crucea albă pe pistă | cum arată pista închisă | unde mă opresc înainte de pistă
+- la/p1-10/05: ce înseamnă cifrele scrise pe pistă | numerele pistei | dungile albe de pe pistă | ce e pragul decalat
+- la/p1-11/02: cine mă caută dacă dispar
+- la/p1-11/03: vine cineva să mă caute dacă nu ajung | după cât timp încep să mă caute | când se dă alarma pentru un avion
+- la/p1-11/04: aud pe cineva strigând mayday ce fac | ce fac dacă am avut accident | am lovit ceva cu avionul | pe cine anunț după accident | aud pe altcineva că cere ajutor
+- la/p1-11/05: cum fac semne unui avion de salvare | ce semne fac pe pământ dacă m-am prăbușit
+- la/p2-01/01: cu ce diferă un ultraușor de un avion obișnuit | ce e un avion ultraușor | cât poate cântări un ultraușor | avion ultraușor sau avion normal
+- la/p2-02/01: ce am voie cu licență de ultraușor
+- la/p2-02/02: cum iau licența de ultraușor | câte ore îmi trebuie pentru ultraușor | vârsta pentru ultraușor
+- la/p2-02/03: cum prelungesc licența de ultraușor | mi-a expirat licența
+- met/01/01: din ce e făcut aerul | ce straturi are atmosfera | până unde e aer
+- met/01/02: ce e atmosfera standard
+- met/02/01: ce e presiunea aerului | de ce scade presiunea când urci
+- met/02/02: de ce se face frig când urci cu avionul | de ce e mai rece sus
+- met/02/03: ce e umezeala | ce e punctul de rouă
+- met/03/02: ce înseamnă aer instabil | când e aerul liniștit
+- met/04/01: ce e un ciclon | ce e un anticiclon | de ce bate vântul
+- met/04/03: de unde bate vântul | cum se măsoară vântul | zbor spre presiune joasă
+- met/04/05: de ce e vântul mai slab la sol | vântul la sol față de sus
+- met/04/06: de ce bate vântul de la mare ziua și invers noaptea | ce e briza | ce e vântul de forfecare
+- met/04/07: e periculos să zbor la munte | zbor lângă munți când bate vântul | vânt la munte
+- met/05/01: din ce sunt făcuți norii | cum se formează norii
+- met/05/02: de ce se zgâlțâie avionul după-amiaza la soare | termice | de unde vin curenții care ridică | la ce înălțime e baza norilor
+- met/05/03: ce feluri de nori sunt | cum se numesc norii
+- met/05/04: cum arată norii | cum recunosc norii
+- met/05/05: ce nori sunt răi pentru un avion mic | din ce nori plouă | de unde vine ploaia | cum e să zbori prin nori
+- met/05/06: de ce e ceață dimineața | de ce dispare ceața | cum apare ceața | de ce nu se vede departe
+- met/06/01: ce e o masă de aer
+- met/06/02: ce e un front | ce e un front rece
+- met/06/03: ce vreme e la un front | cum e vremea când vine frontul rece sau cald
+- met/07/01: cum se formează gheața pe avion | când se face gheață pe aripi | ce tipuri de gheață
+- met/07/02: de ce e rea gheața pe avion | ce pățește avionul dacă prinde gheață | cum evit gheața
+- met/08/01: cum apare o furtună | cum se formează furtuna
+- met/08/02: de ce e periculoasă furtuna | ce se întâmplă într-o furtună | grindină fulgere
+- met/09/01: cum e vremea în românia | vânturi în românia
+- met/10/01: ce e altitudinea | diferența între înălțime și altitudine
+- met/10/02: de ce trebuie să schimb cifrele la altimetru | cum reglez altimetrul | ce pun la altimetru
+- met/11/01: cum citesc o hartă meteo
+- met/11/03: unde aflu vremea înainte de zbor
+- met/11/05: ce înseamnă șirul de litere și cifre cu vremea | cum citesc un metar | raportul de vreme al aeroportului
+- met/11/06: cum aflu cum va fi vremea | ce e un taf | prognoza pentru aeroport
+- met/12/01: ce e sigmet | avertizare de vreme rea
+- nav/p1-01/01: cum se orientează pilotul | ce e navigația
+- nav/p1-01/04: ce sunt latitudinea și longitudinea | coordonate
+- nav/p1-02/01: ce oră folosesc piloții | ce e ora utc zulu
+- nav/p1-02/03: când răsare și apune soarele | până la ce oră pot zbura seara
+- nav/p1-03/01: cât e o milă | cât înseamnă 100 de noduri în km | câți metri are un picior | transform noduri în kilometri
+- nav/p1-04/01: de ce arată busola altceva decât nordul | de ce sunt două norduri | ce e declinația
+- nav/p1-04/03: ce strică busola | telefonul lângă busolă
+- nav/p1-04/04: busola greșește la viraj
+- nav/p1-04/05: busola greșește când accelerez
+- nav/p1-05/01: de ce sunt hărțile diferite | ce e o proiecție
+- nav/p1-06/01: ce hartă folosesc la zbor
+- nav/p1-07/01: ce înseamnă semnele de pe hartă | simboluri hartă
+- nav/p1-07/02: zone pe unde nu am voie să zbor pe hartă | ce înseamnă d r p pe hartă
+- nav/p1-07/03: cum măsor distanța pe hartă
+- nav/p1-08/01: care e diferența dintre viteze | viteza față de sol
+- nav/p1-08/04: cum știu în ce direcție să merg dacă mă împinge vântul | ce e deriva | vântul mă abate din drum
+- nav/p1-08/05: cum calculez efectul vântului pe drum
+- nav/p1-09/05: cum calculez cât durează zborul | timp distanță viteză
+- nav/p1-09/06: cum calculez cât combustibil îmi trebuie
+- nav/p1-10/03: am ieșit de pe traseu cum mă întorc | cum corectez drumul | la ce oră ajung
+- nav/p1-10/04: cum citesc harta în zbor
+- nav/p1-10/05: după ce mă uit pe jos când zbor | repere pe sol
+- nav/p1-10/06: nu recunosc nimic pe jos | ce fac dacă m-am rătăcit | nu știu unde sunt | m-am pierdut în zbor
+- nav/p1-10/07: cum îmi găsesc poziția când sunt pierdut
+- nav/p2-03/01: ce e ndb adf | radiofar
+- nav/p2-04/01: ce e un vor | cum mă ghidez după un vor
+- nav/p2-05/01: cum știu cât mai am până la aeroport cu aparatul | ce e dme
+- nav/p2-06/01: cum merge radarul | cum mă vede radarul
+- nav/p2-06/06: cum folosesc transponderul | butonul ident
+- nav/p2-07/01: pot să mă bazez doar pe gps | cum merge gps
+- nav/p2-07/02: de ce greșește gps-ul
+- ppz/01/02: cât cântărește benzina | cum încarc avionul
+- ppz/01/03: cât poate cântări avionul | ce greutate maximă are avionul | supraîncărcat
+- ppz/01/04: contează cum pun bagajele în avion | ce e centrul de greutate | unde pun greutatea în avion | prea multă greutate în spate
+- ppz/02/02: de ce merge mai slab avionul sus | viteza cea mai economică
+- ppz/02/03: oameni grei în avion ce se schimbă | avion greu decolează mai lung | ce înseamnă decolarea
+- ppz/02/04: de ce decolăm împotriva vântului | vânt din spate la decolare
+- ppz/02/05: aerodrom înalt la munte decolare | de ce vara avionul decolează mai greu | căldura și decolarea | aerul cald și avionul | aeroport la înălțime decolare
+- ppz/02/06: pot decola de pe iarbă | pistă cu iarbă sau noroi | pistă în pantă
+- ppz/02/07: cu ce viteză urc
+- ppz/02/08: cât de sus poate urca un avion | cât timp pot sta în aer | cu ce viteză merg ca să ajung mai departe
+- ppz/02/09: cât de departe planez fără motor | dacă se oprește motorul cad
+- ppz/02/10: cum aterizez | ce distanță îmi trebuie să aterizez
+- ppz/02/11: cum influențează vântul aterizarea
+- ppz/03/01: ce iau cu mine la zbor | ce pun în geantă la zbor
+- ppz/03/02: cum mă pregătesc de zbor | ce verific înainte să plec
+- ppz/03/03: pe unde nu am voie să zbor | zone interzise
+- ppz/03/05: câtă benzină iau | rezervă de benzină
+- ppz/03/06: la ce înălțime e sigur să zbor | unde aterizez dacă nu pot ajunge
+- ppz/03/08: ce fac cu planul de zbor după aterizare
+- ppz/03/09: cum îmi fac traseul pe hartă | cum desenez ruta
+- ppz/03/10: ce fac dacă se strică vremea în zbor | am intrat din greșeală în nori | mă zgâlțâie tare avionul | turbulență ce fac
+- ppz/03/15: cum îngheață carburatorul
+- ppz/03/16: motorul tușește | motorul merge neregulat și pierde turație | cum îmi dau seama că a înghețat carburatorul | motorul pierde putere gheață
+- ppz/03/17: cum evit gheața pe aripi
+- ppz/03/18: cum zbor dacă am gheață pe avion
+- ppz/03/19: pot ateriza pe ceață
+- ppz/03/20: cât de departe stau de un nor de furtună | cum ocolesc furtuna | zbor lângă furtună | cum îmi dau seama că vine o furtună
+- pu/02/01: ce boli nu mă lasă să fiu pilot | pot fi pilot dacă sunt bolnav | vizita medicală pentru piloți
+- pu/03/01: ce se întâmplă cu corpul dacă urc prea sus | ce pățesc la înălțime mare
+- pu/03/02: cum îmi dau seama că nu am destul oxigen | de la ce înălțime e periculos fără mască
+- pu/03/03: cât de repede leșin fără oxigen la 25000 | cât rezist fără oxigen | cât timp rămân conștient
+- pu/03/04: e periculos gazul de eșapament | intoxicație în cabină
+- pu/03/05: pasagerul respiră repede și îi furnică mâinile | cum calmez un pasager panicat | respir prea repede ce fac | de ce amețesc când mă sperii
+- pu/04/01: când pun masca de oxigen | cum folosesc oxigenul
+- pu/05/01: cum vede ochiul
+- pu/05/03: cum văd mai bine noaptea | cât durează să se obișnuiască ochii cu întunericul | de ce nu văd noaptea | soarele în ochi
+- pu/05/04: mă păcălesc ochii la aterizare | iluzii la aterizare | pista pare mai lungă
+- pu/06/02: de ce mi se înfundă urechile | mă dor urechile la coborâre
+- pu/06/03: îmi strică zgomotul auzul | de ce poartă căști piloții
+- pu/06/04: de ce îmi pierd simțul direcției când nu văd afară | nu știu dacă sunt drept sau înclinat
+- pu/06/05: de ce simt că virez deși merg drept | corpul mă minte
+- pu/07/01: de ce mi se face rău în avion | vomit în avion | cum scap de răul de avion
+- pu/08/01: lentile de contact pilot | pot zbura dacă am băut | pot zbura după scufundări | am voie să zbor dacă port ochelari sau lentile | ce nu am voie înainte de zbor
+- pu/08/02: pot zbura răcit
+- pu/08/03: ce mănânc înainte de zbor
+- pu/08/04: pot să zbor dacă iau pastile | medicamente și zbor | pot fuma | alcool și zbor | droguri
+- pu/08/05: ce mănânc înainte de zbor | pot zbura nemâncat | ce să mănânce un pilot
+- pu/08/06: pot zbura obosit
+- pu/08/07: ce spun pasagerilor | am grijă de pasageri
+- pu/08/08: ce nu am voie să transport | substanțe periculoase în avion
+- pu/08/10: am leșinat | cât trebuie să dorm
+- pu/08/13: diferența de fus orar corp | când nu am voie să zbor medical
+- pu/09/03: de ce nu sunt atent
+- pu/09/05: de ce uit lucruri în zbor
+- pu/09/06: cum iau decizii bune ca pilot
+- pu/09/07: cum evit greșelile
+- pu/09/10: ce fel de pilot e periculos | atitudini greșite ale piloților
+- pu/10/01: de ce sunt stresat
+- pu/10/02: mi-e frică să zbor | intru în panică la manșă
+- pu/10/03: ce face stresul | ce fac dacă sunt stresat în zbor | ce fac dacă intru în panică
+- pu/10/04: cum scap de stres
+- pz/01/01: ce legi ale fizicii folosește avionul
+- pz/02/01: ce forțe acționează pe avion | ce ține avionul în aer
+- pz/02/02: ce e portanța
+- pz/03/01: cum poate zbura ceva atât de greu | de ce zboară avionul | de ce nu cade avionul din cer | cum stă avionul în aer | cum zboară o bucată de metal
+- pz/03/03: de ce e aripa bombată | bernoulli
+- pz/03/05: ce e unghiul de atac
+- pz/04/01: ce frânează avionul în aer | rezistența aerului
+- pz/04/03: de ce fac aripile vârtejuri | ce e rezistența indusă
+- pz/04/04: la ce sunt vârfurile îndoite ale aripilor | de ce sunt aripile lungi
+- pz/06/02: cum funcționează elicea
+- pz/06/06: de ce trage avionul într-o parte la decolare | de ce fuge avionul stânga la decolare
+- pz/07/04: ce înseamnă avion stabil | de ce revine singur avionul
+- pz/08/01: ce face manșa | cum ridic botul
+- pz/08/02: cum virează avionul | ce fac eleroanele
+- pz/08/03: cum folosesc pedalele
+- pz/08/04: la ce sunt flapsurile | chestiile care coboară de pe aripi
+- pz/08/05: când scot flapsurile | flaps la decolare | flaps la aterizare
+- pz/08/06: ce e trimerul | spoilere
+- pz/09/01: cum zbor drept
+- pz/09/04: care e viteza cea mai mică | viteza pentru a sta mult în aer
+- pz/10/03: de ce urcă greu avionul vara | de ce urcă greu avionul încărcat
+- pz/10/04: vânt brusc la decolare sau aterizare
+- pz/11/01: cum coboară avionul
+- pz/11/02: cum planez cel mai departe | dacă se oprește motorul cad ca o piatră | avion fără motor
+- pz/11/03: vântul și planarea
+- pz/11/04: avionul nu vrea să atingă pista | de ce plutește avionul lângă pistă | ce e efectul de sol
+- pz/12/01: de ce se înclină avionul când virează | cum face avionul viraj
+- pz/12/02: de ce mă apasă în scaun la viraj | câți g într-un viraj
+- pz/12/03: pot cădea în viraj | viteza la viraj strâns
+- pz/13/01: ce se întâmplă dacă zbor prea încet | ce e angajarea | de ce cade avionul când merge încet
+- pz/13/02: botul prea sus și avionul se moaie | cum îmi dau seama că avionul e gata să cadă | ce fac când cade avionul | cum scap din angajare
+- pz/13/06: cum scap din vrie | ce e vria | avionul se învârte și cade
+- pz/13/07: cum aterizez când bate vântul din lateral | cum opresc după aterizare
+- pz/13/08: cum merg pe sol cu avionul | rulaj cu vânt
+- savannah/01/01: ce e savannah | pentru ce e făcut avionul savannah
+- savannah/02/01: ce motor are savannah | ce elice are savannah | cât ulei la savannah
+- savannah/02/02: ce benzină bag în savannah | câtă benzină încape în savannah | cât combustibil are savannah
+- savannah/02/03: cum se conduce savannah | flaps la savannah
+- savannah/02/05: cum e cabina savannah | pot deschide ușa la savannah | unde pun bagajele în savannah
+- savannah/02/06: cât de mare e savannah | câți cai are savannah | presiune în cauciucuri savannah
+- savannah/03/01: cât de încet pot zbura cu savannah | ce viteză maximă are savannah | cât de repede am voie cu savannah | câți oameni încap în savannah și cât pot cântări | pot face acrobații cu savannah | zbor noaptea cu savannah | vânt maxim savannah | cât de sus urcă savannah
+- savannah/04/02: cum calculez greutatea la savannah | cât pot încărca în savannah
+- savannah/05/01: cât de repede merge savannah | cât pot zbura cu un plin la savannah | cât consumă savannah | de câtă pistă are nevoie savannah | cât de repede urcă savannah | la ce viteză cade savannah
+- savannah/06/01: motorul savannah merge aiurea neregulat | se oprește motorul la savannah | foc la savannah | cum folosesc parașuta savannah | urgență savannah | vrie savannah
+- savannah/07/01: cu ce viteză vin la aterizare cu savannah | cum pornesc savannah | ce verific la savannah înainte de zbor | cum decolez cu savannah | cum aterizez cu savannah | cum opresc motorul savannah
+- savannah/08/01: cum parchez savannah | unde țin avionul savannah | cum leg savannah pe vânt | cum alimentez savannah | cum trag savannah la sol
+- savannah/09/01: ce etichete are savannah | culorile vitezometrului savannah
+- savannah/04/01: savannah dezechilibrat
+- pz/13/05: rafală la aterizare | cade o aripă la viraj
+- la/p1-01/02: ce înseamnă noapte în aviație
+- po/01/01: ce înseamnă incerfa alerfa detresfa | ce e o rănire gravă | ce diferență e între incident și accident | ce e ancheta
+- po/02/01: ce e MEL | pot zbura dacă nu merge un aparat | ce documente de la avion am la bord | am lovit o pasăre ce fac | trebuie să raportez dacă am lovit o pasăre
+- po/03/01: ce extinctor folosesc la foc în avion | cum folosesc stingătorul | a luat foc motorul la pornire | ce fac dacă iese fum în cabină | ce clase de incendiu există | ce culoare are extinctorul cu CO2
+- po/04/01: de ce se plâng vecinii de avioane | cum fac mai puțin zgomot cu avionul | unde nu am voie să fac zgomot
+- po/05/01: ce e incursiunea pe pistă | am intrat pe pistă fără aprobare | cum evit să decolez de pe pista greșită | unde opresc înainte de pistă
+- po/06/01: ce culoare au luminile de pe pistă | ce culoare au luminile pe taxiway | ce înseamnă X-ul galben | ce înseamnă X-ul alb | ce înseamnă săgețile galbene pe pistă | ce e pragul decalat
+- po/07/01: ce e microrafala | ce e microburst | cum recunosc un microburst | ce e vântul de forfecare | ce e virga
+- po/08/01: cât aștept după un avion mare la decolare | ce e turbulența de siaj | aerul tulburat lăsat de alt avion | cum evit vârtejurile unui avion mare | cum ies din turbulența de siaj
+- po/09/01: unde aterizez dacă se oprește motorul pe câmp | ce teren aleg la aterizare forțată | ce le spun pasagerilor înainte de zbor | ce e aterizarea preventivă | ce fac la aterizare pe apă
+- po/10/01: când umflu vesta de salvare | trebuie vestă de salvare peste apă | ce are barca de salvare | ce nu am voie când folosesc oxigen | se depresurizează cabina ce fac
+- po/11/01: când e pista contaminată | ce e zloata | ce înseamnă pistă udă și umedă | frânez pe zăpadă pe pistă | ce înseamnă codurile de frânare
+
+## Completări ULM
+- ulm/01/01: cine anchetează accidentele de avion | ce e RACR | ce e timpul bloc | ce acte trebuie să am la mine când zbor | ce legi reglementează zborul | am voie să dau drumul la parașutiști
+- ulm/02/01: cum se învârte rotorul la autogir | cum se înclină motodeltaplanul | ce leagă aripa de triciclu | ce arată culoarea bujiilor | ce fac dacă motorul detonează la urcare | când arată bine litrometrul
+- ulm/03/01: cum calculez încărcarea alară a motoparapantei | până la ce viteză pot trage comenzile până la capăt | ce e viteza de manevră
+- ulm/04/01: cum trebuie să fie pilotul ca să zboare în siguranță | cum mă uit după alte avioane | de ce văd ce mă aștept să văd | unde iau pulsul | ce fac cu cineva cu mâna ruptă | cum opresc o sângerare | cine decide dacă pot zbura azi
+- ulm/07/01: ce pun în fereastra altimetrului ca să văd înălțimea | ce avion lasă cel mai mult siaj | ce scriu la tipul zborului în planul de zbor | ce înseamnă T-ul alb | am întârziat la decolare ce fac | cum aterizez cu motoparapanta fără motor
+- ulm/08/01: viteza de angajare este proporțională cu ce | cum zboară drept o motoparapantă | cum corectez cuplul motorului
+- ulm/09/01: pe ce frecvență e turnul LRCN | pe ce frecvență strig mayday întâi
+- ulm/05/01: din ce direcție se măsoară vântul | direcția vântului față de nordul geografic | baza norilor din TAF

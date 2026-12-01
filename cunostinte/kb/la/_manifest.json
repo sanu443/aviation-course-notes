@@ -1,0 +1,1010 @@
+{
+ "slug": "la",
+ "folder": "AR-NCLA-ATO",
+ "source": "AR-NCLA-ATO/AR-NCLA-ATO.md",
+ "title_ro": "Legislație aeriană",
+ "title_en": "Air Law",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    226
+   ],
+   "leaves": [
+    {
+     "file": "01-aeroclubul-romaniei.md",
+     "title": "AEROCLUBUL ROMÂNIEI",
+     "lines": [
+      1,
+      109
+     ],
+     "chars": 10768,
+     "figures": 1,
+     "headings": [
+      "AEROCLUBUL ROMÂNIEI",
+      "NOTE DE CURS",
+      "LEGISLAȚIE AERONAUTICĂ",
+      "Lista de evidență a amendamentelor",
+      "Cuprins"
+     ]
+    },
+    {
+     "file": "02-aeroclubul-romaniei-cont.md",
+     "title": "AEROCLUBUL ROMÂNIEI (cont.)",
+     "lines": [
+      110,
+      181
+     ],
+     "chars": 9716,
+     "figures": 0,
+     "headings": []
+    },
+    {
+     "file": "03-introducere.md",
+     "title": "Introducere",
+     "lines": [
+      182,
+      226
+     ],
+     "chars": 8966,
+     "figures": 0,
+     "headings": [
+      "Introducere"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-01-generalitati",
+   "number": 1,
+   "part": 1,
+   "title": "1. Generalități",
+   "lines": [
+    227,
+    490
+   ],
+   "leaves": [
+    {
+     "file": "01-1-generalitati.md",
+     "title": "1. Generalități",
+     "lines": [
+      227,
+      315
+     ],
+     "chars": 9359,
+     "figures": 0,
+     "headings": [
+      "PARTEA I - LEGISLAȚIE AERONAUTICĂ GENERALĂ",
+      "1. Generalități",
+      "1.1. Organisme mondiale",
+      "1.1.1. Convenția de la Paris",
+      "1.1.2. Convenția de la Chicago",
+      "1.2. Organisme Europene",
+      "1.3. Nivelul Național"
+     ]
+    },
+    {
+     "file": "02-1-4-definitii-generale.md",
+     "title": "1.4. Definiții Generale",
+     "lines": [
+      316,
+      490
+     ],
+     "chars": 13945,
+     "figures": 0,
+     "headings": [
+      "1.4. Definiții Generale"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-02-conventia-de-la-chicago-conventia-aviati",
+   "number": 2,
+   "part": 1,
+   "title": "2. Convenția de la Chicago - Convenția Aviației Civile Internaționale",
+   "lines": [
+    491,
+    750
+   ],
+   "leaves": [
+    {
+     "file": "01-2-conventia-de-la-chicago-conventia-aviatiei-civ.md",
+     "title": "2. Convenția de la Chicago - Convenția Aviației Civile Internaționale",
+     "lines": [
+      491,
+      630
+     ],
+     "chars": 14076,
+     "figures": 0,
+     "headings": [
+      "2. Convenția de la Chicago - Convenția Aviației Civile Internaționale",
+      "2.1. Principiile generale și aplicarea Convenției",
+      "2.1.1. Suveranitatea",
+      "2.1.2. Teritoriul",
+      "2.1.3. Aeronavele civile și aeronavele de stat",
+      "2.1.4. Folosirea abuzivă a aviației civile",
+      "2.1.5. Survolul teritoriului Statelor contractante",
+      "2.1.6. Serviciile aeriene regulate",
+      "2.1.7. Cabotajul",
+      "2.1.8. Zonele interzise",
+      "2.1.9. Aterizarea pe un aeroport vamal",
+      "2.1.10. Aplicarea reglementărilor privind navigația aeriană",
+      "2.1.11. Regulile de zbor",
+      "2.1.12. Reglementările privind intrarea și ieșirea",
+      "2.1.13. Protecția împotriva propagării bolilor",
+      "2.1.14. Taxele de aeroport și drepturile similare",
+      "2.1.15. Controlul aeronavelor",
+      "2.1.16. Naționalitatea aeronavelor",
+      "2.1.17. Formalitățile vamale și de imigrare"
+     ]
+    },
+    {
+     "file": "02-2-1-18-taxele-vamale.md",
+     "title": "2.1.18. Taxele vamale",
+     "lines": [
+      631,
+      658
+     ],
+     "chars": 3754,
+     "figures": 0,
+     "headings": [
+      "2.1.18. Taxele vamale",
+      "2.1.19. Aeronavele aflate în primejdie",
+      "2.1.20. Anchetarea accidentelor",
+      "2.1.21. Instalațiile și sistemele standard de navigație aeriană"
+     ]
+    },
+    {
+     "file": "03-2-1-22-conditii-pe-care-sa-le-indeplineasca-aero.md",
+     "title": "2.1.22. Condiții pe care să le indeplinească aeronavele",
+     "lines": [
+      659,
+      750
+     ],
+     "chars": 5934,
+     "figures": 0,
+     "headings": [
+      "2.1.22. Condiții pe care să le indeplinească aeronavele",
+      "Documentele obligatorii la bordul aeronavelor",
+      "Aparatura de radiocomunicații a aeronavelor",
+      "Certificatele de navigabilitate",
+      "Autorizațiile personalului",
+      "Recunoașterea certificatelor, brevetelor și autorizațiilor",
+      "Jurnalul de bord",
+      "Restricțiile cu privire la încărcătură",
+      "Aparatele fotografice",
+      "2.2. Anexele Convenției Aviației Civile Internaționale"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-03-anexa-1-la-conventia-de-la-chicago-licen",
+   "number": 3,
+   "part": 1,
+   "title": "3. Anexa 1 la Convenția de la Chicago, Licențierea personalului aeronautic navigant",
+   "lines": [
+    751,
+    1233
+   ],
+   "leaves": [
+    {
+     "file": "01-3-anexa-1-la-conventia-de-la-chicago-licentierea.md",
+     "title": "3. Anexa 1 la Convenția de la Chicago, Licențierea personalului aeronautic navigant",
+     "lines": [
+      751,
+      780
+     ],
+     "chars": 2868,
+     "figures": 0,
+     "headings": [
+      "3. Anexa 1 la Convenția de la Chicago, Licențierea personalului aeronautic navigant",
+      "3.1. Definiții relevante",
+      "„Timp de zbor”:"
+     ]
+    },
+    {
+     "file": "02-3-2-licenta-de-pilot-particular-ppl.md",
+     "title": "3.2. Licența de pilot particular (PPL)",
+     "lines": [
+      781,
+      954
+     ],
+     "chars": 13059,
+     "figures": 0,
+     "headings": [
+      "3.2. Licența de pilot particular (PPL)",
+      "3.2.1. Privilegiile asociate licenței de pilot particular (FCL.205.A):",
+      "3.2.2. Cerințe comune și specifice licenței de pilot particular (FCL.200 - FCL.210)",
+      "Responsabilitățile solicitantului:",
+      "Standarde de promovare:",
+      "Perioada de valabilitate:",
+      "(d) Test de îndemânare",
+      "iii) Note de promovare:",
+      "3.2.3. Calificări asociate licenței de pilot particular",
+      "a) Privilegii (FCL.705)",
+      "b) Valabilitatea",
+      "c) Reînnoirea",
+      "d) Revalidarea",
+      "3.2.4. Calificări suplimentare",
+      "3.3. Licența de pilot de planor (SPL)",
+      "3.3.1. Privilegiile unei SPL sunt specificate in Reg. 358/2020, la punctul SFCL.115 SPL:"
+     ]
+    },
+    {
+     "file": "03-3-3-2-cerintele-pentru-obtinerea-licentei.md",
+     "title": "3.3.2. Cerințele pentru obținerea licenței",
+     "lines": [
+      955,
+      1162
+     ],
+     "chars": 13047,
+     "figures": 0,
+     "headings": [
+      "3.3.2. Cerințele pentru obținerea licenței",
+      "3.3.3. Examinarea teoretică:",
+      "(a) Responsabilitățile solicitantului:",
+      "(b) Standarde de promovare:",
+      "(c) Perioada de valabilitate:",
+      "3.3.4. Testul de îndemânare",
+      "(d) Standarde de promovare:",
+      "3.3.5. Cerințe privind experiența recentă:",
+      "(a) Planoare, fiind excluse TMG-urile:",
+      "3.3.6. Metode de Lansare",
+      "SFCL.155 SPL - Metode de lansare",
+      "3.3.7. Transportul de Pasageri",
+      "3.3.8. Zborul acrobatic"
+     ]
+    },
+    {
+     "file": "04-3-4-licenta-de-pilot-de-baloane-bpl.md",
+     "title": "3.4. Licența de pilot de baloane (BPL)",
+     "lines": [
+      1163,
+      1233
+     ],
+     "chars": 4021,
+     "figures": 0,
+     "headings": [
+      "3.4. Licența de pilot de baloane (BPL)",
+      "3.4.1. Privilegii (FCL.205.B)",
+      "3.4.2. Cerințe privind experiența și creditele (FCL.210.B)",
+      "3.4.3. Cerințe privind experiența recentă (FCL.230.B)",
+      "3.4.4. Extinderea privilegiilor la o altă clasă sau grupă de baloane (FCL.225.B)"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-04-documente-conexe-licentelor-de-personal",
+   "number": 4,
+   "part": 1,
+   "title": "4. Documente conexe licențelor de personal aeronautic navigant",
+   "lines": [
+    1234,
+    1431
+   ],
+   "leaves": [
+    {
+     "file": "01-4-documente-conexe-licentelor-de-personal-aerona.md",
+     "title": "4. Documente conexe licențelor de personal aeronautic navigant",
+     "lines": [
+      1234,
+      1301
+     ],
+     "chars": 7255,
+     "figures": 0,
+     "headings": [
+      "4. Documente conexe licențelor de personal aeronautic navigant",
+      "4.1. Certificatul de Operator Radiotelefonist în Serviciul Mobil Aeronautic și Mobil Aeronautic Prin Satelit",
+      "Art. 28. Titularului unui certificat de operator îi este interzis:"
+     ]
+    },
+    {
+     "file": "02-4-2-certificatul-medical.md",
+     "title": "4.2. Certificatul Medical",
+     "lines": [
+      1302,
+      1431
+     ],
+     "chars": 9281,
+     "figures": 0,
+     "headings": [
+      "4.2. Certificatul Medical",
+      "(b) Revalidare",
+      "(c) Reînnoire"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-05-anexa-2-la-conventia-aviatiei-civile-int",
+   "number": 5,
+   "part": 1,
+   "title": "5. Anexa 2 la Convenția Aviației Civile Internaționale, Regulile aerului",
+   "lines": [
+    1432,
+    1846
+   ],
+   "leaves": [
+    {
+     "file": "01-5-anexa-2-la-conventia-aviatiei-civile-internati.md",
+     "title": "5. Anexa 2 la Convenția Aviației Civile Internaționale, Regulile aerului",
+     "lines": [
+      1432,
+      1523
+     ],
+     "chars": 7660,
+     "figures": 0,
+     "headings": [
+      "5. Anexa 2 la Convenția Aviației Civile Internaționale, Regulile aerului",
+      "5.1. Definiții",
+      "5.2. SERA- Standardised European Rules of the Air",
+      "5.2.1. Obiect și domeniu de aplicare",
+      "5.2.2. Conformitatea cu regulile aerului (SERA.2005)",
+      "5.2.3. Responsabilități (SERA.2010)",
+      "(a) Responsabilitatea pilotului comandant",
+      "(b) Acțiune premergătoare zborului",
+      "5.2.4. Autoritatea unui pilot comandant al unei aeronave (SERA.2015)",
+      "5.2.5. Norme generale și evitarea coliziunilor",
+      "SERA.3105 Înălțimi minime",
+      "SERA.3110 Niveluri de croazieră",
+      "SERA.3135 Zborurile în formație",
+      "SERA.3145 Zone interzise și zone restricționate"
+     ]
+    },
+    {
+     "file": "02-5-2-6-evitarea-coliziunilor.md",
+     "title": "5.2.6. Evitarea coliziunilor",
+     "lines": [
+      1524,
+      1655
+     ],
+     "chars": 12770,
+     "figures": 5,
+     "headings": [
+      "5.2.6. Evitarea coliziunilor",
+      "SERA.3201 Dispoziții generale",
+      "SERA.3205 Proximitate",
+      "SERA.3210 Prioritatea de trecere",
+      "6. Deplasarea la sol a aeronavelor, persoanelor și vehiculelor",
+      "SERA.3225 Operarea pe un aerodrom și în vecinătatea acestuia",
+      "5.2.7. Semnale",
+      "Dispoziții generale - SERA.3301",
+      "5.2.8. Ora",
+      "Dispoziții generale - SERA.3401"
+     ]
+    },
+    {
+     "file": "03-5-2-9-planurile-de-zbor.md",
+     "title": "5.2.9. Planurile de zbor",
+     "lines": [
+      1656,
+      1724
+     ],
+     "chars": 6200,
+     "figures": 0,
+     "headings": [
+      "5.2.9. Planurile de zbor",
+      "SERA.4001 Depunerea unui plan de zbor",
+      "SERA.4005 Conținutul unui plan de zbor",
+      "SERA.4020 Închiderea unui plan de zbor",
+      "SERA.8020 Respectarea planului de zbor"
+     ]
+    },
+    {
+     "file": "04-5-2-10-conditii-meteorologice-de-zbor-la-vedere.md",
+     "title": "5.2.10. Condiții meteorologice de zbor la vedere, reguli de zbor la vedere, reguli de zbor VFR special",
+     "lines": [
+      1725,
+      1798
+     ],
+     "chars": 8151,
+     "figures": 0,
+     "headings": [
+      "5.2.10. Condiții meteorologice de zbor la vedere, reguli de zbor la vedere, reguli de zbor VFR special",
+      "Minimele VMC de vizibilitate și distanță față de nori - SERA.5001",
+      "SERA.5005 Reguli de zbor la vedere",
+      "SERA.5010 Zborurile VFR speciale în zone de control"
+     ]
+    },
+    {
+     "file": "05-5-2-11-clasificarea-spatiilor-aeriene.md",
+     "title": "5.2.11. Clasificarea spațiilor aeriene",
+     "lines": [
+      1799,
+      1846
+     ],
+     "chars": 3980,
+     "figures": 0,
+     "headings": [
+      "5.2.11. Clasificarea spațiilor aeriene",
+      "SERA.6001 Clasificarea spațiilor aeriene",
+      "SERA.6005 Cerințe privind comunicațiile și transponderul SSR"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-06-anexa-7-la-conventia-aviatiei-civile-int",
+   "number": 6,
+   "part": 1,
+   "title": "6. Anexa 7 la Convenția Aviației Civile Internaționale, Naționalitatea aeronavelor și semnele de înmatriculare",
+   "lines": [
+    1847,
+    1938
+   ],
+   "leaves": [
+    {
+     "file": "01-6-anexa-7-la-conventia-aviatiei-civile-internati.md",
+     "title": "6. Anexa 7 la Convenția Aviației Civile Internaționale, Naționalitatea aeronavelor și semnele de înmatriculare",
+     "lines": [
+      1847,
+      1938
+     ],
+     "chars": 6442,
+     "figures": 0,
+     "headings": [
+      "6. Anexa 7 la Convenția Aviației Civile Internaționale, Naționalitatea aeronavelor și semnele de înmatriculare",
+      "6.1. Definiții Relevante",
+      "6.2. Semnele de înmatriculare ale aeronavelor",
+      "YR - ACR",
+      "Marca de înmatriculare comună",
+      "Excepții",
+      "Plăcuța de identificare",
+      "Diferențe între reglementările naționale",
+      "Certificatul de înmatriculare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-07-anexa-8-la-conventia-aviatiei-civile-int",
+   "number": 7,
+   "part": 1,
+   "title": "7. Anexa 8 la Convenția Aviației Civile Internaționale, Aeronavigabilitatea aeronavelor",
+   "lines": [
+    1939,
+    1991
+   ],
+   "leaves": [
+    {
+     "file": "01-7-anexa-8-la-conventia-aviatiei-civile-internati.md",
+     "title": "7. Anexa 8 la Convenția Aviației Civile Internaționale, Aeronavigabilitatea aeronavelor",
+     "lines": [
+      1939,
+      1991
+     ],
+     "chars": 3537,
+     "figures": 0,
+     "headings": [
+      "7. Anexa 8 la Convenția Aviației Civile Internaționale, Aeronavigabilitatea aeronavelor",
+      "Certificatul de aeronavigabilitate",
+      "Aparate de bord și echipamente",
+      "Limitări ale aeronavei și informații",
+      "Limitări diverse",
+      "Valabilitatea certificatelor de aeronavigabilitate",
+      "Menținerea aeronavigabilitatii"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-08-anexa-11-la-conventia-aviatei-civile-int",
+   "number": 8,
+   "part": 1,
+   "title": "8. Anexa 11 la Convenția Aviaței Civile Internaționale, Reglementari de trafic aerian și serviciile de trafic aerian",
+   "lines": [
+    1992,
+    2405
+   ],
+   "leaves": [
+    {
+     "file": "01-8-anexa-11-la-conventia-aviatei-civile-internati.md",
+     "title": "8. Anexa 11 la Convenția Aviaței Civile Internaționale, Reglementari de trafic aerian și serviciile de trafic aerian",
+     "lines": [
+      1992,
+      2017
+     ],
+     "chars": 3022,
+     "figures": 0,
+     "headings": [
+      "8. Anexa 11 la Convenția Aviaței Civile Internaționale, Reglementari de trafic aerian și serviciile de trafic aerian",
+      "8.1. Proceduri de calare a altimetrelor:"
+     ]
+    },
+    {
+     "file": "02-8-2-transpondere.md",
+     "title": "8.2. Transpondere",
+     "lines": [
+      2018,
+      2075
+     ],
+     "chars": 4639,
+     "figures": 0,
+     "headings": [
+      "8.2. Transpondere",
+      "8.2.1. Operarea Transponderului - conform SERA.13001 și 13010:",
+      "8.2.2. Setarea codurilor transponderului SSR - conform SERA.13005",
+      "Proceduri de urgență - conform SERA.13005 / 13020",
+      "Testarea Transponderului"
+     ]
+    },
+    {
+     "file": "03-8-3-doc-4444-proceduri-pentru-navigatia-aeriana.md",
+     "title": "8.3. Doc 4444 - Proceduri pentru Navigația Aeriană și managementul Traficului Aerian",
+     "lines": [
+      2076,
+      2120
+     ],
+     "chars": 3855,
+     "figures": 0,
+     "headings": [
+      "8.3. Doc 4444 - Proceduri pentru Navigația Aeriană și managementul Traficului Aerian",
+      "8.3.1. Aprobarea planului de zbor și informarea:",
+      "8.3.2. Controlul fluxului de trafic aerian:",
+      "Informarea privind categoria de turbulență de siaj:"
+     ]
+    },
+    {
+     "file": "04-8-4-rapoarte-airep.md",
+     "title": "8.4. Rapoarte (AIREP)",
+     "lines": [
+      2121,
+      2174
+     ],
+     "chars": 3299,
+     "figures": 0,
+     "headings": [
+      "8.4. Rapoarte (AIREP)",
+      "8.4.1. Tipuri de observații de la aeronavele în zbor - SERA.12001",
+      "8.4.2. Observații speciale de la aeronava în zbor - SERA.12005",
+      "8.4.3. Alte observații excepționale de la aeronava în zbor - SERA.12010",
+      "8.4.4. Raportarea observațiilor de la aeronavele în zbor prin comunicații de voce - SERA.12015",
+      "8.5. Servicii de trafic aerian",
+      "SERA.7001 Generalități - Obiectivele serviciilor de trafic aerian"
+     ]
+    },
+    {
+     "file": "05-8-5-1-serviciul-de-control-al-traficului-aerian.md",
+     "title": "8.5.1. Serviciul de control al traficului aerian",
+     "lines": [
+      2175,
+      2268
+     ],
+     "chars": 6623,
+     "figures": 0,
+     "headings": [
+      "8.5.1. Serviciul de control al traficului aerian",
+      "SERA.8001 Aplicare",
+      "SERA.8005 - Funcționarea serviciului de control al traficului aerian",
+      "a) controlul regional:",
+      "b) controlul de apropiere:",
+      "c) controlul de aerodrom:",
+      "SERA.8015 Autorizările din partea controlului traficului aerian",
+      "8.5.2. SERA.8035 Comunicații",
+      "8.5.3. Responsabilitatea pilotului de a menține separarea în VMC"
+     ]
+    },
+    {
+     "file": "06-8-5-4-proceduri-de-urgenta-si-la-intreruperea-co.md",
+     "title": "8.5.4. Proceduri de urgență și la întreruperea comunicațiilor",
+     "lines": [
+      2269,
+      2322
+     ],
+     "chars": 5449,
+     "figures": 0,
+     "headings": [
+      "8.5.4. Proceduri de urgență și la întreruperea comunicațiilor",
+      "SERA.11005 - Intervenție ilicită",
+      "SERA.11012 - Combustibil redus și urgențe legate de combustibil",
+      "SERA.11013 - Funcționarea aeronavei în condiții de avarie",
+      "SERA.11015 - Interceptarea",
+      "8.5.5. Serviciul de control de apropiere"
+     ]
+    },
+    {
+     "file": "07-8-5-6-serviciul-de-control-de-aerodrom.md",
+     "title": "8.5.6. Serviciul de Control de Aerodrom",
+     "lines": [
+      2323,
+      2405
+     ],
+     "chars": 4570,
+     "figures": 1,
+     "headings": [
+      "8.5.6. Serviciul de Control de Aerodrom",
+      "Funcțiile turnurilor de control de aerodrom:",
+      "Operațiuni VFR (zboruri VFR în zona de aerodrom):",
+      "Proceduri de trafic",
+      "Procedura turului de pistă"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-09-anexa-15-la-conventia-aviatiei-civile-in",
+   "number": 9,
+   "part": 1,
+   "title": "9. Anexa 15 la Convenția Aviației Civile Internaționale, Serviciul de informare aeronautică",
+   "lines": [
+    2406,
+    2555
+   ],
+   "leaves": [
+    {
+     "file": "01-9-anexa-15-la-conventia-aviatiei-civile-internat.md",
+     "title": "9. Anexa 15 la Convenția Aviației Civile Internaționale, Serviciul de informare aeronautică",
+     "lines": [
+      2406,
+      2443
+     ],
+     "chars": 3413,
+     "figures": 0,
+     "headings": [
+      "9. Anexa 15 la Convenția Aviației Civile Internaționale, Serviciul de informare aeronautică",
+      "9.1. Aplicare - SERA.9001",
+      "9.2. Sfera serviciului de informare a zborurilor SERA.9005"
+     ]
+    },
+    {
+     "file": "02-9-3-publicatia-de-informare-aeronautica-aip-aero.md",
+     "title": "9.3. Publicația de Informare Aeronautică (AIP - Aeronautical Information Publication)",
+     "lines": [
+      2444,
+      2490
+     ],
+     "chars": 4994,
+     "figures": 0,
+     "headings": [
+      "9.3. Publicația de Informare Aeronautică (AIP - Aeronautical Information Publication)",
+      "(a) Part 1 - General (GEN)",
+      "(b) Part 2 - En-route (ENR)",
+      "(c) Part 3 - Aerodrome Data (AD)",
+      "Amendamente AIP"
+     ]
+    },
+    {
+     "file": "03-9-4-notificari-notam-notice-to-airmen.md",
+     "title": "9.4. Notificări (NOTAM - Notice To Airmen)",
+     "lines": [
+      2491,
+      2520
+     ],
+     "chars": 4320,
+     "figures": 0,
+     "headings": [
+      "9.4. Notificări (NOTAM - Notice To Airmen)",
+      "9.5. AIRAC - Aeronautical Information Regulation and Control",
+      "9.6. Suplimentele AIP"
+     ]
+    },
+    {
+     "file": "04-9-7-aeronautical-information-circulars-aic.md",
+     "title": "9.7. Aeronautical Information Circulars (AIC)",
+     "lines": [
+      2521,
+      2555
+     ],
+     "chars": 2465,
+     "figures": 0,
+     "headings": [
+      "9.7. Aeronautical Information Circulars (AIC)"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-10-anexa-14-la-conventia-aviatiei-civile-in",
+   "number": 10,
+   "part": 1,
+   "title": "10. ANEXA 14 la Convenția Aviației Civile Internaționale - Date de aerodrom",
+   "lines": [
+    2556,
+    3125
+   ],
+   "leaves": [
+    {
+     "file": "01-10-anexa-14-la-conventia-aviatiei-civile-interna.md",
+     "title": "10. ANEXA 14 la Convenția Aviației Civile Internaționale - Date de aerodrom",
+     "lines": [
+      2556,
+      2627
+     ],
+     "chars": 5816,
+     "figures": 0,
+     "headings": [
+      "10. ANEXA 14 la Convenția Aviației Civile Internaționale - Date de aerodrom",
+      "10.1. Definiții"
+     ]
+    },
+    {
+     "file": "02-10-2-distante-declarate.md",
+     "title": "10.2. Distanțe declarate:",
+     "lines": [
+      2628,
+      2665
+     ],
+     "chars": 2440,
+     "figures": 1,
+     "headings": [
+      "10.2. Distanțe declarate:"
+     ]
+    },
+    {
+     "file": "03-10-3-piste.md",
+     "title": "10.3. Piste",
+     "lines": [
+      2666,
+      2793
+     ],
+     "chars": 8994,
+     "figures": 4,
+     "headings": [
+      "10.3. Piste",
+      "10.3.1. Tipuri de piste",
+      "10.3.2. Dimensiunile pistelor",
+      "10.3.3. Elementele pistei",
+      "10.4. Ajutoare vizuale pentru navigație",
+      "10.4.1. Indicatoare și sisteme de semnalizare",
+      "10.4.2. Indicatoare de direcție a vântului",
+      "10.4.3. Indicatorul direcției de aterizare/decolare",
+      "09"
+     ]
+    },
+    {
+     "file": "04-10-4-4-semnale-luminoase-lampa-de-semnalizare.md",
+     "title": "10.4.4. Semnale Luminoase - Lampa de semnalizare",
+     "lines": [
+      2794,
+      3021
+     ],
+     "chars": 14328,
+     "figures": 16,
+     "headings": [
+      "10.4.4. Semnale Luminoase - Lampa de semnalizare",
+      "10.4.5. Panouri de semnale și zona de semnale",
+      "10.4.6. Interzicerea aterizării",
+      "10.4.7. Necesitatea unor precauții speciale în timpul apropierii sau aterizării",
+      "10.4.8. Utilizarea pistelor și a căilor de rulare",
+      "10.4.9. Piste sau căi de rulare închise",
+      "10.4.10. Turul de pistă pe dreapta",
+      "10.4.11. Biroul de raportare al serviciilor de trafic aerian",
+      "10.4.12. Zboruri de planoare în desfășurare",
+      "10.4.13. Direcțiile de aterizare decolare nu coincid",
+      "10.4.14. Elicoptere",
+      "10.4.15. Aeronave ușoare",
+      "10.4.16. Marcarea Pistelor",
+      "10.4.17. Marcaje ale poziției de așteptare la pistă",
+      "10.4.18. Marcajele Pistelor"
+     ]
+    },
+    {
+     "file": "05-10-4-19-marcajele-de-identificare-a-pistelor.md",
+     "title": "10.4.19. Marcajele de identificare a pistelor",
+     "lines": [
+      3022,
+      3125
+     ],
+     "chars": 6003,
+     "figures": 7,
+     "headings": [
+      "10.4.19. Marcajele de identificare a pistelor",
+      "Pragul decalat"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p1-11-anexa-12-la-conventia-aviatiei-civile-in",
+   "number": 11,
+   "part": 1,
+   "title": "11. Anexa 12 la Convenția Aviației Civile Internaționale - Căutarea și Salvarea",
+   "lines": [
+    3126,
+    3436
+   ],
+   "leaves": [
+    {
+     "file": "01-11-anexa-12-la-conventia-aviatiei-civile-interna.md",
+     "title": "11. Anexa 12 la Convenția Aviației Civile Internaționale - Căutarea și Salvarea",
+     "lines": [
+      3126,
+      3173
+     ],
+     "chars": 3888,
+     "figures": 0,
+     "headings": [
+      "11. Anexa 12 la Convenția Aviației Civile Internaționale - Căutarea și Salvarea",
+      "11.1. Definiții"
+     ]
+    },
+    {
+     "file": "02-11-2-cooperarea-intre-state.md",
+     "title": "11.2. Cooperarea între state",
+     "lines": [
+      3174,
+      3207
+     ],
+     "chars": 3674,
+     "figures": 0,
+     "headings": [
+      "11.2. Cooperarea între state",
+      "11.3. Servicii de alarmare",
+      "Proceduri generale de asigurare a serviciului de alarmare:"
+     ]
+    },
+    {
+     "file": "03-11-4-modul-de-asigurare-a-serviciului-de-alarmar.md",
+     "title": "11.4. Modul de asigurare a serviciului de alarmare",
+     "lines": [
+      3208,
+      3273
+     ],
+     "chars": 5676,
+     "figures": 0,
+     "headings": [
+      "11.4. Modul de asigurare a serviciului de alarmare",
+      "a) faza de INCERTITUDINE (INCERFA) se declară:",
+      "b) faza de ALARMĂ (ALERFA) se declară:",
+      "c) faza de PERICOL (DETRESFA) se declară:"
+     ]
+    },
+    {
+     "file": "04-11-5-proceduri-pentru-pilotul-comandant.md",
+     "title": "11.5. Proceduri pentru pilotul comandant",
+     "lines": [
+      3274,
+      3345
+     ],
+     "chars": 4077,
+     "figures": 0,
+     "headings": [
+      "11.5. Proceduri pentru pilotul comandant",
+      "11.5.1. Obligațiile pilotului comandant:",
+      "11.5.2. Proceduri de interceptare a mesajelor de urgență de către pilotul comandant:"
+     ]
+    },
+    {
+     "file": "05-11-6-semnale-de-cautare-si-salvare.md",
+     "title": "11.6. Semnale de căutare și salvare",
+     "lines": [
+      3346,
+      3436
+     ],
+     "chars": 4240,
+     "figures": 2,
+     "headings": [
+      "11.6. Semnale de căutare și salvare",
+      "11.6.1. Semnale sol-aer",
+      "11.6.2. Semnalele aer-sol",
+      "Semnale către navele de suprafață"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p2-01-definitia-si-clasificarea-aeronavelor-ci",
+   "number": 1,
+   "part": 2,
+   "title": "1. Definiția și clasificarea aeronavelor civile ultraușoare",
+   "lines": [
+    3437,
+    3495
+   ],
+   "leaves": [
+    {
+     "file": "01-1-definitia-si-clasificarea-aeronavelor-civile-u.md",
+     "title": "1. Definiția și clasificarea aeronavelor civile ultraușoare",
+     "lines": [
+      3437,
+      3495
+     ],
+     "chars": 3857,
+     "figures": 0,
+     "headings": [
+      "PARTEA a II-a - LEGISLAȚIA SPECIFICĂ AERONAVELOR ULTRAUȘOARE MOTORIZATE",
+      "1. Definiția și clasificarea aeronavelor civile ultraușoare",
+      "1.1. Aeronavele ultraușoare motorizate (denumite prescurtat ULM)",
+      "1.1.1. Aeronavele ultraușoare motorizate primare",
+      "1.1.2. Aeronavele ultraușoare motorizate avansate",
+      "1.1.3. Dirijabilele ultraușoare sunt dirijabilele care:"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "p2-02-licentierea-personalului-aeronautic-civi",
+   "number": 2,
+   "part": 2,
+   "title": "2. Licențierea personalului aeronautic civil navigant pentru aeronave ultraușoare motorizate",
+   "lines": [
+    3496,
+    3719
+   ],
+   "leaves": [
+    {
+     "file": "01-2-licentierea-personalului-aeronautic-civil-navi.md",
+     "title": "2. Licențierea personalului aeronautic civil navigant pentru aeronave ultraușoare motorizate",
+     "lines": [
+      3496,
+      3532
+     ],
+     "chars": 4643,
+     "figures": 0,
+     "headings": [
+      "2. Licențierea personalului aeronautic civil navigant pentru aeronave ultraușoare motorizate",
+      "2.1. RACR-LPAN ULM.2015 Calitatea de membru al echipajului de conducere - Licențe naționale",
+      "2.2. RACR-LPAN ULM.2020 Calitatea de membru al echipajului de conducere - Licențe străine emise de autoritățile competente din alte state",
+      "2.3. RACR-LPAN ULM.2025 Valabilitate",
+      "2.4. RACR-LPAN ULM.2030 Privilegii",
+      "Notă:",
+      "2.5. Obținerea, revalidarea și reînnoirea licenței de pilot de aeronave ultraușoare motorizate"
+     ]
+    },
+    {
+     "file": "02-2-5-1-obtinerea-licentei-de-pilot-de-aeronave-ul.md",
+     "title": "2.5.1. Obținerea licenței de pilot de aeronave ultraușoare motorizate",
+     "lines": [
+      3533,
+      3655
+     ],
+     "chars": 12784,
+     "figures": 0,
+     "headings": [
+      "2.5.1. Obținerea licenței de pilot de aeronave ultraușoare motorizate",
+      "RACR-LPAN ULM.2040 Condiții generale",
+      "RACR-LPAN ULM.2045 Condiții specifice",
+      "RACR-LPAN ULM.2050 Examinarea teoretică",
+      "RACR-LPAN ULM.2055 Pregătirea teoretică specifică",
+      "RACR-LPAN ULM.2060 Pregătirea practică, la sol și în zbor",
+      "RACR-LPAN ULM.2065 Credite acordate",
+      "a) Pregătirea teoretică",
+      "b) Pregătirea practică la sol și în zbor",
+      "2.5.2. Revalidarea licenței de pilot de aeronave ultraușoare motorizate",
+      "RACR-LPAN ULM.2070 Condiții generale",
+      "RACR-LPAN ULM.2075 Condiții specifice",
+      "RACR-LPAN ULM.2080 Condiții echivalente de revalidare"
+     ]
+    },
+    {
+     "file": "03-2-5-3-reinnoirea-licentei-de-pilot-de-aeronave-u.md",
+     "title": "2.5.3. Reînnoirea licenței de pilot de aeronave ultraușoare motorizate",
+     "lines": [
+      3656,
+      3698
+     ],
+     "chars": 4374,
+     "figures": 0,
+     "headings": [
+      "2.5.3. Reînnoirea licenței de pilot de aeronave ultraușoare motorizate",
+      "RACR-LPAN ULM.2085 Condiții generale",
+      "RACR-LPAN ULM.2090 Condiții specifice",
+      "RACR-LPAN ULM.2095 Cursul (programul) de pregătire teoretică pentru reînnoirea licenței de pilot de aeronave ultraușoare motorizate - Durată și conținut",
+      "2.6. Obținerea, revalidarea și reînnoirea calificării de instructor pentru pilotul de aeronave ultraușoare motorizate"
+     ]
+    },
+    {
+     "file": "04-2-7-obtinerea-altor-calificari-autorizatii-certi.md",
+     "title": "2.7. Obținerea altor calificări/autorizații/certificate/atestate specifice licenței de pilot de aeronave ultraușoare motorizate",
+     "lines": [
+      3699,
+      3719
+     ],
+     "chars": 2490,
+     "figures": 0,
+     "headings": [
+      "2.7. Obținerea altor calificări/autorizații/certificate/atestate specifice licenței de pilot de aeronave ultraușoare motorizate",
+      "BIBLIOGRAFIE"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asistent Aeroclubul României</title>
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/vendor/katex.min.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<section id="splash" class="center">
+  <img src="/icon.png" alt="" width="72" height="72">
+  <h1>Asistent Aeroclubul României</h1>
+  <p id="splash-text">Se pornește…</p>
+  <pre id="splash-detalii" hidden></pre>
+</section>
+
+<section id="conectare" class="center" hidden>
+  <div class="card">
+    <img src="/icon.png" alt="" width="56" height="56">
+    <h1>Bun venit</h1>
+    <p>Alegeți abonamentul cu care răspunde asistentul: ChatGPT sau GitHub Copilot. Este nevoie o singură dată.</p>
+    <div id="pas-start">
+      <button id="b-chatgpt" class="primary">Continuă cu ChatGPT</button>
+      <button id="b-conectare" class="primary">Conectare cu GitHub</button>
+      <label id="l-ghe" class="check"><input type="checkbox" id="c-ghe"> Compania mea are o adresă proprie (firma.ghe.com)</label>
+      <input id="i-gazda" type="text" placeholder="firma.ghe.com" aria-label="Adresa GitHub a companiei" spellcheck="false" hidden>
+      <button id="b-inapoi" class="link" hidden></button>
+      <button id="b-cod" class="link">Conectare la GitHub cu un cod, dacă browserul nu revine în aplicație</button>
+    </div>
+    <div id="pas-asteptare" hidden>
+      <p id="asteptare-text"></p>
+      <div id="cod" hidden><output id="cod-valoare"></output><button id="b-copiaza-cod">Copiază</button></div>
+      <button id="b-deschide" class="primary" hidden>Deschide pagina GitHub</button>
+      <button id="b-acord" class="primary" hidden>Da, salvează</button>
+      <button id="b-anulare" class="link">Renunță</button>
+    </div>
+    <div id="eroare-conectare" class="error" role="alert" hidden></div>
+  </div>
+</section>
+
+<div id="app" hidden>
+  <aside id="bara">
+    <div class="bara-sus">
+      <button id="b-nou"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Conversație nouă</button>
+      <button id="b-ascunde" class="icon" title="Ascunde lista" aria-label="Ascunde lista"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM9 5v14"/></svg></button>
+    </div>
+    <button id="b-cursuri"><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.5-5-2-8-1.5V18c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V4.5c-3-.5-6 0-8 1.5zM12 6v13.5"/></svg>Cursuri</button>
+    <button id="b-chestionar"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4M5 4h14v16H5z"/></svg>Chestionar</button>
+    <input id="i-cauta" type="search" placeholder="Caută în conversații" aria-label="Caută în conversații">
+    <nav id="lista" aria-label="Conversații"></nav>
+    <button id="b-cont"><span id="cont-initiala"></span><span id="cont-nume"></span><svg viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg></button>
+    <div id="meniu" hidden>
+      <label>Abonament
+        <select id="s-furnizor"><option value="github">GitHub Copilot</option><option value="chatgpt">ChatGPT</option></select></label>
+      <label>Model
+        <select id="s-model"><option value="auto">Implicit (recomandat)</option></select></label>
+      <label>Aspect
+        <select id="s-tema"><option value="auto">Ca în Windows</option><option value="light">Luminos</option><option value="dark">Întunecat</option></select></label>
+      <button id="b-deconectare">Deconectare</button>
+    </div>
+  </aside>
+
+  <main>
+    <button id="b-arata" class="icon" title="Arată lista" aria-label="Arată lista" hidden><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM9 5v14"/></svg></button>
+    <section id="cursuri" aria-label="Cursuri" hidden>
+      <div id="c-raft">
+        <h1>Cursuri</h1>
+        <input id="c-cauta-tot" type="search" placeholder="Caută în toate cursurile" aria-label="Caută în toate cursurile">
+        <div id="c-gasite-tot"></div>
+        <div id="c-grila"></div>
+      </div>
+      <div id="c-cititor" hidden>
+        <header>
+          <button id="c-inapoi" class="link">‹ Toate cursurile</button>
+          <select id="c-curs" aria-label="Cursul"></select>
+          <span id="c-unde"></span>
+          <button id="c-mic" class="icon" title="Text mai mic" aria-label="Text mai mic">A−</button>
+          <button id="c-mare" class="icon" title="Text mai mare" aria-label="Text mai mare">A+</button>
+          <button id="c-semn" class="icon" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button>
+          <button id="c-panou" class="icon" title="Cuprins, căutare, însemnări" aria-label="Cuprins, căutare, însemnări" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+          <div class="c-linie"><i id="c-progres"></i></div>
+        </header>
+        <div id="c-corp">
+          <aside id="c-lateral">
+            <div id="c-file" role="tablist" aria-label="Panoul cursului">
+              <button role="tab" data-fila="cuprins" aria-selected="true">Cuprins</button>
+              <button role="tab" data-fila="cautare" aria-selected="false">Caută</button>
+              <button role="tab" data-fila="insemnari" aria-selected="false">Însemnări</button>
+            </div>
+            <div id="c-cuprins" class="c-fila"></div>
+            <div id="c-cautare" class="c-fila" hidden>
+              <input id="c-cauta" type="search" placeholder="Caută în acest curs" aria-label="Caută în acest curs">
+              <div id="c-gasite"></div>
+            </div>
+            <div id="c-insemnari" class="c-fila" hidden></div>
+          </aside>
+          <div id="c-foaie" tabindex="-1">
+            <article id="c-text" class="text"></article>
+            <footer>
+              <button id="c-citita" class="link"></button>
+              <div><button id="c-inainte-pag"><small>‹ Pagina anterioară</small><span></span></button>
+              <button id="c-dupa-pag"><small>Pagina următoare ›</small><span></span></button></div>
+            </footer>
+          </div>
+        </div>
+      </div>
+      <div id="c-pop" role="toolbar" aria-label="Textul ales" hidden></div>
+    </section>
+    <section id="chestionar" aria-label="Chestionar" hidden>
+      <header>
+        <h1>Chestionar</h1>
+        <div id="q-surse" role="tablist" aria-label="Sursa întrebărilor"></div>
+        <p id="q-nota"></p>
+        <div class="q-unelte">
+          <input id="q-cauta" type="search" placeholder="Caută în întrebări" aria-label="Caută în întrebări">
+          <label class="check"><input type="checkbox" id="q-arata"> Arată răspunsurile</label>
+          <button id="q-reia" class="link">Șterge alegerile mele</button>
+        </div>
+      </header>
+      <div id="q-lista"></div>
+    </section>
+    <div id="chat">
+    <div id="flux">
+      <div id="gol">
+        <h1>Asistent Aeroclubul României</h1>
+        <p>Asistentul răspunde din cursurile de pilot și din manualul Savannah.</p>
+      </div>
+      <div id="mesaje" aria-live="polite"></div>
+    </div>
+    <button id="b-jos" class="icon" title="Mergi la final" aria-label="Mergi la final" hidden><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+    <form id="compune">
+      <textarea id="i-text" rows="1" placeholder="Întrebați ceva din curs…" aria-label="Întrebarea"></textarea>
+      <button id="b-trimite" type="submit" title="Trimite" aria-label="Trimite" disabled><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+      <button id="b-opreste" type="button" title="Oprește" aria-label="Oprește" hidden><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1" fill="currentColor"/></svg></button>
+    </form>
+    <p id="plan-chatgpt" class="nota" hidden>Se folosește planul ChatGPT · <a href="https://chatgpt.com/settings/usage" target="_blank" rel="noreferrer">Gestionează consumul</a></p>
+    <p class="nota">Pentru zbor folosiți documentele oficiale în vigoare. Asistentul poate greși; verificați sursa.</p>
+    </div>
+  </main>
+
+  <aside id="panou" aria-label="Pagina din curs" hidden>
+    <header><div><small id="panou-curs"></small><h2 id="panou-titlu"></h2></div>
+      <button id="b-citeste" class="link">Deschide în Cursuri</button>
+      <button id="b-panou" class="icon" title="Închide" aria-label="Închide"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <div id="panou-text" class="text"></div>
+  </aside>
+</div>
+
+<dialog id="lupa"><img alt=""><p></p></dialog>
+<dialog id="intreaba"><form method="dialog"><p></p><input type="text" maxlength="80" hidden>
+  <div><button value="" class="link">Renunță</button><button value="da" class="primary">OK</button></div></form></dialog>
+
+<dialog id="c-nota"><form method="dialog"><blockquote></blockquote><textarea rows="5" maxlength="4000" placeholder="Nota dvs." aria-label="Nota dvs."></textarea>
+  <div><button value="" class="link">Renunță</button><button value="da" class="primary">Salvează</button></div></form></dialog>
+
+<script src="/vendor/marked.umd.js"></script>
+<script src="/vendor/purify.min.js"></script>
+<script src="/vendor/katex.min.js"></script>
+<script src="/app.js"></script>
+<script src="/cursuri.js"></script>
+</body>
+</html>

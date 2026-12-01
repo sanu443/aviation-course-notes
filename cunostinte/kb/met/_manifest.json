@@ -1,0 +1,886 @@
+{
+ "slug": "met",
+ "folder": "AR-NCM-ATO",
+ "source": "AR-NCM-ATO/AR-NCM-ATO.md",
+ "title_ro": "Meteorologie",
+ "title_en": "Meteorology",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    167
+   ],
+   "leaves": [
+    {
+     "file": "01-aeroclubul-romaniei.md",
+     "title": "AEROCLUBUL ROMÂNIEI",
+     "lines": [
+      1,
+      155
+     ],
+     "chars": 14173,
+     "figures": 1,
+     "headings": [
+      "AEROCLUBUL ROMÂNIEI",
+      "NOTE DE CURS METEOROLOGIE",
+      "Lista de evidență a amendamentelor",
+      "CUPRINS"
+     ]
+    },
+    {
+     "file": "02-introducere.md",
+     "title": "Introducere",
+     "lines": [
+      156,
+      167
+     ],
+     "chars": 1156,
+     "figures": 0,
+     "headings": [
+      "Introducere"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "01-atmosfera",
+   "number": 1,
+   "part": 1,
+   "title": "1. Atmosfera",
+   "lines": [
+    168,
+    418
+   ],
+   "leaves": [
+    {
+     "file": "01-1-atmosfera.md",
+     "title": "1. Atmosfera",
+     "lines": [
+      168,
+      337
+     ],
+     "chars": 11224,
+     "figures": 3,
+     "headings": [
+      "1. Atmosfera",
+      "1.1. Introducere",
+      "1.2. Compoziție și structura",
+      "1.2.1. Compoziția atmosferei",
+      "1.2.2. Structura si subdiviziunile atmosferei pe verticală"
+     ]
+    },
+    {
+     "file": "02-1-3-atmosfera-standard-internationala-isa-intern.md",
+     "title": "1.3. Atmosfera Standard Internațională (ISA = International Standard Atmosphere)",
+     "lines": [
+      338,
+      418
+     ],
+     "chars": 5906,
+     "figures": 0,
+     "headings": [
+      "1.3. Atmosfera Standard Internațională (ISA = International Standard Atmosphere)",
+      "1.4. Glosar Termeni",
+      "1.5. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "02-presiunea-densitatea-temperatura-si-umez",
+   "number": 2,
+   "part": 1,
+   "title": "2. Presiunea, densitatea, temperatura și umezeala",
+   "lines": [
+    419,
+    877
+   ],
+   "leaves": [
+    {
+     "file": "01-2-presiunea-densitatea-temperatura-si-umezeala.md",
+     "title": "2. Presiunea, densitatea, temperatura și umezeala",
+     "lines": [
+      419,
+      589
+     ],
+     "chars": 11115,
+     "figures": 3,
+     "headings": [
+      "2. Presiunea, densitatea, temperatura și umezeala",
+      "2.1. Presiunea atmosferică",
+      "2.1.1. Variațiile presiunii atmosferice",
+      "Variațiile temporare:",
+      "Variațiile periodice zilnice:",
+      "Variațiile temporare neperiodice",
+      "Variațiile presiunii în altitudine",
+      "Notă:",
+      "2.1.2. Tipuri de presiuni",
+      "2.2. Densitatea"
+     ]
+    },
+    {
+     "file": "02-2-3-temperatura.md",
+     "title": "2.3. Temperatura",
+     "lines": [
+      590,
+      734
+     ],
+     "chars": 10398,
+     "figures": 6,
+     "headings": [
+      "2.3. Temperatura"
+     ]
+    },
+    {
+     "file": "03-2-4-umezeala.md",
+     "title": "2.4. Umezeala",
+     "lines": [
+      735,
+      877
+     ],
+     "chars": 7979,
+     "figures": 3,
+     "headings": [
+      "2.4. Umezeala",
+      "2.5. Glosar Termeni",
+      "2.6. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "03-procese-adiabatice",
+   "number": 3,
+   "part": 1,
+   "title": "3. Procese Adiabatice",
+   "lines": [
+    878,
+    1134
+   ],
+   "leaves": [
+    {
+     "file": "01-3-procese-adiabatice.md",
+     "title": "3. Procese Adiabatice",
+     "lines": [
+      878,
+      958
+     ],
+     "chars": 3491,
+     "figures": 2,
+     "headings": [
+      "3. Procese Adiabatice",
+      "3.1. Procese adiabatice"
+     ]
+    },
+    {
+     "file": "02-3-2-stabilitate-si-instabilitate.md",
+     "title": "3.2. Stabilitate și instabilitate",
+     "lines": [
+      959,
+      1008
+     ],
+     "chars": 3475,
+     "figures": 3,
+     "headings": [
+      "3.2. Stabilitate și instabilitate"
+     ]
+    },
+    {
+     "file": "03-3-3-efectele-radiatiei-advectiei-subsidentei-si.md",
+     "title": "3.3. Efectele radiației, advecției, subsidenței și convergenței",
+     "lines": [
+      1009,
+      1134
+     ],
+     "chars": 7668,
+     "figures": 4,
+     "headings": [
+      "3.3. Efectele radiației, advecției, subsidenței și convergenței",
+      "3.4. Glosar Termeni",
+      "3.5. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "04-presiunea-si-vantul",
+   "number": 4,
+   "part": 1,
+   "title": "4. Presiunea și vântul",
+   "lines": [
+    1135,
+    1981
+   ],
+   "leaves": [
+    {
+     "file": "01-4-presiunea-si-vantul.md",
+     "title": "4. Presiunea și vântul",
+     "lines": [
+      1135,
+      1261
+     ],
+     "chars": 6117,
+     "figures": 5,
+     "headings": [
+      "4. Presiunea și vântul",
+      "4.1. Sisteme de presiune",
+      "4.2. Vântul"
+     ]
+    },
+    {
+     "file": "02-4-2-1-introducere.md",
+     "title": "4.2.1. Introducere",
+     "lines": [
+      1262,
+      1384
+     ],
+     "chars": 8383,
+     "figures": 5,
+     "headings": [
+      "4.2.1. Introducere"
+     ]
+    },
+    {
+     "file": "03-4-2-2-structura-vantului.md",
+     "title": "4.2.2. Structura vântului",
+     "lines": [
+      1385,
+      1612
+     ],
+     "chars": 12146,
+     "figures": 9,
+     "headings": [
+      "4.2.2. Structura vântului",
+      "4.2.3. Vântul geostrofic",
+      "4.2.4. Legea lui Buys Ballot:",
+      "Zborul de la presiune ridicată către presiune scăzută",
+      "Zborul de la presiuni mici catre presiuni mari"
+     ]
+    },
+    {
+     "file": "04-4-2-5-vantul-de-gradient.md",
+     "title": "4.2.5. Vântul de gradient",
+     "lines": [
+      1613,
+      1653
+     ],
+     "chars": 3277,
+     "figures": 2,
+     "headings": [
+      "4.2.5. Vântul de gradient"
+     ]
+    },
+    {
+     "file": "05-4-2-6-vantul-de-suprafata.md",
+     "title": "4.2.6. Vântul de suprafață",
+     "lines": [
+      1654,
+      1693
+     ],
+     "chars": 4248,
+     "figures": 2,
+     "headings": [
+      "4.2.6. Vântul de suprafață",
+      "Variația diurnă a vântului de suprafață",
+      "THE WIND VEERING",
+      "THE WIND BACKING"
+     ]
+    },
+    {
+     "file": "06-4-2-7-efectele-locale-ale-frecarii.md",
+     "title": "4.2.7. Efectele locale ale frecării",
+     "lines": [
+      1694,
+      1924
+     ],
+     "chars": 13858,
+     "figures": 10,
+     "headings": [
+      "4.2.7. Efectele locale ale frecării",
+      "4.2.8. Vântul de forfecare"
+     ]
+    },
+    {
+     "file": "07-4-2-9-vantul-asociat-zonelor-montane.md",
+     "title": "4.2.9. Vântul asociat zonelor montane",
+     "lines": [
+      1925,
+      1981
+     ],
+     "chars": 3176,
+     "figures": 0,
+     "headings": [
+      "4.2.9. Vântul asociat zonelor montane",
+      "4.3. Glosar Termeni",
+      "4.4. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "05-norii-precipitatiile-si-fenomene-care-re",
+   "number": 5,
+   "part": 1,
+   "title": "5. Norii, precipitațiile și fenomene care reduc vizibilitatea",
+   "lines": [
+    1982,
+    2765
+   ],
+   "leaves": [
+    {
+     "file": "01-5-norii-precipitatiile-si-fenomene-care-reduc-vi.md",
+     "title": "5. Norii, precipitațiile și fenomene care reduc vizibilitatea",
+     "lines": [
+      1982,
+      2007
+     ],
+     "chars": 2751,
+     "figures": 0,
+     "headings": [
+      "5. Norii, precipitațiile și fenomene care reduc vizibilitatea",
+      "5.1. Formarea norilor"
+     ]
+    },
+    {
+     "file": "02-5-1-1-1-formarea-curentilor-ascendenti.md",
+     "title": "5.1.1.1. Formarea curenților ascendenți",
+     "lines": [
+      2008,
+      2215
+     ],
+     "chars": 13817,
+     "figures": 8,
+     "headings": [
+      "5.1.1.1. Formarea curenților ascendenți"
+     ]
+    },
+    {
+     "file": "03-5-2-clasificarea-norilor.md",
+     "title": "5.2. Clasificarea norilor",
+     "lines": [
+      2216,
+      2304
+     ],
+     "chars": 3516,
+     "figures": 4,
+     "headings": [
+      "5.2. Clasificarea norilor"
+     ]
+    },
+    {
+     "file": "04-5-3-descrierea-norilor.md",
+     "title": "5.3. Descrierea norilor",
+     "lines": [
+      2305,
+      2433
+     ],
+     "chars": 9355,
+     "figures": 11,
+     "headings": [
+      "5.3. Descrierea norilor",
+      "5.4. Nebulozitatea si plafonul"
+     ]
+    },
+    {
+     "file": "05-5-5-precipitatiile-asociate-tipurilor-de-noi.md",
+     "title": "5.5. Precipitațiile asociate tipurilor de noi",
+     "lines": [
+      2434,
+      2521
+     ],
+     "chars": 5351,
+     "figures": 3,
+     "headings": [
+      "5.5. Precipitațiile asociate tipurilor de noi",
+      "Observații:",
+      "5.6. Condițiile de zbor în fiecare tip de nori"
+     ]
+    },
+    {
+     "file": "06-5-7-vizibilitatea-fenomene-care-reduc-vizibilita.md",
+     "title": "5.7. Vizibilitatea. Fenomene care reduc vizibilitatea",
+     "lines": [
+      2522,
+      2710
+     ],
+     "chars": 14417,
+     "figures": 6,
+     "headings": [
+      "5.7. Vizibilitatea. Fenomene care reduc vizibilitatea"
+     ]
+    },
+    {
+     "file": "07-5-8-glosar-termeni.md",
+     "title": "5.8. Glosar Termeni",
+     "lines": [
+      2711,
+      2765
+     ],
+     "chars": 2104,
+     "figures": 0,
+     "headings": [
+      "5.8. Glosar Termeni",
+      "5.9. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "06-masele-de-aer-si-fronturile-atmosferice",
+   "number": 6,
+   "part": 1,
+   "title": "6. Masele de aer și fronturile atmosferice",
+   "lines": [
+    2766,
+    3199
+   ],
+   "leaves": [
+    {
+     "file": "01-6-masele-de-aer-si-fronturile-atmosferice.md",
+     "title": "6. Masele de aer și fronturile atmosferice",
+     "lines": [
+      2766,
+      2838
+     ],
+     "chars": 3640,
+     "figures": 1,
+     "headings": [
+      "6. Masele de aer și fronturile atmosferice",
+      "6.1. Formarea maselor de aer",
+      "6.2. Clasificarea maselor de aer"
+     ]
+    },
+    {
+     "file": "02-6-3-descrierea-maselor-de-aer.md",
+     "title": "6.3. Descrierea maselor de aer",
+     "lines": [
+      2839,
+      2995
+     ],
+     "chars": 6987,
+     "figures": 3,
+     "headings": [
+      "6.3. Descrierea maselor de aer",
+      "6.4. Fronturile atmosferice",
+      "6.4.1. Structura generală, condiții de formare și clasificarea fronturilor"
+     ]
+    },
+    {
+     "file": "03-6-4-2-caracteristicile-generale-ale-fronturilor.md",
+     "title": "6.4.2. Caracteristicile generale ale fronturilor atmosferice",
+     "lines": [
+      2996,
+      3199
+     ],
+     "chars": 11699,
+     "figures": 5,
+     "headings": [
+      "6.4.2. Caracteristicile generale ale fronturilor atmosferice",
+      "6.5. Glosar Termeni",
+      "6.6. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "07-givrajul",
+   "number": 7,
+   "part": 1,
+   "title": "7. Givrajul",
+   "lines": [
+    3200,
+    3442
+   ],
+   "leaves": [
+    {
+     "file": "01-7-givrajul.md",
+     "title": "7. Givrajul",
+     "lines": [
+      3200,
+      3338
+     ],
+     "chars": 11204,
+     "figures": 0,
+     "headings": [
+      "7. Givrajul",
+      "7.1. Procesul de formare",
+      "7.2. Clasificarea givrajului",
+      "7.2.1. Clasificarea cantitativă a givrajului",
+      "7.2.2. Clasificarea givrajului după forma depunerii",
+      "a). Givrajul sub formă de brumă.",
+      "b). Givrajul sub formă de chiciură.",
+      "c). Givrajul sub formă de gheață opacă (granulară).",
+      "d). Gheața sticloasă sau limpede (poleiul).",
+      "7.2.3. Givrajul în norul Cumulonimbus și în zonele frontale",
+      "Givrajul în norul Cumulonimbus.",
+      "Givrajul în zonele frontale",
+      "7.2.4. Depunerea de gheață și proprietățile aerodinamice ale aeronavei",
+      "Gheața în formă de jgheab.",
+      "Gheața de-a lungul curentului"
+     ]
+    },
+    {
+     "file": "02-7-3-influenta-givrajului-asupra-zborurilor-aeron.md",
+     "title": "7.3. Influența givrajului asupra zborurilor aeronavelor",
+     "lines": [
+      3339,
+      3442
+     ],
+     "chars": 7438,
+     "figures": 1,
+     "headings": [
+      "7.3. Influența givrajului asupra zborurilor aeronavelor",
+      "7.4. Glosar Termeni",
+      "7.5. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "08-oraje",
+   "number": 8,
+   "part": 1,
+   "title": "8. Oraje",
+   "lines": [
+    3443,
+    3703
+   ],
+   "leaves": [
+    {
+     "file": "01-8-oraje.md",
+     "title": "8. Oraje",
+     "lines": [
+      3443,
+      3630
+     ],
+     "chars": 13654,
+     "figures": 6,
+     "headings": [
+      "8. Oraje",
+      "8.1. Introducere",
+      "8.2. Formarea norilor Cumulonimbus și clasificarea orajelor",
+      "Stadiul de Cumulus.",
+      "Stadiul de maturitate al norilor Cumulonimbus:"
+     ]
+    },
+    {
+     "file": "02-8-3-fenomenele-asociate-activitatii-orajoase.md",
+     "title": "8.3. Fenomenele asociate activității orajoase",
+     "lines": [
+      3631,
+      3703
+     ],
+     "chars": 3839,
+     "figures": 1,
+     "headings": [
+      "8.3. Fenomenele asociate activității orajoase",
+      "8.4. Glosar termeni",
+      "8.5. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "09-climatologie",
+   "number": 9,
+   "part": 1,
+   "title": "9. Climatologie",
+   "lines": [
+    3704,
+    3890
+   ],
+   "leaves": [
+    {
+     "file": "01-9-climatologie.md",
+     "title": "9. Climatologie",
+     "lines": [
+      3704,
+      3890
+     ],
+     "chars": 10328,
+     "figures": 3,
+     "headings": [
+      "9. Climatologie",
+      "9.1. Circulația generală sezonală în troposferă",
+      "9.2. Vremea si vânturi sezonale locale",
+      "9.3. Glosar Termeni",
+      "9.4. Întrebări verificare",
+      "1. Unde este situat curentul JET STREAM?",
+      "2. Ce este vântul?",
+      "3. Ce provoacă mișcările de aer din atmosferă?",
+      "4. Ce tendință de deplasare există în atmosfera?",
+      "5. Ce este zona intertropicală?"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "10-altimetrie",
+   "number": 10,
+   "part": 1,
+   "title": "10. Altimetrie",
+   "lines": [
+    3891,
+    4092
+   ],
+   "leaves": [
+    {
+     "file": "01-10-altimetrie.md",
+     "title": "10. Altimetrie",
+     "lines": [
+      3891,
+      3984
+     ],
+     "chars": 7443,
+     "figures": 2,
+     "headings": [
+      "10. Altimetrie",
+      "10.1. Aspecte operaționale privind calarea altimetrului",
+      "Presiunea în altitudine, altitudinea densimetrică.",
+      "10.2. Noțiuni folosite în altimetrie"
+     ]
+    },
+    {
+     "file": "02-10-3-calari-std-standard-qnh-qfe.md",
+     "title": "10.3. Calări STD (standard), QNH, QFE",
+     "lines": [
+      3985,
+      4092
+     ],
+     "chars": 7661,
+     "figures": 1,
+     "headings": [
+      "10.3. Calări STD (standard), QNH, QFE",
+      "10.4. Zborul după QNH",
+      "10.5. Erorile altimetrelor:",
+      "10.6. Glosar Termeni",
+      "10.7. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "11-analiza-de-vreme-si-prognoza",
+   "number": 11,
+   "part": 1,
+   "title": "11. Analiza de vreme și prognoză",
+   "lines": [
+    4093,
+    4589
+   ],
+   "leaves": [
+    {
+     "file": "01-11-analiza-de-vreme-si-prognoza.md",
+     "title": "11. Analiza de vreme și prognoză",
+     "lines": [
+      4093,
+      4130
+     ],
+     "chars": 4755,
+     "figures": 0,
+     "headings": [
+      "11. Analiza de vreme și prognoză",
+      "11.1. Introducere",
+      "11.2. Hărți de vreme, simboluri, semne"
+     ]
+    },
+    {
+     "file": "02-11-3-harti-de-prognoza-pentru-aviatia-generala.md",
+     "title": "11.3. Hărți de prognoză pentru aviația generală",
+     "lines": [
+      4131,
+      4186
+     ],
+     "chars": 4898,
+     "figures": 0,
+     "headings": [
+      "11.3. Hărți de prognoză pentru aviația generală",
+      "Informații pentru zborurile la niveluri joase",
+      "GAMET.",
+      "Informarea meteorologică pentru planificarea zborului",
+      "Astfel:"
+     ]
+    },
+    {
+     "file": "03-11-4-rapoarte-si-prognoze-pentru-aeroporturi-de.md",
+     "title": "11.4. Rapoarte și prognoze pentru aeroporturi de decolare, de destinație, de rezervă și pentru rută",
+     "lines": [
+      4187,
+      4212
+     ],
+     "chars": 3333,
+     "figures": 0,
+     "headings": [
+      "11.4. Rapoarte și prognoze pentru aeroporturi de decolare, de destinație, de rezervă și pentru rută",
+      "11.4.1. Observații regulate și mesaje regulate de observații meteorologice",
+      "11.4.2. Observații speciale, mesaje speciale de observații meteorologice",
+      "11.5. Interpretarea informației codificate METAR, TAF, GAFOR"
+     ]
+    },
+    {
+     "file": "04-11-5-1-continutul-mesajelor-meteorologice.md",
+     "title": "11.5.1. Conținutul mesajelor meteorologice",
+     "lines": [
+      4213,
+      4322
+     ],
+     "chars": 8155,
+     "figures": 0,
+     "headings": [
+      "11.5.1. Conținutul mesajelor meteorologice",
+      "Precipitații",
+      "Fenomene obscurizante (litometeori)",
+      "Fenomene obscurizante (litometeori)",
+      "Fenomene diverse"
+     ]
+    },
+    {
+     "file": "05-11-5-2-mesajul-metar-meteorological-aerodrome-re.md",
+     "title": "11.5.2. Mesajul METAR (Meteorological Aerodrome Report)",
+     "lines": [
+      4323,
+      4436
+     ],
+     "chars": 7462,
+     "figures": 0,
+     "headings": [
+      "11.5.2. Mesajul METAR (Meteorological Aerodrome Report)",
+      "LROP 181015 24003MPS 9999 BKN030 27/22 Q1017 NOSIG",
+      "Utilizarea CAVOK",
+      "Alte abrevieri ce pot fi întâlnite într-un mesaj meteorologic:"
+     ]
+    },
+    {
+     "file": "06-11-5-3-mesajul-aeronautic-taf-terminal-aerodrome.md",
+     "title": "11.5.3. Mesajul Aeronautic TAF (Terminal Aerodrome Forecast)",
+     "lines": [
+      4437,
+      4521
+     ],
+     "chars": 6849,
+     "figures": 0,
+     "headings": [
+      "11.5.3. Mesajul Aeronautic TAF (Terminal Aerodrome Forecast)",
+      "LROP 051730Z 0520/0624 23008KT 3SM -SHRA BKN020",
+      "11.6. Disponibilitatea rapoartelor de la sol pentru vântul de suprafață, forfecarea vântului, vizibilitate",
+      "11.7. Raportarea informațiilor meteorologice de la sisteme automate de observare",
+      "11.8. Glosar Termeni"
+     ]
+    },
+    {
+     "file": "07-11-9-intrebari-verificare.md",
+     "title": "11.9. Întrebări verificare",
+     "lines": [
+      4522,
+      4589
+     ],
+     "chars": 4545,
+     "figures": 0,
+     "headings": [
+      "11.9. Întrebări verificare",
+      "1. Ce este un METAR?",
+      "2. Este planificat un zbor de la Shoreham (EGKA) spre Swansea (EGFH), în afara spațiului controlat, la un nivel minim de 1000 ft AGL. Aerodromul de rezervă este Kemble."
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "12-emisiuni-radio-meteorologice-pentru-avia",
+   "number": 12,
+   "part": 1,
+   "title": "12. Emisiuni radio meteorologice pentru aviație",
+   "lines": [
+    4590,
+    4886
+   ],
+   "leaves": [
+    {
+     "file": "01-12-emisiuni-radio-meteorologice-pentru-aviatie.md",
+     "title": "12. Emisiuni radio meteorologice pentru aviație",
+     "lines": [
+      4590,
+      4731
+     ],
+     "chars": 6997,
+     "figures": 0,
+     "headings": [
+      "12. Emisiuni radio meteorologice pentru aviație",
+      "12.1. AIRMET, SIGMET",
+      "Exemplu de AIRMET",
+      "Oraje",
+      "Ciclon tropical",
+      "Turbulență",
+      "Givraj",
+      "Unde orografice",
+      "Furtună de praf",
+      "Furtună de nisip",
+      "Cenușă vulcanică",
+      "Exemplu Mesaj SIGMET",
+      "Mesajele SIGMET Speciale"
+     ]
+    },
+    {
+     "file": "02-12-2-raport-din-zbor-airep.md",
+     "title": "12.2. Raport din zbor (AIREP)",
+     "lines": [
+      4732,
+      4782
+     ],
+     "chars": 4162,
+     "figures": 0,
+     "headings": [
+      "12.2. Raport din zbor (AIREP)",
+      "12.2.1. Observațiile speciale",
+      "12.2.2. Alte observații efectuate de aeronavele in zbor",
+      "12.3. Informații meteorologice pentru aeronavele in zbor",
+      "VOLMET prin legătură de date (D-VOLMET)"
+     ]
+    },
+    {
+     "file": "03-12-4-avertizari-de-aerodrom-si-avertizari-ale-un.md",
+     "title": "12.4. Avertizări de aerodrom și avertizări ale unităților meteorologice aeronautice",
+     "lines": [
+      4783,
+      4886
+     ],
+     "chars": 7225,
+     "figures": 0,
+     "headings": [
+      "12.4. Avertizări de aerodrom și avertizări ale unităților meteorologice aeronautice",
+      "12.5. Glosar termeni",
+      "12.6. Întrebări verificare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "13-bibliografie",
+   "number": 13,
+   "part": 1,
+   "title": "13. Bibliografie",
+   "lines": [
+    4887,
+    4893
+   ],
+   "leaves": [
+    {
+     "file": "01-13-bibliografie.md",
+     "title": "13. Bibliografie",
+     "lines": [
+      4887,
+      4893
+     ],
+     "chars": 334,
+     "figures": 0,
+     "headings": [
+      "13. Bibliografie"
+     ]
+    }
+   ]
+  }
+ ]
+}

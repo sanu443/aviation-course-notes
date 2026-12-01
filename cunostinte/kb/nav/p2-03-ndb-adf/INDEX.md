@@ -1,0 +1,68 @@
+🧭 Path: [KB](../../../INDEX.md) › [Navigație](../INDEX.md) › 3. NDB/ADF
+
+# 3. NDB/ADF
+
+> Sursă: `AR-NCN-ATO/AR-NCN-ATO.md` liniile 6550–7489
+
+**Summary:** NDB/ADF: radiofarul non-direcțional și receptorul ADF din avion, ident, moduri de operare, indicatori (RBI, rozetă rotativă, RMI), gisment, QDM/QDR, zborul direct spre NDB și dinspre NDB cu vânt lateral, menținerea drumului, survolarea, erori (furtuni, noapte, munte, coastă) și raza de acoperire. Răspunde la „cum zbor spre un NDB”.
+
+## Key facts
+
+- NDB (radiofar non-direcțional) este cel mai simplu mijloc de radionavigație: transmițător la sol care emite energie radio în toate direcțiile pe frecvențe joase și medii; ADF (dispozitiv automat de găsire a direcției) din avion are un ac care indică direcția din care vine semnalul NDB selectat; combinația se numea busolă/compas radio. → [01](01-3-ndb-adf.md)
+- Zborul către un NDB cu ADF este ca urmărirea acului busolei spre Polul Nord: se zboară în direcția indicată de ac și se ajunge deasupra stației. → [01](01-3-ndb-adf.md)
+- NDB emite egal în toate direcțiile pe o frecvență în banda LF/MF între 190 și 1.750 kHz (cea mai obișnuită 250-450 kHz); antena este un stâlp sau un „T” între doi stâlpi. → [01](01-3-ndb-adf.md)
+- Un semnal NDB ideal are precizie de ±2°, dar o reduc: furtunile (acul deviază către un cumulonimbus din apropiere), noaptea (undele reflectate de ionosferă interferează cu undele de suprafață, ac dezorientat mai ales în zori și la lăsarea serii), interferența cu alt NDB pe frecvență similară, efectul de munte (reflexii) și efectul de coastă (semnalul își schimbă direcția la intersectarea coastei sub un unghi). → [01](01-3-ndb-adf.md)
+- Fiecare NDB se identifică prin ident, un semnal Morse de 2-3 litere transmis cu semnalul normal; NDB se identifică înainte de folosire și periodic reidentifică; lipsa identului poate însemna că NDB nu funcționează (deși transmite, ex. test/întreținere) și nu se folosește; un ident greșit se ignoră. → [01](01-3-ndb-adf.md)
+- Identificarea: se selectează AUDIO pe ADF și se ascultă codul Morse; unele NDB se identifică cu selectorul pe ADF; în Europa continentală unele necesită BFO (beat frequency oscillator) care adaugă un ton undei pentru a o face audibilă; unele NDB transmit voce (ex. ATIS) și ATC poate transmite voce pe frecvența NDB dacă VHF-COM a căzut. → [01](01-3-ndb-adf.md)
+- ADF are trei componente: receptorul (setat pe frecvența NDB și verificat cu ident), sistemul de antenă (rotativă sau echivalent modern și antenă cadru) și prezentarea în cabină (cadran fix sau rotativ cu ac); vârful cadranului reprezintă botul avionului, baza coada. → [01](01-3-ndb-adf.md)
+- Moduri ADF: OFF oprit; ADF poziția normală cu ac automat; ANT sau REC folosește doar antena, fără indicații la ac, pentru audibilitate maximă la identificare, și nu se lasă niciodată în această poziție la navigație pentru că acul rămâne stabil fără a arăta că nu funcționează; BFO sau CW pentru NDB cu transmisii A0/A1 (undă purtătoare nemodulată cu cod Morse), unde BFO adaugă un ton; TEST deviază acul și la revenirea pe ADF acul trebuie să revină pe direcția NDB, verificare făcută la fiecare procedură de selectare, identificare și acțiune. → [01](01-3-ndb-adf.md)
+- Dacă recepția în ADF este slabă se încearcă ANT/REC, iar dacă nu există semnal se încearcă BFO/CW; volumul la căști este separat de selectorul de moduri. → [01](01-3-ndb-adf.md)
+- ADF modern are butoane digitale cu pași de 100, 10 și 1 kHz; unele au selector de bandă (200-400; 400-1.600 kHz). → [01](01-3-ndb-adf.md)
+- Indicația acului ADF: în sus = NDB în față, în jos = în spate, lateral = NDB lateral axei avionului; prezentări: roza fixă (indicatorul gismentului RBI), roza rotativă și RMI (indicatorul radio magnetic). → [01](01-3-ndb-adf.md)
+- Roza fixă (RBI): acul indică gismentul (relative bearing, RB) față de NDB, adică unghiul dintre HDG și direcția NDB, de obicei în sens orar de la 000° la 360°; la fiecare schimbare a capului magnetic acul indică un alt gisment. → [02](02-indicatorul-gismentului-rbi.md)
+- Orientarea cu RBI: relevment magnetic spre NDB (QDM) = cap magnetic (MH) + gisment (RB); exemplu MH 280 + RB 030 = 310°M; HDG indicator se realiniază cu compasul magnetic la aproximativ 10 min. → [02](02-indicatorul-gismentului-rbi.md)
+- QDR (relevmentul magnetic de la NDB la avion) este reciproca lui QDM, coada acului transferat pe DI (în exemplu QDR 130); reciproca se află și prin +200 -20 sau -200 +20 (QDM 310 -> QDR 130; QDM 270 -> 090; QDM 085 -> 265). → [02](02-indicatorul-gismentului-rbi.md)
+- Roza rotativă ADF: se rotește astfel încât capul magnetic de pe indicatorul HDG să fie sub index; acul indică atunci direct QDM, iar coada QDR; alinierea trebuie refăcută manual la fiecare schimbare de HDG; poate fi folosită și ca roză fixă cu 000 la botul avionului. → [02](02-indicatorul-gismentului-rbi.md)
+- RMI: acul ADF este montat pe o roză aliniată automat și continuu cu nordul magnetic; este cea mai bună și mai ușor de folosit prezentare, dar cea mai scumpă; acul indică întotdeauna QDM, coada acului QDR, și în viraj acul indică constant QDM curent. → [02](02-indicatorul-gismentului-rbi.md)
+- Zborul direct spre NDB fără vânt lateral: se ia un HDG care menține acul ADF la gisment 000; cu vânt zero, vânt de față sau de spate, MH 096, gisment 000 și QDM 096 rămân constante. → [02](02-indicatorul-gismentului-rbi.md)
+- Cu vânt lateral și acul ținut la gisment 000, avionul e deviat de la drum (ex. vânt din nord deviază la dreapta, acul se mută spre stânga, pilotul virează la stânga); repetarea creează un drum curbat (TMG, track made good) numit „curba câinelui”, mai lung și nerecomandat, rar folosit de profesioniști. → [03](03-zborul-de-apropiere-in-conditii-de-vant-lateral.md)
+- Zborul direct spre NDB corect se face cu WCA (wind correction angle) estimat și cap în vânt: pentru drum 096°M cu WCA 5° se ia MH 091; avionul este pe drum când gismentul este egal și opus cu diferența dintre capul real și drumul dorit (Fig. 12.16 drum dorit 010°M). → [03](03-zborul-de-apropiere-in-conditii-de-vant-lateral.md)
+- Fără efect cunoscut al vântului se pornește cu un WCA estimat și se ajustează; la același vânt lateral avioanele mai lente iau un WCA mai mare; vântul se poate schimba (ex. în coborâre), deci capul se ajustează regulat. → [03](03-zborul-de-apropiere-in-conditii-de-vant-lateral.md)
+- Cu un WCA greșit, avionul iese de pe drumul dorit și QDM se schimbă (gisment care se modifică treptat); dacă vârful acului „cade” spre dreapta se virează la dreapta, dacă spre stânga se virează la stânga, iar mărimea virajului depinde de abatere [exemplu cu WCA 5° stânga și vânt mai slab: QDM crește gradual]. → [03](03-zborul-de-apropiere-in-conditii-de-vant-lateral.md)
+- Derivă (drift) este unghiul dintre HDG și linia drumului real (TMG), care poate să nu fie drumul dorit; WCA calculat precis contracarează deriva și face ca drumul real să fie drumul obligat. → [03](03-zborul-de-apropiere-in-conditii-de-vant-lateral.md)
+- Menținerea drumului: este practic imposibil un drum perfect, deci se fac corecții mici; la deviere se poate continua pe noul drum spre NDB (virând ex. 3°, util doar foarte aproape de NDB, 1-2 nm) sau reveni la drumul inițial (ex. viraj 5° la MH 096, apoi WCA 3° stânga: MH 093 în loc de MH 091). → [04](04-mentinerea-drumului.md)
+- Dacă la cap magnetic constant gismentul rămâne constant, avionul este pe drum direct spre NDB; zborul este bun dacă MH + RB = QDM dorit constant. → [04](04-mentinerea-drumului.md)
+- Revenirea la drum prin dublarea erorii: la deviere de 10° (RBI arată 10° la dreapta) se schimbă capul cu 20° spre dreapta; la revenire se virează înapoi doar jumătate (10°) pentru menținere; cu o corecție de doar 10° rezultă „curba câinelui”. → [04](04-mentinerea-drumului.md)
+- Aproape de NDB acul ADF devine tot mai sensibil și „agitat”; în apropiere imediată se ține un cap constant până se trece de stație și acul se liniștește. → [05](05-zborul-deasupra-unui-ndb.md)
+- Survolarea NDB: acul „cade” rapid spre baza cadranului când se trece direct peste stație; dacă cade lent, avionul trece lateral (rata indică distanța, iar timpul survolării se poate lua când acul trece prin 090 sau 270); după trecere, schimbarea de cap spre un alt drum se poate face când acul trece de 090 sau 270. → [05](05-zborul-deasupra-unui-ndb.md)
+- Dinspre NDB cu vânt zero: cu HDG ținut după survolare acul rămâne constant la 180 (baza); în exemplu QDR 040 (de la stație la avion) și QDM 220 (de la avion la stație). → [05](05-zborul-deasupra-unui-ndb.md)
+- Dinspre NDB cu vânt lateral: pentru drum dorit 040°M cu WCA 5° dreapta, MH 045 și se așteaptă baza acului la -005 (355); QDR = MH ± abaterea bazei acului, adică 045 - 005 = QDR 040 (WCA corect); dacă vântul e mai puternic, drumul real poate fi 033°M, în stânga celui dorit. → [06](06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md)
+- Dinspre NDB eroarea nu se vede ca „cădere” a acului; acul poate indica o valoare constantă și totuși avionul zboară pe un drum greșit; după NDB se verifică drumul prin QDR sau QDM cu DI și RBI. → [06](06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md)
+- Acoperirea operațională a NDB se bazează pe un raport de protecție între semnale dorite și nedorite; peste raza specificată erorile cresc. → [06](06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md)
+- Interferențe statice: precipitațiile (ciocnirea picăturilor și cristalelor cu aeronava) afectează precizia, pot masca semnalul, dau oscilație permanentă a acelor RMI/RBI și țiuit în audio; orajele (descărcări în LF/MF) fac acul să indice spre norul cumulonimbus, uneori perioade îndelungate. → [06](06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md)
+- Interferențe între stații (multe stații în LF/MF cu frecvențe identice sau apropiate) produc erori; efectul de munte (reflexie și difracție) dă erori mai mari la altitudini joase, reduse prin zbor mai sus. → [06](06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md)
+- Refracția de coastă: undele radio se accelerează deasupra apei datorită absorbției reduse (atenuare) față de uscat. → [06](06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md)
+- Raza NDB depinde de puterea de transmisie; textul spune că raza este proporțională cu pătratul puterii și că pentru a dubla raza trebuie crescută puterea de 4 ori [source unclear: formulele date sunt 3 × radical din P(W) deasupra apei și 2 × radical din P(W) deasupra uscatului]; cu cât frecvența e mai joasă, cu atât unda de suprafață e mai mare; precipitațiile, inclusiv zăpada, reduc raza și acuratețea. → [06](06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md)
+- Acuratețea ADF este ±5° în raza operațională, numai ziua. → [06](06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md)
+
+## Leaves
+
+| File | Covers | Keywords (RO / EN) | Fig. |
+|---|---|---|---|
+| [01-3-ndb-adf.md](01-3-ndb-adf.md) | Descriere generală NDB/ADF, principiul de operare, ident, BFO, componentele ADF, modurile de operare (OFF, ADF, ANT/REC, BFO/CW, TEST), benzi și prezentări. | NDB, ADF, radiofar, ident, BFO, ANT, REC, TEST, LF, MF, 190-1750 kHz, RBI, RMI, cumulonimbus | 5 |
+| [02-indicatorul-gismentului-rbi.md](02-indicatorul-gismentului-rbi.md) | Roza fixă RBI, gisment, QDM, QDR, regula reciprocei, roza rotativă, RMI, zbor direct spre NDB fără vânt lateral. | gisment, relative bearing, MH + RB, QDM, QDR, roză fixă, roză rotativă, RMI, reciprocă | 8 |
+| [03-zborul-de-apropiere-in-conditii-de-vant-lateral.md](03-zborul-de-apropiere-in-conditii-de-vant-lateral.md) | Zborul spre NDB cu vânt lateral, curba câinelui, WCA, derivă, WCA greșit. | curba câinelui, WCA, derivă, drift, TMG, vânt lateral, homing | 5 |
+| [04-mentinerea-drumului.md](04-mentinerea-drumului.md) | Menținerea drumului spre NDB, revenire la drum, dublarea erorii. | menținerea drumului, interceptare, dublarea erorii, corecție | 3 |
+| [05-zborul-deasupra-unui-ndb.md](05-zborul-deasupra-unui-ndb.md) | Survolarea NDB și zborul dinspre NDB cu vânt zero. | survolare NDB, acul cade, 090, 270, QDR, QDM | 4 |
+| [06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md](06-zborul-dinspre-un-ndb-in-conditii-de-vant-latera.md) | Zborul dinspre NDB cu vânt lateral, erori (precipitații, orajele, munte, coastă), raza de acoperire și acuratețea ADF. | dinspre NDB, QDR, erori ADF, interferențe statice, efect de munte, refracție de coastă, raza de acoperire, ±5° | 2 |
+
+## Terms
+
+- **NDB** (EN: non-directional beacon; NDB) — radiofar la sol care emite energie radio în toate direcțiile, pe LF/MF. → [01](01-3-ndb-adf.md)
+- **ADF** (EN: automatic direction finder; ADF) — echipament din avion cu ac care indică direcția din care vine semnalul NDB selectat. → [01](01-3-ndb-adf.md)
+- **Ident** (EN: identification code; ident) — semnal Morse de două sau trei litere transmis de NDB pentru identificare. → [01](01-3-ndb-adf.md)
+- **Gisment** (EN: relative bearing; RB) — unghiul dintre HDG al avionului și direcția spre NDB. → [02](02-indicatorul-gismentului-rbi.md)
+- **RMI** (EN: radio magnetic indicator; RMI) — indicator cu rozetă aliniată automat la nordul magnetic, al cărui ac arată QDM. → [02](02-indicatorul-gismentului-rbi.md)
+- **Curba câinelui** (EN: homing curve;) — drum curbat spre NDB obținut ținând acul la gisment 000 cu vânt lateral. → [03](03-zborul-de-apropiere-in-conditii-de-vant-lateral.md)
+- **Derivă** (EN: drift) — unghiul dintre cap (HDG) și linia drumului real (TMG). → [03](03-zborul-de-apropiere-in-conditii-de-vant-lateral.md)
+- **Unghi de corecție a vântului** (EN: wind correction angle; WCA) — unghiul de cap luat în vânt pentru a contracara deriva. → [03](03-zborul-de-apropiere-in-conditii-de-vant-lateral.md)

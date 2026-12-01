@@ -1,0 +1,273 @@
+:root {
+  --bg: #fbfbf9; --side: #f1f2ef; --card: #fff; --text: #1d2327; --muted: #5f6a70; --line: #dfe2de;
+  --accent: #0b5c7a; --on-accent: #fff; --soft: #e3eef2; --user: #e8edef; --error: #a5271c; --ok: #1c7340; --ok-soft: #e4f3e9; --shadow: 0 2px 14px #0f1a2014;
+  color-scheme: light;
+}
+:root[data-tema=dark] {
+  --bg: #16191c; --side: #101315; --card: #1e2327; --text: #e7eaeb; --muted: #9aa5ab; --line: #2f363b;
+  --accent: #6cbbd9; --on-accent: #07222d; --soft: #1d3540; --user: #262c31; --error: #ff9b8f; --ok: #7fd6a0; --ok-soft: #17321f; --shadow: 0 2px 14px #0006;
+  color-scheme: dark;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html, body { height: 100%; margin: 0 }
+body { background: var(--bg); color: var(--text); font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif }
+button, input, textarea, select { font: inherit; color: inherit }
+button { cursor: pointer; border: 0; background: none; border-radius: 10px }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none }
+.icon { padding: 8px; display: grid; place-items: center; color: var(--muted) }
+.icon:hover { background: var(--soft); color: var(--text) }
+.primary { background: var(--accent); color: var(--on-accent); padding: 11px 22px; font-weight: 600 }
+.primary:hover { filter: brightness(1.1) }
+.link { color: var(--accent); padding: 8px; font-size: 14px }
+.link:hover { text-decoration: underline }
+
+.center { min-height: 100%; display: grid; place-content: center; justify-items: center; text-align: center; padding: 24px }
+.center h1 { margin: 12px 0 4px; font-size: 26px }
+#splash p { color: var(--muted); margin: 0 }
+#splash pre { max-width: 80vw; white-space: pre-wrap; text-align: left; font-size: 12px; color: var(--muted) }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 36px; width: min(460px, 92vw); box-shadow: var(--shadow) }
+.card > p { color: var(--muted); margin: 0 0 22px }
+#pas-start, #pas-asteptare { display: flex; flex-direction: column; gap: 12px; align-items: stretch }
+.check { font-size: 14px; display: flex; gap: 8px; justify-content: center; align-items: center; color: var(--muted) }
+input[type=text], input[type=search], select { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; width: 100% }
+#cod { display: flex; justify-content: center; gap: 10px; align-items: center }
+#cod-valoare { font: 600 28px/1 Consolas, monospace; letter-spacing: 3px; background: var(--soft); padding: 12px 16px; border-radius: 10px; user-select: all }
+#cod button { border: 1px solid var(--line); padding: 8px 12px; font-size: 14px }
+.error { color: var(--error); font-size: 15px; margin-top: 16px }
+.error details { font-size: 12px; color: var(--muted); margin-top: 6px; text-align: left; overflow-wrap: anywhere }
+
+#app { height: 100%; display: flex }
+#bara { width: 272px; background: var(--side); border-right: 1px solid var(--line); display: flex; flex-direction: column; padding: 12px; gap: 10px; flex: none; position: relative }
+#app.ingust #bara { display: none }
+.bara-sus { display: flex; gap: 6px }
+#b-nou { flex: 1; display: flex; gap: 10px; align-items: center; padding: 9px 12px; background: var(--card); border: 1px solid var(--line); font-weight: 600 }
+#b-nou:hover { border-color: var(--accent) }
+#b-cursuri, #b-chestionar { display: flex; gap: 10px; align-items: center; padding: 9px 12px; font-weight: 600; text-align: left }
+#b-cursuri:hover, #b-cursuri.activ, #b-chestionar:hover, #b-chestionar.activ { background: var(--soft) }
+#i-cauta { font-size: 14px }
+#lista { flex: 1; overflow-y: auto; margin: 0 -4px; padding: 0 4px }
+#lista h3 { font-size: 12px; font-weight: 600; color: var(--muted); margin: 14px 8px 4px }
+.conv { display: flex; align-items: center; border-radius: 10px }
+.conv:hover, .conv.activ { background: var(--soft) }
+.conv > button:first-child { flex: 1; min-width: 0; text-align: left; padding: 7px 10px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.conv .icon { padding: 5px; opacity: 0 }
+.conv .icon svg { width: 16px; height: 16px }
+.conv:hover .icon, .conv .icon:focus-visible { opacity: 1 }
+#b-cont { display: flex; align-items: center; gap: 10px; padding: 8px; text-align: left }
+#b-cont:hover { background: var(--soft) }
+#cont-initiala { width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font-weight: 700 }
+#cont-nume { flex: 1; overflow: hidden; text-overflow: ellipsis; font-size: 14px }
+#b-cont svg { stroke-width: 3 }
+#meniu { position: absolute; bottom: 62px; left: 12px; right: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; box-shadow: var(--shadow); display: grid; gap: 12px; z-index: 5 }
+#meniu label { font-size: 13px; color: var(--muted); display: grid; gap: 4px }
+#meniu select { font-size: 14px; color: var(--text) }
+#b-deconectare { color: var(--error); padding: 8px; text-align: left; font-size: 14px }
+#b-deconectare:hover { background: var(--soft) }
+
+main { flex: 1; min-width: 0; display: flex; flex-direction: column; position: relative }
+#chat { flex: 1; min-height: 0; display: flex; flex-direction: column; position: relative }
+#b-arata { position: absolute; top: 12px; left: 12px; z-index: 2; background: var(--bg) }
+#flux { flex: 1; overflow-y: auto; padding: 28px 24px 12px }
+#mesaje, #compune, .nota { width: 100%; max-width: 780px; margin-inline: auto }
+#gol { min-height: 100%; display: grid; place-content: center; text-align: center; max-width: 720px; margin: auto }
+#gol h1 { font-size: 32px; letter-spacing: -.01em; margin: 0 }
+#gol p { color: var(--muted); margin: 6px 0 0 }
+.msg { margin-bottom: 26px }
+.msg.user { display: flex; justify-content: flex-end }
+.msg.user > div { background: var(--user); border-radius: 18px; padding: 9px 16px; max-width: 82%; white-space: pre-wrap; overflow-wrap: anywhere }
+.pasi { color: var(--muted); font-size: 14px; margin-bottom: 8px }
+.pasi.lucru::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); margin-right: 10px; animation: puls 1.2s infinite }
+@keyframes puls { 50% { opacity: .2 } }
+@media (prefers-reduced-motion: reduce) { .pasi.lucru::before { animation: none } }
+.unelte { display: flex; gap: 4px; margin-top: 4px }
+.unelte button { font-size: 13px; color: var(--muted); padding: 4px 9px }
+.unelte button:hover { background: var(--soft); color: var(--text) }
+
+.text { overflow-wrap: anywhere }
+.text > :first-child { margin-top: 0 }
+.text h1, .text h2, .text h3, .text h4 { line-height: 1.3; margin: 1.3em 0 .4em; font-size: 1.12em }
+.text h1 { font-size: 1.3em } .text h2 { font-size: 1.22em }
+.text p, .text ul, .text ol { margin: .6em 0 }
+.text ul, .text ol { padding-left: 1.5em }
+.text table { border-collapse: collapse; display: block; overflow-x: auto; margin: 1em 0; font-size: 15px }
+.text th, .text td { border: 1px solid var(--line); padding: 6px 12px; text-align: left; vertical-align: top }
+.text th { background: var(--side) }
+.text blockquote { border-left: 3px solid var(--accent); margin: 1em 0; padding: .1em 0 .1em 14px; color: var(--muted) }
+.text code { background: var(--user); border-radius: 5px; padding: 1px 5px; font-size: .92em }
+.text pre { background: var(--user); padding: 12px; border-radius: 10px; overflow-x: auto }
+.text pre code { padding: 0 }
+.text a { color: var(--accent) }
+.text hr { border: 0; border-top: 1px solid var(--line); margin: 1.4em 0 }
+.katex-display { overflow-x: auto; overflow-y: hidden }
+figure { margin: 1em 0; width: fit-content; max-width: 100% }
+figure img { display: block; max-width: 100%; max-height: 420px; border: 1px solid var(--line); border-radius: 12px; background: #fff; cursor: zoom-in }
+figcaption { font-size: 14px; color: var(--muted); margin-top: 6px }
+.sursa { display: inline-block; background: var(--soft); color: var(--accent); border-radius: 8px; padding: 1px 9px; margin: 2px 3px 2px 0; font-size: 13.5px; font-style: normal; text-align: left }
+.sursa:hover { background: var(--accent); color: var(--on-accent) }
+
+.figuri { margin-top: 10px; font-size: 14px; color: var(--muted) }
+.figuri summary { cursor: pointer; padding: 3px 0; width: fit-content }
+.figuri > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin-top: 8px }
+.figuri figure { margin: 0 }
+.figuri img { max-height: 200px }
+
+.figuri-raspuns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px }
+.figuri-raspuns figure { margin: 0 }
+
+#cursuri { flex: 1; min-height: 0; display: flex; flex-direction: column; position: relative }
+#c-raft { flex: 1; min-height: 0; overflow-y: auto; padding: 28px 24px 60px }
+#c-raft > * { max-width: 1000px; margin-inline: auto }
+#c-raft h1 { font-size: 28px; margin-block: 0 14px; line-height: 1.2 }
+#c-raft > input { display: block }
+#c-grila { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-top: 18px }
+#c-gasite-tot { margin-top: 14px }
+.c-carte { display: flex; flex-direction: column; gap: 6px; text-align: left; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 14px }
+.c-carte:hover { border-color: var(--accent) }
+.c-carte small { color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
+.c-carte .c-bara { margin-top: auto }
+.c-bara { display: block; height: 5px; border-radius: 3px; background: var(--user); overflow: hidden; flex: none }
+.c-bara i { display: block; height: 100%; background: var(--ok); border-radius: 3px }
+#c-cititor { flex: 1; min-height: 0; display: flex; flex-direction: column }
+#c-cititor > header { display: flex; align-items: center; gap: 4px; padding: 8px 14px; border-bottom: 1px solid var(--line); position: relative }
+#c-curs { width: auto; min-width: 90px; max-width: 280px; font-size: 14px; font-weight: 600; padding: 6px 8px; flex: 0 1 auto }
+#c-unde { flex: 1; min-width: 0; color: var(--muted); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 8px }
+#c-cititor > header .icon { font-size: 14px; font-weight: 600; min-width: 36px; min-height: 36px; flex: none }
+#c-cititor > header .link { white-space: nowrap; flex: none }
+#c-cititor .icon[aria-pressed=true] { color: var(--accent); background: var(--soft) }
+#c-semn[aria-pressed=true] svg { fill: currentColor }
+.c-linie { position: absolute; left: 0; right: 0; bottom: -2px; height: 3px; pointer-events: none }
+.c-linie i { display: block; height: 100%; width: 0; background: var(--accent) }
+#app.ingust #cursuri #c-raft { padding-top: 60px }
+#app.ingust #c-cititor > header { padding-left: 58px }
+#c-corp { flex: 1; min-height: 0; display: flex; position: relative }
+#c-lateral { width: 290px; flex: none; border-right: 1px solid var(--line); display: flex; flex-direction: column; background: var(--bg) }
+#c-file { display: flex; gap: 4px; padding: 10px 10px 6px }
+#c-file button { flex: 1; padding: 6px 4px; font-size: 14px; font-weight: 600; color: var(--muted) }
+#c-file button:hover, #c-file button[aria-selected=true] { background: var(--soft); color: var(--text) }
+.c-fila { flex: 1; min-height: 0; overflow-y: auto; padding: 4px 12px 30px; font-size: 14px; line-height: 1.4 }
+.c-fila h4 { margin: 16px 4px 6px; font-size: 13px; color: var(--muted); display: flex; align-items: center; justify-content: space-between }
+.c-cate { display: block; color: var(--muted); margin: 6px 4px 8px }
+#c-cuprins summary { cursor: pointer; padding: 6px 8px; border-radius: 8px; font-weight: 600 }
+#c-cuprins summary:hover, #c-cuprins details > button:hover { background: var(--soft) }
+#c-cuprins details > button { display: block; width: 100%; text-align: left; padding: 5px 8px 5px 24px; position: relative; border-radius: 8px }
+#c-cuprins details > button.activ { background: var(--soft); color: var(--accent); font-weight: 600 }
+#c-cuprins .citit::after { content: " ✓"; color: var(--ok); font-weight: 700 }
+#c-cuprins .semn::before { content: ""; position: absolute; left: 9px; top: 9px; border: solid var(--accent); border-width: 11px 4px 0; border-bottom: 4px solid transparent }
+.c-titluri { border-left: 2px solid var(--line); margin: 2px 0 6px 28px }
+.c-titluri button { display: block; width: 100%; text-align: left; padding: 3px 8px; font-size: 13px; color: var(--muted); border-radius: 6px }
+.c-titluri button:hover { background: var(--soft); color: var(--text) }
+.c-gasit { display: flex; flex-direction: column; width: 100%; text-align: left; padding: 8px 10px; margin-top: 4px; gap: 2px; overflow-wrap: anywhere }
+.c-gasit:hover { background: var(--soft) }
+.c-gasit span, .c-gasit small { color: var(--muted); font-size: 13px }
+#c-gasite-tot .c-gasit { border: 1px solid var(--line); background: var(--card); padding: 12px 16px; margin-top: 8px }
+.c-ins { display: flex; align-items: flex-start; border-left: 4px solid; margin: 6px 0; border-radius: 4px 10px 10px 4px; background: var(--card) }
+.c-ins.galben { border-color: #e2b714 } .c-ins.verde { border-color: #4caf6a } .c-ins.albastru { border-color: #4a90d9 } .c-ins.roz { border-color: #dd6fa0 }
+.c-ins > button:first-child { flex: 1; min-width: 0; text-align: left; padding: 7px 10px; overflow-wrap: anywhere }
+.c-ins > button:first-child:hover { background: var(--soft) }
+.c-ins em { display: block; margin-top: 4px; color: var(--muted); white-space: pre-wrap }
+.c-ins .icon svg { width: 16px; height: 16px }
+#c-foaie { flex: 1; min-width: 0; overflow-y: auto; padding: 26px 28px 40px; outline: 0 }
+#c-text, #c-foaie footer { max-width: 760px; margin-inline: auto }
+#c-text { line-height: 1.68 }
+#c-text figure { margin-inline: auto }
+#c-text figure img { max-height: 560px }
+#c-foaie footer { margin-top: 34px; border-top: 1px solid var(--line); padding-top: 12px; text-align: center }
+#c-foaie footer > div { display: flex; gap: 12px; margin-top: 10px }
+#c-foaie footer > div button { flex: 1; min-width: 0; border: 1px solid var(--line); background: var(--card); padding: 10px 14px; text-align: left; display: flex; flex-direction: column }
+#c-foaie footer > div button:last-child { text-align: right }
+#c-foaie footer > div button:hover { border-color: var(--accent) }
+#c-foaie footer small { color: var(--muted) }
+#c-foaie footer span { font-weight: 600; overflow-wrap: anywhere; font-size: 14.5px; line-height: 1.35 }
+.insemnat { color: inherit; border-radius: 3px; cursor: pointer }
+.insemnat.galben, .c-culoare.galben { background: #ffe27a } .insemnat.verde, .c-culoare.verde { background: #b5e6bf }
+.insemnat.albastru, .c-culoare.albastru { background: #b4d8f7 } .insemnat.roz, .c-culoare.roz { background: #f9c3da }
+:root[data-tema=dark] .insemnat.galben { background: #6b5a10 } :root[data-tema=dark] .insemnat.verde { background: #23583a }
+:root[data-tema=dark] .insemnat.albastru { background: #1f4d75 } :root[data-tema=dark] .insemnat.roz { background: #6d2c4b }
+.insemnat.cu-nota { border-bottom: 2px dotted var(--text) }
+.insemnat.aprins { outline: 2px solid var(--accent) }
+::highlight(gasit) { background: #ffb454; color: #1d2327 }
+#c-pop { position: absolute; z-index: 6; display: flex; align-items: center; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 5px; box-shadow: var(--shadow); max-width: calc(100% - 12px); flex-wrap: wrap }
+#c-pop button { font-size: 13.5px; padding: 5px 9px }
+#c-pop button:hover { background: var(--soft) }
+#c-pop .c-culoare { width: 24px; height: 24px; border-radius: 50%; padding: 0; margin: 0 3px; border: 1px solid #0003 }
+#c-pop .c-culoare.galben { background: #ffe27a } #c-pop .c-culoare.verde { background: #b5e6bf } #c-pop .c-culoare.albastru { background: #b4d8f7 } #c-pop .c-culoare.roz { background: #f9c3da }
+#c-pop .c-culoare[aria-pressed=true] { outline: 2px solid var(--accent); outline-offset: 1px }
+#c-nota { width: min(480px, 92vw) }
+#c-nota blockquote { margin: 0 0 12px; padding-left: 12px; border-left: 3px solid var(--accent); color: var(--muted); font-size: 14px }
+#c-nota textarea { width: 100%; resize: vertical; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px }
+#c-nota form > div { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px }
+#b-citeste { white-space: nowrap; margin-left: auto }
+
+#chestionar { flex: 1; min-height: 0; overflow-y: auto; padding: 28px 24px 60px }
+#chestionar > * { max-width: 820px; margin-inline: auto }
+#chestionar h1 { font-size: 28px; margin: 0 0 14px; line-height: 1.2 }
+#app.ingust #chestionar { padding-top: 60px }
+#q-surse { display: flex; flex-wrap: wrap; gap: 8px }
+#q-surse button { border: 1px solid var(--line); background: var(--card); padding: 9px 16px; font-weight: 600 }
+#q-surse button:hover { border-color: var(--accent) }
+#q-surse button[aria-selected=true] { background: var(--accent); border-color: var(--accent); color: var(--on-accent) }
+#q-nota { color: var(--muted); font-size: 14px; margin: 10px 0 14px }
+.q-unelte { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-bottom: 16px }
+.q-unelte input[type=search] { flex: 1 1 240px; width: auto }
+.q-unelte .check { color: var(--text) }
+.q-cat { border: 1px solid var(--line); border-radius: 14px; background: var(--card); margin-bottom: 10px }
+.q-cat > summary { display: flex; align-items: center; gap: 12px; padding: 13px 18px; cursor: pointer; font-weight: 600; list-style: none; border-radius: 14px }
+.q-cat > summary::before { content: ""; width: 8px; height: 8px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(-45deg); flex: none }
+.q-cat[open] > summary::before { transform: rotate(45deg) }
+.q-cat > summary:hover { background: var(--soft) }
+.q-cat > summary span { flex: 1 }
+.q-cat > summary small { color: var(--muted); font-weight: 400; white-space: nowrap }
+.q { padding: 16px 18px; border-top: 1px solid var(--line) }
+.q-text { white-space: pre-line; font-weight: 600; margin-bottom: 8px; overflow-wrap: anywhere }
+.q-text small { color: var(--muted); font-weight: 400; margin-right: 8px }
+.q-v { display: flex; gap: 10px; width: 100%; text-align: left; padding: 7px 12px; margin: 4px 0; border: 1px solid var(--line); line-height: 1.45; overflow-wrap: anywhere }
+.q-v:hover:not(:disabled) { border-color: var(--accent) }
+.q-v:disabled { cursor: default }
+.q-v b { font-weight: 600; color: var(--muted) }
+.q-v i { align-self: center; font-style: normal; margin-left: auto; white-space: nowrap; font-size: 13px; font-weight: 600 }
+.q-v.bun { border-color: var(--ok); background: var(--ok-soft) }
+.q-v.bun i { color: var(--ok) }
+.q-v.rau { border-color: var(--error) }
+.q-v.rau i { color: var(--error) }
+.q-meta { font-size: 13px; color: var(--muted); margin-top: 8px }
+.q-gol { color: var(--muted); text-align: center; padding: 30px }
+
+#b-jos { position: absolute; bottom: 128px; left: 50%; translate: -50%; background: var(--card); border: 1px solid var(--line); border-radius: 50%; box-shadow: var(--shadow) }
+#compune { display: flex; align-items: flex-end; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 8px 8px 8px 18px; box-shadow: var(--shadow); max-width: 820px; width: calc(100% - 32px) }
+#compune:focus-within { border-color: var(--accent) }
+#i-text { flex: 1; resize: none; border: 0; outline: 0; background: none; max-height: 220px; padding: 6px 0; line-height: 1.5 }
+#compune button { width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; flex: none }
+#compune button:disabled { opacity: .35; cursor: default }
+.nota { text-align: center; color: var(--muted); font-size: 12.5px; margin-block: 8px 10px; padding: 0 16px }
+
+#panou { width: min(520px, 46vw); border-left: 1px solid var(--line); background: var(--card); display: flex; flex-direction: column; flex: none }
+#panou header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 16px 16px 12px 22px; border-bottom: 1px solid var(--line) }
+#panou h2 { font-size: 17px; margin: 0; line-height: 1.35 }
+#panou small { color: var(--muted) }
+#panou-text { overflow-y: auto; padding: 18px 22px 40px; font-size: 15px }
+
+dialog { border: 0; border-radius: 16px; background: var(--card); color: var(--text); padding: 22px; box-shadow: 0 10px 50px #0006 }
+dialog::backdrop { background: #000a }
+#lupa { padding: 12px; max-width: 96vw; max-height: 96vh; cursor: zoom-out }
+#lupa img { display: block; min-width: min(60vw, 700px); max-width: 92vw; max-height: 84vh; object-fit: contain; background: #fff; border-radius: 8px }
+#lupa p { margin: 8px 4px 0; color: var(--muted); text-align: center }
+#intreaba { width: min(420px, 90vw) }
+#intreaba p { margin: 0 0 14px }
+#intreaba form > div { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px }
+
+@media (max-width: 1100px) {
+  #c-unde { visibility: hidden }
+  #c-lateral { width: 250px }
+}
+@media (max-width: 860px) {
+  #c-lateral { position: absolute; inset: 0 auto 0 0; z-index: 4; width: min(320px, 88%); box-shadow: var(--shadow) }
+  #c-cititor > header .link { font-size: 0 }
+  #c-cititor > header .link::before { content: '‹'; font-size: 22px }
+  #c-unde { display: none }
+  #c-curs { flex: 1; min-width: 0 }
+  #c-foaie { padding-inline: 16px }
+  #bara { position: absolute; z-index: 10; height: 100%; box-shadow: var(--shadow) }
+  #panou { position: absolute; right: 0; height: 100%; width: min(560px, 100vw); z-index: 11; box-shadow: var(--shadow) }
+}

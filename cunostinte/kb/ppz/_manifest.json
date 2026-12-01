@@ -1,0 +1,717 @@
+{
+ "slug": "ppz",
+ "folder": "AR-NCPPZ-ATO-A Performanțe de Zbor și Planificarea Zborului - Ed.2 2024",
+ "source": "AR-NCPPZ-ATO-A Performanțe de Zbor și Planificarea Zborului - Ed.2 2024/AR-NCPPZ-ATO-A Performanțe de Zbor și Planificarea Zborului - Ed.md",
+ "title_ro": "Performanțe de zbor și planificarea zborului",
+ "title_en": "Flight Performance & Planning",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    150
+   ],
+   "leaves": [
+    {
+     "file": "01-aeroclubul-romaniei.md",
+     "title": "AEROCLUBUL ROMÂNIEI",
+     "lines": [
+      1,
+      150
+     ],
+     "chars": 14591,
+     "figures": 1,
+     "headings": [
+      "AEROCLUBUL ROMÂNIEI",
+      "NOTE DE CURS",
+      "PERFORMANȚE DE ZBOR ȘI PLANIFICAREA ZBORULUI",
+      "Lista de evidență a amendamentelor",
+      "CUPRINS"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "01-incarcare-si-centraj",
+   "number": 1,
+   "part": 1,
+   "title": "1. Încărcare și centraj",
+   "lines": [
+    151,
+    736
+   ],
+   "leaves": [
+    {
+     "file": "01-1-incarcare-si-centraj.md",
+     "title": "1. Încărcare și centraj",
+     "lines": [
+      151,
+      243
+     ],
+     "chars": 6430,
+     "figures": 0,
+     "headings": [
+      "1. Încărcare și centraj",
+      "1.1 Noțiuni generale",
+      "1.2 Definiții ale maselor",
+      "Masa inițială de bază",
+      "Masa inițială",
+      "Masa cu care se operează",
+      "Masa fără combustibil (ZFM - zero fuel mass)",
+      "Masa totală (Gross Mass)",
+      "Masa maximă la rampă",
+      "Masa maximă la decolare (MTOM - Maximum Take-Off Mass) - structurală",
+      "Masa limitată de performanța pentru decolare",
+      "Masa maximă la aterizare (MLM - Maximum Landing Mass) - structurală",
+      "Masa la aterizare limitată de performanță",
+      "De ce masa avionului este restricționată?"
+     ]
+    },
+    {
+     "file": "02-1-3-incarcarea-aeronavei.md",
+     "title": "1.3 Încărcarea aeronavei",
+     "lines": [
+      244,
+      302
+     ],
+     "chars": 2524,
+     "figures": 1,
+     "headings": [
+      "1.3 Încărcarea aeronavei",
+      "Masa de combustibil"
+     ]
+    },
+    {
+     "file": "03-1-4-limitarile-aeronavei.md",
+     "title": "1.4 Limitările aeronavei",
+     "lines": [
+      303,
+      406
+     ],
+     "chars": 9741,
+     "figures": 0,
+     "headings": [
+      "1.4 Limitările aeronavei",
+      "Greutatea maximă la decolare - MTOW (Maximum Take-Off Weight)",
+      "Greutatea maximă la aterizare - MLW (Maximum Landing Weight)",
+      "Greutatea maximă fără combustibil - MZFW (Maximum Zero Fuel Weight)",
+      "1.4.1. Limitări de viteză:",
+      "Factorul de sarcină (n) = Portanța produsă de aripi / Greutatea avionului",
+      "Viteza maximă admisă (Vne)",
+      "Viteza normală de operare (Vno - Normal Operating Limit Speed)",
+      "Viteza de manevră (Va)",
+      "Alte viteze maxime:",
+      "Viteza de trecere prin turbulență",
+      "Zborul în turbulență:",
+      "Limite ale masei maxime",
+      "Limitări de performanțe",
+      "1.5 Centrajul avionului"
+     ]
+    },
+    {
+     "file": "04-1-5-1-definitii.md",
+     "title": "1.5.1. Definiții:",
+     "lines": [
+      407,
+      479
+     ],
+     "chars": 5842,
+     "figures": 3,
+     "headings": [
+      "1.5.1. Definiții:",
+      "1.5.2. Influențele diferitelor poziții ale centrajului:",
+      "1.5.3. Calcularea masei si centrului de greutate - fișa de cântărire și centraj"
+     ]
+    },
+    {
+     "file": "05-1-5-4-cantarire-si-centraj.md",
+     "title": "1.5.4. Cântărire și centraj",
+     "lines": [
+      480,
+      736
+     ],
+     "chars": 12575,
+     "figures": 8,
+     "headings": [
+      "1.5.4. Cântărire și centraj"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "02-performante",
+   "number": 2,
+   "part": 1,
+   "title": "2. Performanțe",
+   "lines": [
+    737,
+    1780
+   ],
+   "leaves": [
+    {
+     "file": "01-2-performante.md",
+     "title": "2. Performanțe",
+     "lines": [
+      737,
+      827
+     ],
+     "chars": 5271,
+     "figures": 1,
+     "headings": [
+      "2. Performanțe",
+      "2.1 Performanțele statice",
+      "2.1.1. Vitezele avionului",
+      "2.1.2. Clasele avionului",
+      "2.1.3. Distanțe declarate a unui aerodrom"
+     ]
+    },
+    {
+     "file": "02-2-2-zborul-orizontal.md",
+     "title": "2.2 Zborul orizontal",
+     "lines": [
+      828,
+      1049
+     ],
+     "chars": 13419,
+     "figures": 7,
+     "headings": [
+      "2.2 Zborul orizontal",
+      "2.2.1. Relația dintre puterea necesară și puterea disponibilă",
+      "2.2.1. Diagrama de performanțe a aeronavei",
+      "2.2.2. Distanța și durata maximă de zbor",
+      "2.2.3. Efectul configurației, masei, temperaturii și altitudinii",
+      "Efectul masei",
+      "Efectul altitudinii",
+      "Efectul temperaturii",
+      "Efectul configurației avionului",
+      "2.3 Decolarea",
+      "2.3.1. Distanța disponibilă pentru decolare"
+     ]
+    },
+    {
+     "file": "03-2-3-2-decolarea-si-urcarea-initiala.md",
+     "title": "2.3.2. Decolarea si urcarea inițială",
+     "lines": [
+      1050,
+      1103
+     ],
+     "chars": 3667,
+     "figures": 1,
+     "headings": [
+      "2.3.2. Decolarea si urcarea inițială",
+      "2.3.3. Efectul masei, vantului si altitudinii densimetrice",
+      "Efectul masei la decolare."
+     ]
+    },
+    {
+     "file": "04-efectul-vantului-la-decolare.md",
+     "title": "Efectul vântului la decolare.",
+     "lines": [
+      1104,
+      1174
+     ],
+     "chars": 5440,
+     "figures": 3,
+     "headings": [
+      "Efectul vântului la decolare."
+     ]
+    },
+    {
+     "file": "05-efectul-altitudinii-densimetrice.md",
+     "title": "Efectul altitudinii densimetrice",
+     "lines": [
+      1175,
+      1310
+     ],
+     "chars": 6395,
+     "figures": 3,
+     "headings": [
+      "Efectul altitudinii densimetrice",
+      "Erori datorate reliefului."
+     ]
+    },
+    {
+     "file": "06-2-3-4-efectul-suprafetei-solului-orografiei-si-a.md",
+     "title": "2.3.4. Efectul suprafeței solului, orografiei și al pantei de urcare",
+     "lines": [
+      1311,
+      1334
+     ],
+     "chars": 3101,
+     "figures": 1,
+     "headings": [
+      "2.3.4. Efectul suprafeței solului, orografiei și al pantei de urcare",
+      "Efectul suprafeței solului și orografiei:"
+     ]
+    },
+    {
+     "file": "07-2-4-urcarea.md",
+     "title": "2.4 Urcarea",
+     "lines": [
+      1335,
+      1409
+     ],
+     "chars": 4825,
+     "figures": 4,
+     "headings": [
+      "2.4 Urcarea",
+      "Viteze de urcare:"
+     ]
+    },
+    {
+     "file": "08-2-5-zborul-orizontal-croazierele-avionului.md",
+     "title": "2.5 Zborul orizontal, croazierele avionului",
+     "lines": [
+      1410,
+      1534
+     ],
+     "chars": 8109,
+     "figures": 3,
+     "headings": [
+      "2.5 Zborul orizontal, croazierele avionului",
+      "Anduranța",
+      "Plafonul maxim, plafonul practic",
+      "2.6 Coborârea"
+     ]
+    },
+    {
+     "file": "09-2-7-planarea.md",
+     "title": "2.7 Planarea",
+     "lines": [
+      1535,
+      1578
+     ],
+     "chars": 2635,
+     "figures": 2,
+     "headings": [
+      "2.7 Planarea"
+     ]
+    },
+    {
+     "file": "10-2-8-aterizarea.md",
+     "title": "2.8 Aterizarea",
+     "lines": [
+      1579,
+      1617
+     ],
+     "chars": 3032,
+     "figures": 1,
+     "headings": [
+      "2.8 Aterizarea"
+     ]
+    },
+    {
+     "file": "11-2-8-1-efectul-masei-vantului-altitudinii-densime.md",
+     "title": "2.8.1. Efectul masei, vântului, altitudinii densimetrice și al vitezei de apropiere",
+     "lines": [
+      1618,
+      1727
+     ],
+     "chars": 8635,
+     "figures": 3,
+     "headings": [
+      "2.8.1. Efectul masei, vântului, altitudinii densimetrice și al vitezei de apropiere",
+      "Efectul masei (greutății aeronavei)",
+      "Efectul vântului la aterizare",
+      "Efectul altitudinii densimetrice",
+      "Efectul vitezei de apropiere",
+      "Efectul pantei la aterizare",
+      "2.8.2. Utilizarea flapsurilor",
+      "Utilizarea flapsurilor la zborul cu avionul"
+     ]
+    },
+    {
+     "file": "12-2-8-3-efectul-suprafetei-solului.md",
+     "title": "2.8.3. Efectul suprafetei solului",
+     "lines": [
+      1728,
+      1780
+     ],
+     "chars": 3817,
+     "figures": 3,
+     "headings": [
+      "2.8.3. Efectul suprafetei solului"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "03-planificarea-zborului",
+   "number": 3,
+   "part": 1,
+   "title": "3. Planificarea zborului",
+   "lines": [
+    1781,
+    3568
+   ],
+   "leaves": [
+    {
+     "file": "01-3-planificarea-zborului.md",
+     "title": "3. Planificarea zborului",
+     "lines": [
+      1781,
+      1833
+     ],
+     "chars": 3359,
+     "figures": 0,
+     "headings": [
+      "3. Planificarea zborului",
+      "3.1 Introducere în Planificarea Zborului",
+      "Echipament personal de navigație",
+      "3.2 Alegerea hărților"
+     ]
+    },
+    {
+     "file": "02-3-3-prognoza-meteo-de-ruta-si-de-aerodrom.md",
+     "title": "3.3 Prognoza meteo de ruta și de aerodrom",
+     "lines": [
+      1834,
+      1967
+     ],
+     "chars": 7958,
+     "figures": 0,
+     "headings": [
+      "3.3 Prognoza meteo de ruta și de aerodrom",
+      "3.4 Evaluarea situației meteo",
+      "3.5 Zborul la vedere",
+      "3.6 Briefing-ul inainte de zbor (Pre flight briefing )",
+      "3.7 Aprovizionarea cu combustibil și lubrifiant",
+      "3.8 Selectarea rutei și pregătirea hărții",
+      "3.8.1. Selectarea rutei",
+      "3.8.2. Pericole pentru aviație"
+     ]
+    },
+    {
+     "file": "03-3-9-considerente-privind-spatiul-aerian-controla.md",
+     "title": "3.9 Considerente privind spațiul aerian controlat, restricții, zone periculoase",
+     "lines": [
+      1968,
+      2073
+     ],
+     "chars": 7647,
+     "figures": 1,
+     "headings": [
+      "3.9 Considerente privind spațiul aerian controlat, restricții, zone periculoase",
+      "3.9.1. Zone interzise, zone periculoase, restricții ale spațiului aerian",
+      "3.9.2. Organizarea spațiului aerian"
+     ]
+    },
+    {
+     "file": "04-3-10-informatii-aeronautice.md",
+     "title": "3.10 Informații aeronautice",
+     "lines": [
+      2074,
+      2231
+     ],
+     "chars": 14540,
+     "figures": 0,
+     "headings": [
+      "3.10 Informații aeronautice",
+      "Codul NOTAM",
+      "3.11 Proceduri de contactare a ATC în spațiul aerian controlat",
+      "3.11.1. Verificarea radio",
+      "3.11.2. Ascultarea de veghe:",
+      "3.11.3. Momentul (timpul) emisiei:",
+      "3.11.4. Autorizări de trafic aerian (Autorizari ATC)",
+      "3.11.5. Respectarea planului de zbor",
+      "3.11.6. Schimbări intenționate.",
+      "3.11.7. Operarea în condiții meteorologice deosebite și evitarea fenomenelor meteorologice periculoase pentru zbor",
+      "3.11.8. Rapoarte de poziție.",
+      "3.11.9. Ieșirea de sub control."
+     ]
+    },
+    {
+     "file": "05-3-11-10-comunicatii.md",
+     "title": "3.11.10. Comunicații.",
+     "lines": [
+      2232,
+      2320
+     ],
+     "chars": 5451,
+     "figures": 1,
+     "headings": [
+      "3.11.10. Comunicații.",
+      "3.11.11. Conținutul unui raport de poziție.",
+      "3.12 Planificarea combustibilului"
+     ]
+    },
+    {
+     "file": "06-3-13-inaltimea-de-siguranta-in-zborul-pe-ruta.md",
+     "title": "3.13 Înălțimea de siguranță în zborul pe rută",
+     "lines": [
+      2321,
+      2392
+     ],
+     "chars": 6884,
+     "figures": 1,
+     "headings": [
+      "3.13 Înălțimea de siguranță în zborul pe rută",
+      "3.14 Aerodromuri de rezervă"
+     ]
+    },
+    {
+     "file": "07-3-15-comunicatii-si-frecvente-radio-navaid.md",
+     "title": "3.15 Comunicatii și frecvente radio / navaid",
+     "lines": [
+      2393,
+      2514
+     ],
+     "chars": 9638,
+     "figures": 0,
+     "headings": [
+      "3.15 Comunicatii și frecvente radio / navaid",
+      "3.15.1. Mijloacele de telecomunicații aer-sol necesare controlului de apropiere.",
+      "3.15.2. Mijloacele de telecomunicații aer-sol necesare controlului de aerodrom.",
+      "3.15.3. Frecvențele radio",
+      "3.16 Redactarea planului de zbor ATC",
+      "3.16.1. Depunerea unui plan de zbor",
+      "3.16.2. Conținutul unui plan de zbor",
+      "3.16.3. Completarea unui plan de zbor",
+      "3.16.4. Modificări ale planului de zbor"
+     ]
+    },
+    {
+     "file": "08-3-16-5-inchiderea-unui-plan-de-zbor.md",
+     "title": "3.16.5. Închiderea unui plan de zbor",
+     "lines": [
+      2515,
+      2564
+     ],
+     "chars": 10569,
+     "figures": 0,
+     "headings": [
+      "3.16.5. Închiderea unui plan de zbor"
+     ]
+    },
+    {
+     "file": "09-3-17-pregatirea-rutei-pe-harta.md",
+     "title": "3.17 Pregătirea rutei pe hartă",
+     "lines": [
+      2565,
+      2844
+     ],
+     "chars": 14747,
+     "figures": 5,
+     "headings": [
+      "3.17 Pregătirea rutei pe hartă",
+      "3.17.1. Puncte de referință",
+      "3.17.2. Pregătirea hărților.",
+      "3.17.3. Însemnările distanțelor și / sau timpului de-a lungul drumului trasat.",
+      "3.17.4. Indicatori de drum.",
+      "3.17.5. Studiați ruta înainte de decolare.",
+      "3.17.6. Hărți de aerodrom",
+      "3.17.7. Plierea (împăturirea) hărților.",
+      "3.17.8. Segmentele de pe rută",
+      "3.18 Calcularea masei și a centrajului aeronavei",
+      "3.19 Calcularea masei și a performanțelor aeronavei",
+      "3.20 Planificarea și executarea zborului în cazul schimbării condițiilor de zbor"
+     ]
+    },
+    {
+     "file": "10-3-20-1-zborul-in-conditii-meteo-ce-se-deteriorea.md",
+     "title": "3.20.1. Zborul în condiții meteo ce se deteriorează",
+     "lines": [
+      2845,
+      2958
+     ],
+     "chars": 14363,
+     "figures": 0,
+     "headings": [
+      "3.20.1. Zborul în condiții meteo ce se deteriorează",
+      "3.20.2. Zborul în turbulență puternică",
+      "3.20.3. Importanța planificării zborului.",
+      "3.20.4. Verificarea situației meteo pe rută",
+      "3.20.5. Anunțarea organelor de trafic despre schimbarea condițiilor de zbor",
+      "3.20.6. Responsabilitatea pilotului",
+      "3.20.7. Instrumente de siguranță",
+      "3.20.8. Piloții fără calificare de zbor după instrumente",
+      "3.20.9. Zborul în turbulență și precipitații puternice",
+      "3.20.10. Fulgerele",
+      "3.20.11. Precipitațiile puternice",
+      "3.20.12. Manevrarea pe sol la decolare sau după aterizare.",
+      "3.20.13. Turbulența puternică",
+      "3.20.14. Tehnici de manevrare după intrarea în nori"
+     ]
+    },
+    {
+     "file": "11-3-20-15-concluzii.md",
+     "title": "3.20.15. Concluzii",
+     "lines": [
+      2959,
+      3009
+     ],
+     "chars": 5007,
+     "figures": 1,
+     "headings": [
+      "3.20.15. Concluzii",
+      "3.21 Efecte adverse",
+      "3.21.1. Givrajul",
+      "Procesul de formare"
+     ]
+    },
+    {
+     "file": "12-forme-de-givraj.md",
+     "title": "Forme de givraj",
+     "lines": [
+      3010,
+      3058
+     ],
+     "chars": 4521,
+     "figures": 1,
+     "headings": [
+      "Forme de givraj",
+      "Givrajul sub formă de brumă"
+     ]
+    },
+    {
+     "file": "13-givrajul-sub-forma-de-chiciura.md",
+     "title": "Givrajul sub formă de chiciură",
+     "lines": [
+      3059,
+      3154
+     ],
+     "chars": 9073,
+     "figures": 1,
+     "headings": [
+      "Givrajul sub formă de chiciură",
+      "Givrajul sub formă de gheață opacă (granulară)",
+      "Gheața sticloasă sau limpede (poleiul)",
+      "Lapovița.",
+      "Givrajul în norul cumulonimbus",
+      "Givrajul în zonele frontale"
+     ]
+    },
+    {
+     "file": "14-gheata-in-forma-de-jgheab.md",
+     "title": "Gheața în formă de jgheab",
+     "lines": [
+      3155,
+      3174
+     ],
+     "chars": 2737,
+     "figures": 0,
+     "headings": [
+      "Gheața în formă de jgheab"
+     ]
+    },
+    {
+     "file": "15-efecte-asupra-aeronavei.md",
+     "title": "Efecte asupra aeronavei:",
+     "lines": [
+      3175,
+      3249
+     ],
+     "chars": 10375,
+     "figures": 0,
+     "headings": [
+      "Efecte asupra aeronavei:",
+      "Procedura",
+      "Caracteristici constructive în scopul evitării givrajului carburatorului",
+      "Folosirea încălzirii carburatorului"
+     ]
+    },
+    {
+     "file": "16-faza-de-zbor-folosirea-incalzirii-carburatorului.md",
+     "title": "Faza de zbor Folosirea încălzirii carburatorului",
+     "lines": [
+      3250,
+      3316
+     ],
+     "chars": 9619,
+     "figures": 0,
+     "headings": [
+      "Faza de zbor Folosirea încălzirii carburatorului",
+      "Simptome de givraj a carburatorului",
+      "Dispersarea givrajului carburatorului",
+      "Givrajul celulei",
+      "Starea celulei",
+      "Efectele givrajului celulei"
+     ]
+    },
+    {
+     "file": "17-evitarea-givrajului-celulei.md",
+     "title": "Evitarea givrajului celulei",
+     "lines": [
+      3317,
+      3373
+     ],
+     "chars": 5520,
+     "figures": 0,
+     "headings": [
+      "Evitarea givrajului celulei"
+     ]
+    },
+    {
+     "file": "18-concluzie.md",
+     "title": "Concluzie",
+     "lines": [
+      3374,
+      3423
+     ],
+     "chars": 4435,
+     "figures": 0,
+     "headings": [
+      "Concluzie",
+      "Efectul flapsului",
+      "Indicații privind zborul în condiții de givraj"
+     ]
+    },
+    {
+     "file": "19-3-21-2-ceata.md",
+     "title": "3.21.2. Ceața",
+     "lines": [
+      3424,
+      3508
+     ],
+     "chars": 9094,
+     "figures": 2,
+     "headings": [
+      "3.21.2. Ceața",
+      "Influența ceței asupra zborului"
+     ]
+    },
+    {
+     "file": "20-3-21-3-influenta-orajelor-asupra-zborului-aerona.md",
+     "title": "3.21.3. Influența orajelor asupra zborului aeronavelor",
+     "lines": [
+      3509,
+      3568
+     ],
+     "chars": 10959,
+     "figures": 0,
+     "headings": [
+      "3.21.3. Influența orajelor asupra zborului aeronavelor"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "04-bibliografie",
+   "number": 4,
+   "part": 1,
+   "title": "4. Bibliografie:",
+   "lines": [
+    3569,
+    3572
+   ],
+   "leaves": [
+    {
+     "file": "01-4-bibliografie.md",
+     "title": "4. Bibliografie:",
+     "lines": [
+      3569,
+      3572
+     ],
+     "chars": 114,
+     "figures": 0,
+     "headings": [
+      "4. Bibliografie:"
+     ]
+    }
+   ]
+  }
+ ]
+}

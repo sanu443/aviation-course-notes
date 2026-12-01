@@ -1,0 +1,51 @@
+🧭 Path: [KB](../../../INDEX.md) › [Principiile zborului](../INDEX.md) › 10. Urcarea
+
+# 10. Urcarea
+
+> Sursă: `AR-NCPZ-ATO-A Principiile Zborului - Ed.2 2024/AR-NCPZ-ATO-A Principiile Zborului - Ed.md` liniile 4382–4696
+
+**Summary:** Urcarea: urcarea în șandelă și constantă, forțele în urcare, unghiul de pantă și rata de urcare, vitezele Vx și Vy și urcarea de croazieră, factorii care scad performanța (putere, greutate, temperatură, altitudine, viteză), plafon practic și absolut, tabel rată de urcare, vântul laminar și forfecarea (umflare, înfundare).
+
+## Key facts
+
+- În urcare avionul acumulează energie potențială, fie prin urcare în șandelă, fie prin urcare constantă. → [01](01-10-urcarea.md)
+- Șandela transformă energia cinetică (1/2 mV²) în energie potențială (mgh), adică o viteză mare în înălțime; este un proces temporar, deoarece viteza nu poate scădea sub viteza de zbor (exemple: avion de luptă urmărit, un immelman la capătul unei bucle verticale). → [01](01-10-urcarea.md)
+- Urcarea constantă transformă excedentul de energie de propulsie față de cea necesară zborului orizontal în energie potențială (energia combustibilului transformată de motor și elice); este cea importantă pentru curs. → [01](01-10-urcarea.md)
+- În urcare constantă: tracțiunea acționează în direcția zborului, opusă rezistenței; portanța e perpendiculară pe direcția zborului; greutatea e verticală și are o componentă opusă zborului. Nu există accelerare, forțele sunt în echilibru și rezultanta e zero. → [01](01-10-urcarea.md)
+- În urcare tracțiunea (T) este mai mare decât rezistența (Fx), iar portanța (Fz) este mai mică decât greutatea (G); echilibrul e posibil pentru că excedentul T - Fx are o componentă verticală care echilibrează greutatea. La IAS constantă elicea-motor trebuie să învingă rezistența și să ridice greutatea cu viteza verticală numită rată de urcare. → [01](01-10-urcarea.md)
+- Unghiul de pantă la urcare (gradientul) depinde direct de excedentul de tracțiune față de rezistență și de greutate: un avion greu urcă mai slab, unul ușor urcă mai abrupt; unghiul crește cu tracțiunea și scade cu rezistența. → [02](02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md)
+- Pentru urcare bună avionul se ține în configurație cu rezistență mică (de ex. flapsuri escamotate). Flapsul de decolare scurtează rulajul, dar în zbor unghiul de urcare poate fi mai mic din cauza rezistenței mai mari. Pilotul nu poate schimba greutatea, deci îmbunătățește unghiul ținând avionul „curat” și zburând la viteza cu cel mai mare excedent de tracțiune. → [02](02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md)
+- Rata de urcare (RoC) este viteza verticală, în ft/min sau m/s (500 ft/min = 500 ft câștigați într-un minut), citită pe variometru (VSI); crește cu excedentul de putere. Rata maximă apare de obicei la viteza celui mai bun raport portanță/rezistență, care este mai mare decât viteza pentru unghiul maxim de urcare. Cea mai bună rată dă câștig maxim de altitudine în cel mai scurt timp. → [02](02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md)
+- Panta (unghiul) maximă de urcare, viteza Vx, se folosește pentru evitarea obstacolelor (cea mai mare înălțime pe cea mai scurtă distanță orizontală); Vx este cea mai mică din cele trei viteze de urcare și se folosește la putere mare doar cât e nevoie pentru obstacole. → [02](02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md)
+- Rata maximă de urcare, viteza Vy, atinge altitudinea dorită cât mai repede și se află de obicei lângă viteza celui mai bun raport portanță/rezistență. Urcarea de croazieră (normală) permite viteză mare, mai bună răcire a motorului și vizibilitate mai bună (cabraj mai mic). Tipic Vx este cu aproximativ 10 kt mai mică decât Vy; vitezele se iau din Manualul de zbor. → [02](02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md)
+- Performanța de urcare (unghi sau rată) scade când: puterea motorului scade; greutatea crește; densitatea scade din cauza temperaturii mai mari sau a altitudinii; viteza e aleasă sau menținută greșit (prea mare sau prea mică). → [03](03-10-5-factorii-care-afecteaza-performanta-de-urca.md)
+- Temperatura ridicată scade densitatea aerului, iar grupul elice-motor și celula sunt mai puțin eficiente: performanța e mai mică într-o zi caldă decât într-una rece. → [03](03-10-5-factorii-care-afecteaza-performanta-de-urca.md)
+- Puterea disponibilă scade cu altitudinea (supraalimentarea o menține doar până la un punct), deci scad rata și unghiul de urcare. Plafonul de zbor este altitudinea la care urcarea constantă nu mai poate fi menținută; plafonul practic: rata de urcare constantă a scăzut la 100 ft/min; plafonul teoretic (absolut): altitudinea puțin mai înaltă unde rata de urcare la viteza de urcare este zero. → [03](03-10-5-factorii-care-afecteaza-performanta-de-urca.md)
+- Tabelul din curs (maximum rate of climb, flaps up, full throttle, 1670 lb): la nivelul mării viteza de urcare 67 KIAS și rata 835 fpm la -20°C, 765 la 0°C, 700 la 20°C, 630 la 40°C; la 12000 ft viteza 60 KIAS și rata 245, 190, 135, 85 fpm. IAS pentru cea mai bună rată scade cu altitudinea; rata scade cu altitudinea și cu temperatura. → [03](03-10-5-factorii-care-afecteaza-performanta-de-urca.md)
+- Zbor prea rapid: la viteza unde T = Fx și puterea disponibilă = necesară nu există excedent de tracțiune sau putere, deci avionul poate doar menține zbor orizontal; la viteze mai mari apare deficit și avionul coboară în loc să urce. → [03](03-10-5-factorii-care-afecteaza-performanta-de-urca.md)
+- Zbor prea lent: excedentul de tracțiune și putere e sub cel optim (rezistență indusă mare, unghiuri de atac mari), grupul elice-motor e mai puțin eficient; în final se ajunge la viteza limită. Urcarea e posibilă doar în domeniul de viteze unde elicea-motor dă excedent de tracțiune; la viteză mică poate limita unghiul critic. → [03](03-10-5-factorii-care-afecteaza-performanta-de-urca.md)
+- Vântul laminar (constant) nu afectează rata de urcare și nici unghiul de urcare în masa de aer; față de sol, vântul din față crește panta de urcare, vântul din spate o scade (avantaj la decolarea cu vânt din față pentru evitarea obstacolelor). → [04](04-10-6-efectul-vantului-asupra-performantelor-de-u.md)
+- Forfecarea vântului: schimbare de direcție și/sau viteză pe o distanță sau durată scurtă, inclusiv curent ascendent sau descendent. Efectul de umflare (overshoot): în curent ascendent, rafală din față, vânt din spate în scădere, avionul urcă (rata și unghiul față de sol cresc), iar viteza aerului crește temporar prin inerție; menținerea vitezei de urcare prin ridicarea botului mărește performanța. → [04](04-10-6-efectul-vantului-asupra-performantelor-de-u.md)
+- Forfecare: forța vântului crește de obicei cu altitudinea, deci decolarea contra vântului dă urcare tot mai bună și pantă mai abruptă peste obstacole. → [04](04-10-6-efectul-vantului-asupra-performantelor-de-u.md)
+- Efectul de înfundare (undershoot): în curent descendent, vânt din spate crescut sau vânt din față în scădere avionul tinde să-și mențină viteza față de sol, viteza aerului scade, pilotul trebuie să coboare botul pentru viteza de urcare, iar rata și panta scad; avionul cade sub traiectoria inițială. → [04](04-10-6-efectul-vantului-asupra-performantelor-de-u.md)
+- O umflare inițială (vânt frontal crescut de la baza unui Cb) poate fi urmată de înfundare severă în curent descendent și vânt din spate care se intensifică rapid; se evită zborul în apropierea norilor Cumulonimbus. → [04](04-10-6-efectul-vantului-asupra-performantelor-de-u.md)
+
+## Leaves
+
+| File | Covers | Keywords (RO / EN) | Fig. |
+|---|---|---|---|
+| [01-10-urcarea.md](01-10-urcarea.md) | Urcare în șandelă vs constantă și forțele în urcare (T > Fx, Fz < G). | urcare, șandelă, urcare constantă, energie potențială, energie cinetică, forțe în urcare, tracțiune, portanță, greutate | 2 |
+| [02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md](02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md) | Unghiul de pantă și rata de urcare, vitezele Vx, Vy și urcarea de croazieră. | unghi de urcare, gradient, rata de urcare, RoC, VSI, variometru, Vx, Vy, urcare de croazieră, flapsuri | 2 |
+| [03-10-5-factorii-care-afecteaza-performanta-de-urca.md](03-10-5-factorii-care-afecteaza-performanta-de-urca.md) | Factorii care scad urcarea (temperatură, altitudine, greutate), plafonul practic și absolut, tabelul ratei de urcare, zborul prea rapid sau prea lent. | performanță urcare, plafon practic, plafon absolut, 100 ft/min, densitate, supraalimentare, tabel rata urcare, viteză limită | 2 |
+| [04-10-6-efectul-vantului-asupra-performantelor-de-u.md](04-10-6-efectul-vantului-asupra-performantelor-de-u.md) | Efectul vântului laminar și al forfecării (umflare, înfundare) asupra urcării, pericolul Cb. | vânt laminar, forfecare vânt, wind shear, umflare, overshoot, înfundare, undershoot, Cumulonimbus, curent ascendent, curent descendent | 3 |
+
+## Terms
+
+- **Urcare în șandelă** (EN: zoom climb) — urcare temporară prin transformarea energiei cinetice în energie potențială → [01](01-10-urcarea.md)
+- **Rata de urcare** (EN: rate of climb; RoC) — viteza verticală de urcare, în ft/min sau m/s → [02](02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md)
+- **Vx** (EN: Vx) — viteza pentru panta maximă de urcare, folosită pentru evitarea obstacolelor → [02](02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md)
+- **Vy** (EN: Vy) — viteza pentru rata maximă de urcare, aproape de cea a celui mai bun raport portanță/rezistență → [02](02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md)
+- **Plafon practic de zbor** (EN: service ceiling) — altitudinea la care rata de urcare constantă a scăzut la 100 ft/min → [03](03-10-5-factorii-care-afecteaza-performanta-de-urca.md)
+- **Plafon teoretic de zbor** (EN: absolute ceiling) — altitudinea la care rata de urcare constantă este zero → [03](03-10-5-factorii-care-afecteaza-performanta-de-urca.md)
+- **Efect de umflare** (EN: overshoot) — creșterea performanței de urcare în curent ascendent, rafală din față sau vânt din spate în scădere → [04](04-10-6-efectul-vantului-asupra-performantelor-de-u.md)
+- **Efect de înfundare** (EN: undershoot) — scăderea performanței de urcare în curent descendent sau vânt din spate crescut → [04](04-10-6-efectul-vantului-asupra-performantelor-de-u.md)

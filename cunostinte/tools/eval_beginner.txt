@@ -1,0 +1,135 @@
+Elicea se învârte invers acelor de ceasornic văzută din cabină. Dacă virez la stânga, ce face botul avionului din cauza efectului giroscopic? Dar dacă virez la dreapta?|cga/07/02
+Am un motor fără compresor și sunt la 6000 ft cu maneta în plin. Câtă putere pot să scot maxim, procentual?|cga/06/12
+Cum citesc un indicator de viraj de 4 minute: ce rată înseamnă primul semn și ce rată al doilea?|cga/11/02
+De la ce turație a motorului și de la ce frecvență de comutare e nevoie de ecranare contra paraziților radio?|cga/08/04
+Ce înseamnă „long final” și la ce distanță de prag?|com/02/06
+Mi s-a stricat radioul în zbor. Ce fac, pas cu pas?|com/03 com/02/03
+Cât de des se schimbă ATIS-ul și cât durează emisiunea?|com/02/12
+Turnul îmi face cu lumină verde care clipește. Ce înseamnă dacă sunt în zbor? Dar dacă sunt la sol?|la/p1-10/04 com/03/05
+Ce dimensiuni are mâneca de vânt, de la ce distanță trebuie să se vadă și cum e marcat locul ei?|la/p1-10/03
+Când se trece de la faza de alarmă la faza de pericol dacă nu se mai aude nimic de la un avion? Și când se declară alarma?|la/p1-11/03
+Câte kg poate avea maxim la decolare un ultraușor de două locuri, terestru? Dar dacă are parașută de recuperare?|la/p2-01/01
+La SPL, în cât timp trebuie să iau toate examenele teoretice, de câte ori pot pica unul și cât e valabilă teoria după?|la/p1-03/03
+Câte răspunsuri corecte îmi trebuie la examenul pentru certificatul restrâns de radiotelefonist?|la/p1-04/01
+În ce condiții am voie să zbor la vedere cu doar 1500 m vizibilitate?|la/p1-05/04
+Cu cât e mai slab vântul la sol față de vântul de gradient și cu câte grade deviază, deasupra uscatului și deasupra oceanului?|met/04/05
+Cât de mici sunt particulele de praf și sub cât scade vizibilitatea într-o furtună de nisip?|met/05/06
+Câtă apă trebuie să fie în aer ca givrajul să fie moderat?|met/07/01
+Urc cu 700 ft/min de la 3000 ft la 20000 ft. Cât durează?|nav/p1-09/04
+M-am rătăcit, reperul nu a apărut la ora estimată. Cât mai zbor și cum îmi delimitez zona în care aș putea fi?|nav/p1-10/06 nav/p1-10/07
+Ce rezervă de benzină îmi trebuie la zbor VFR ziua? Și noaptea?|ppz/03/05
+Ce rată de urcare mai are avionul la plafonul practic?|ppz/02/08
+Cât cântăresc 40 de litri de Avgas?|ppz/01/02
+Ce procent de oxigen trebuie să respir la 25000 ft ca să fie ca la nivelul mării? De la ce altitudine trebuie oxigen pur?|pu/04/01
+La câte ore după ce am băut am voie să zbor?|pu/08
+Am făcut scuba diving azi. Când pot zbura?|pu/08/01
+Cu cât crește viteza de angajare într-un viraj de 45 de grade? Și la 60? Câți g am la 60?|pz/12/03
+La ce procent din coardă e centrajul critic și cât de departe de el e limita din spate?|pz/07/04
+La Savannah îmi moare motorul imediat după decolare. Ce fac?|savannah/06/01
+Ce viteză de planare optimă are Savannah la 600 kg? Care e plafonul lui maxim?|savannah/05/01 savannah/06/01
+Cât vânt lateral suportă Savannah? La ce viteză se angajează la 600 kg cu flapsul scos complet?|savannah/03/01
+Ce presiune pun în cauciucuri la Savannah?|savannah/02/06
+Cât ulei trebuie să am la decolare cu Savannah și ce capacitate are rezervorul de ulei?|savannah/02
+S-a aprins becul de rezervă de benzină la Savannah. Câți litri mai am?|savannah/02/05
+de ce zboară avionul|pz/03 pz/02
+ce fac dacă mi se face rău în zbor|pu/07
+cât de jos am voie să zbor deasupra unui oraș|la/p1-05/04 ppz/03/06
+ce acte trebuie să am la mine în avion|la/p1-02 la/p1-01
+cine are prioritate când două avioane vin din față|la/p1-05/02
+câți ani trebuie să am ca să fac cursul de pilot|la/p1-03/02 la/p2-02/02
+de ce e periculos să zbori aproape de un nor de furtună|met/08 ppz/03/20
+cum știu cât de sus sunt|met/10 cga/09
+de ce mi se înfundă urechile|pu/06/02 pu/08/02 pu/03
+ce fac dacă intru în nori fără să vreau|la/p1-05/04 pu/07
+cât combustibil arde savannah pe oră|savannah/05
+cum se strigă ajutor la radio|com/03
+ce înseamnă culorile de pe vitezometru|cga/09
+Mi s-a stricat radioul în zbor. Ce fac, pas cu pas?|com/03/03 com/02/03
+de ce e frig sus la altitudine|met/01 met/02 met/03
+de ce bate vântul|met/04
+cum ajung la aeroport dacă m-am rătăcit|nav/p1-10/06 nav/p1-10/07
+cât de departe ajung dacă mi se oprește motorul|pz/11 ppz/02 savannah/06
+pot să zbor dacă am băut o bere aseară|pu/08
+ce înseamnă numerele mari de pe pistă|la/p1-10/05
+de ce avionul se clatină când e vânt|met/04 pz ppz
+ce e turbulența de siaj|com ppz pz la/p1
+cum pornesc motorul la savannah|savannah/07
+cât bagaj pot pune în savannah|savannah/02 savannah/04
+De ce se face frig când urci cu avionul?|met/02/02
+De ce bate vântul de la mare ziua și invers noaptea?|met/04/06
+Ce se întâmplă dacă rămân fără curent în zbor?|cga/08/07
+Cum știe avionul cu ce viteză merge?|cga/09
+Din ce sunt făcute avioanele?|cga/03
+La ce folosesc chestiile alea care coboară de pe aripi la aterizare?|cga/04/05 pz/08
+Cum scap din vrie?|pz/13/06
+Cum vorbesc prima dată cu turnul?|com/02/13
+Ce spun la radio dacă am o problemă gravă?|com/03
+Am voie să zbor dacă port ochelari?|pu/08/01 la/p1-04/02
+Cum îmi fac traseul pe hartă înainte de zbor?|ppz/03/09
+Cât de repede merge Savannah?|savannah/03 savannah/05
+Motorul s-a încins prea tare la urcare, ce fac?|cga/06/04
+Ajung din spate un avion mai lent, pe unde trec de el?|la/p1-05/02
+M-a suflat vântul în stânga drumului, cum revin?|nav/p1-10/03 nav/p2-03
+Cât de repede leșin dacă se strică oxigenul la 25000 de picioare?|pu/03/03
+Ce să mănânc înainte de zbor?|pu/08
+Afară e foarte umed și rece, ce riscuri am în zbor?|met/05/06 met/07 ppz/03/1
+Dacă văd un nor mare ca o nicovală ce înseamnă?|met/08/01 ppz/03/20
+Cum arată cerul înainte să vină vremea rea?|met/11/02
+De ce se zgâlțâie avionul după-amiaza când e soare?|met/05/02 met/03 met/04
+Cât de departe de un nor de tunete să stau?|ppz/03/20
+Ce e mai periculos, gheața transparentă sau cea albă?|met/07/01 ppz/03/13
+Dacă zbor în altă regiune și nu umblu la altimetru, ce se poate întâmpla?|met/10/02 met/04/03
+Ce înseamnă CAVOK pe buletinul meteo?|met/11
+Motorul tușește și pierde turație, de la ce poate fi?|ppz/03/16 cga/06/13 cga/06/14
+De ce tremură manșa la viteză mare?|cga/04/03
+Ce pățesc dacă pun ulei prea puțin?|cga/06/07
+Cum verific că merg amândouă sistemele de scântei?|cga/06/09
+S-a aprins un bec roșu la curent, ce fac?|cga/08/07 cga/08/05 cga/08/06
+De ce nu mișcă acul de viteză deși zbor?|cga/09/06 cga/09/07 cga/09/04
+Pe pista udă nu mai pot frâna, de ce?|cga/05/04
+De unde știu câtă benzină mai e în rezervor și mă pot baza pe asta?|cga/06/19 cga/09/02 cga/06/17
+Cum poate să zboare ceva așa de greu?|pz/03/01 pz/02
+Ce fac dacă botul e prea sus și avionul se moaie?|pz/13/01 pz/13/02
+De ce avionul parcă nu vrea să atingă pista la aterizare?|pz/11/04
+De ce mă simt mai greu când virez strâns?|pz/12/02
+Cu doi oameni grași în avion ce se schimbă?|ppz/01 ppz/02/03
+De ce au avioanele aripi lungi sau scurte?|pz/04/04
+Dacă scot flapsurile ce se schimbă la avion?|pz/08/05 pz/08/04
+Pe munte, la un aerodrom înalt, mai decolez la fel?|ppz/02/05
+Am voie să trec razant peste casa bunicilor?|la/p1-05/04
+Ce zic la stație când vreau să aterizez?|com/02/13
+Văd alt avion venind drept spre mine, ce fac?|la/p1-05/02
+Ce vrea să zică un X mare alb pe pistă?|la/p1-10/04 com/03/06
+Am uitat actele acasă, pot să zbor?|la/p1-02/03
+Cum îi spun turnului că n-am înțeles?|com/02/07 com/02/06
+Dacă nu ajung la timp, vine cineva să mă caute?|la/p1-11
+Cu ce diferă un ultraușor de un avion obișnuit la acte și kilograme?|la/p2
+Am dormit prost azi-noapte, e o problemă la zbor?|pu/08
+La petrecere am băut mult, când pot să mă urc la manșă?|pu/08
+Mă doare capul și mi-e somn în cabină cu căldura pornită, de la ce?|cga/06/05 pu/03/04 pu/08/08
+Îmi țiuie urechile la coborâre, cum le desfund?|pu/06/02 pu/08/02
+Nu recunosc nimic pe jos, ce fac acum?|nav/p1-10/06 nav/p1-10/07
+Cât îmi ia să fac 120 km dacă merg cu 90 pe oră?|nav/p1-09/05
+Ce oră scriu în plan, cea de acasă sau alta?|nav/p1-02 la/p1-05/03
+Pot purta lentile de contact ca pilot?|pu/08/01
+Cât de încet pot zbura cu Savannah fără să cad?|savannah/03 savannah/05
+Cu ce viteză vin la aterizare cu Savannah?|savannah/07
+Motorul Savannah merge aiurea în zbor, ce fac?|savannah/06
+Pot zbura cu ușile scoase la Savannah?|savannah/02/05
+E vânt tare din lateral, mai zbor cu Savannah?|savannah/03
+Cum spăl și unde țin avionul Savannah?|savannah/08
+Ce îmi trebuie ca să nu fie Savannah dezechilibrat?|savannah/04 savannah/03
+Cât combustibil arde Savannah și la câte ore mă opresc să alimentez?|savannah/05
+Cât timp trebuie să aștept la pistă după ce a decolat un avion greu?|po/08/01
+Mi-a intrat fum în cabină, care sunt primele acțiuni?|po/03/01
+Ce fac dacă ia foc motorul când îl pornesc?|po/03/01 savannah/06
+Ce extinctor e bun la un incendiu electric?|po/03/01
+Am lovit o pasăre dar avionul n-are nimic, trebuie să raportez?|po/02/01
+Ce culoare au luminile de pe marginea căii de rulare?|po/06/01 la/p1-10
+Când trebuie umflată vesta de salvare?|po/10/01
+Ce câmp e bun pentru o aterizare forțată?|po/09/01
+Când se consideră că pista e contaminată?|po/11/01
+Cum îmi dau seama că urmează un microburst?|po/07/01
+Ce factori te fac să încurci pistele?|po/05/01
+De ce trebuie certificat de zgomot?|po/04/01
+Ce e faza ALERFA?|po/01/01 la/p1-11 la/p1-08

@@ -1,0 +1,27 @@
+🧭 Path: [KB](../../INDEX.md) › [Glosar](../GLOSSARY.md) › L
+
+# Glosar — L
+
+- **Latitudine** (EN: latitude) — distanța unghiulară a unui loc de la planul Ecuatorului, nordică sau sudică, 0°-90° → [nav › p1-01-elemente-de-baza-a](../nav/p1-01-elemente-de-baza-ale-navigatiei-aeriene/04-1-5-meridiane-de-longitudine.md)
+- **LDA** (EN: Landing Distance Available) — lungimea pistei declarată utilizabilă și suficientă pentru rularea la sol la aterizare. → [la › p1-10-anexa-14-la-conven](../la/p1-10-anexa-14-la-conventia-aviatiei-civile-in/02-10-2-distante-declarate.md)
+- **LDA** (EN: landing distance available; LDA) — distanța de aterizare disponibilă → [ppz › 02-performante](../ppz/02-performante/01-2-performante.md)
+- **legea lui Buys Ballot** (EN: Buys Ballot law) — cu spatele la vânt, în emisfera nordică presiunea joasă e în stânga → [met › 04-presiunea-si-vantul](../met/04-presiunea-si-vantul/03-4-2-2-structura-vantului.md)
+- **Legea lui Ohm** (EN: Ohm's law) — Intensitatea curentului este direct proporțională cu tensiunea și invers proporțională cu rezistența circuitului. → [cga › 08-sistemele-aeronavei](../cga/08-sistemele-aeronavei/01-8-sistemele-aeronavei.md)
+- **legea lui Pascal** (EN: Pascal's law) — Presiunea în interiorul unui fluid este aceeași în orice direcție. → [cga › 05-trenul-de-aterizare](../cga/05-trenul-de-aterizare/05-5-6-1-elemente-de-hidraulica.md)
+- **Limita autorizării** (EN: clearance limit) — punctul până la care s-a acordat autorizarea ATC. → [com › 01-generalitati](../com/01-generalitati/02-1-generalitati-cont.md)
+- **Line up and wait** (EN: LINE UP AND WAIT) — rulați pe pistă și poziționați-vă pentru decolare, dar nu începeți decolarea. → [com › 02-radiotelefonie-si-com](../com/02-radiotelefonie-si-comunicatii/05-2-3-proceduri-si-frazeologie-standard.md)
+- **Linia de schimbare a datei** (EN: international date line) — meridianul de 180°, de o parte și de alta a căruia data diferă cu o zi → [nav › p1-02-timpul-si-conversi](../nav/p1-02-timpul-si-conversia-timpului/02-2-6-linia-de-schimbare-a-datei.md)
+- **Linia Drumului Obligat** (EN: required track line; LDO) — planned line between PIT and PFT along which the aircraft must travel. → [nav › p1-07-simboluri-folosite](../nav/p1-07-simboluri-folosite-in-hartile-de-aviatie/03-7-2-orientare-si-distanta.md)
+- **Linia Drumului Real** (EN: actual track line; LDR) — line along which the aircraft actually travels. → [nav › p1-07-simboluri-folosite](../nav/p1-07-simboluri-folosite-in-hartile-de-aviatie/03-7-2-orientare-si-distanta.md)
+- **Linie agonă** (EN: agonic line) — linie cu declinația magnetică 0° → [nav › p1-04-directii-magnetism](../nav/p1-04-directii-magnetism-si-busola-magnetica/02-4-5-componentele-verticala-si-orizontala-ale-cam.md)
+- **Linie agonică** (EN: agonic line) — line of zero variation where true and magnetic north coincide; passes through southern France. → [nav › p1-07-simboluri-folosite](../nav/p1-07-simboluri-folosite-in-hartile-de-aviatie/02-obstacles.md)
+- **lisă** (EN: stringer) — Element longitudinal al aripii care o rigidizează, rigidizând învelișul la compresiune. → [cga › 03-materiale-de-construc](../cga/03-materiale-de-constructie-utilizate-in-av/05-3-6-constructia-aripii-in-consola.md)
+- **Lista echipamentului minim** (EN: minimum equipment list; MEL) — listă stabilită de operator pentru fiecare aeronavă, aprobată de AACR, nu mai puțin restrictivă decât MMEL → [po › 02-proceduri-operational](../po/02-proceduri-operationale-speciale/01-2-proceduri-operationale-speciale.md)
+- **Lista master a echipamentului minim** (EN: master minimum equipment list; MMEL) — lista tipului de aeronavă, eliberată de constructor/proiectant, pe care se bazează MEL → [po › 02-proceduri-operational](../po/02-proceduri-operationale-speciale/01-2-proceduri-operationale-speciale.md)
+- **Litometeori** (EN: lithometeors) — fenomene obscurizante: nisip SA, praf DU, pâclă HZ, fum FU, cenușă vulcanică VA → [met › 11-analiza-de-vreme-si-p](../met/11-analiza-de-vreme-si-prognoza/04-11-5-1-continutul-mesajelor-meteorologice.md)
+- **litometeori** (EN: lithometeors) — particule solide în suspensie în atmosferă: fum, pâclă, praf, nisip, cenușă → [met › 05-norii-precipitatiile-](../met/05-norii-precipitatiile-si-fenomene-care-re/06-5-7-vizibilitatea-fenomene-care-reduc-vizibilita.md)
+- **LMT** (EN: Local Mean Time; LMT) — ora medie locală, bazată pe Soare și pe meridianul local de longitudine → [nav › p1-02-timpul-si-conversi](../nav/p1-02-timpul-si-conversia-timpului/01-2-timpul-si-conversia-timpului.md)
+- **lonjeron** (EN: spar) — Element suport al aripii în consolă, care preia încovoierea și răsucirea. → [cga › 03-materiale-de-construc](../cga/03-materiale-de-constructie-utilizate-in-av/05-3-6-constructia-aripii-in-consola.md)
+- **Loxodromă** (EN: rhumb line; RL) — linie care intersectează toate meridianele sub un unghi constant → [nav › p1-01-elemente-de-baza-a](../nav/p1-01-elemente-de-baza-ale-navigatiei-aeriene/03-1-4-cercuri-mari-cercuri-mici-si-linii-ortodromi.md)
+- **Lucrul pe hartă** (EN: map work / chart preparation) — pre-flight chart preparation using met, AIS and technical data and calculations to derive flight elements. → [nav › p1-07-simboluri-folosite](../nav/p1-07-simboluri-folosite-in-hartile-de-aviatie/03-7-2-orientare-si-distanta.md)
+- **Lungime de undă** (EN: wavelength) — distanța pe care o parcurge o singură undă în timpul unui ciclu → [com › 04-principii-de-propagar](../com/04-principii-de-propagare-a-undelor-radio/02-4-1-transmiterea-undelor.md)

@@ -1,0 +1,569 @@
+{
+ "slug": "savannah",
+ "folder": "Savannah",
+ "source": "Savannah/Savannah.md",
+ "title_ro": "ICP Savannah – manual de zbor (EN)",
+ "title_en": "ICP Savannah aircraft flight manual",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    173
+   ],
+   "leaves": [
+    {
+     "file": "01-savannahtm-s-ultralight-aircraft-pilot-operating.md",
+     "title": "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+     "lines": [
+      1,
+      173
+     ],
+     "chars": 8682,
+     "figures": 5,
+     "headings": [
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Manufacturer:",
+      "ICP S.r.l.",
+      "Address:",
+      "Contacts:",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Table of contents",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "01-general-information",
+   "number": 1,
+   "part": 1,
+   "title": "1. GENERAL INFORMATION",
+   "lines": [
+    174,
+    378
+   ],
+   "leaves": [
+    {
+     "file": "01-1-general-information.md",
+     "title": "1. GENERAL INFORMATION",
+     "lines": [
+      174,
+      378
+     ],
+     "chars": 9506,
+     "figures": 4,
+     "headings": [
+      "1. GENERAL INFORMATION",
+      "WARNING",
+      "WARNING",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "1.1. CERTIFICATION CRITERIA",
+      "1.2. MEANING OF “WARNING, CAUTION AND NOTE”",
+      "WARNING",
+      "CAUTION",
+      "NOTE",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "1.3. SYMBOLS, ABBREVIATIONS AND GLOSSARY",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "1.4. UNIT CONVERSION TABLE",
+      "Speed",
+      "Distance",
+      "Pressure",
+      "Mass",
+      "1.5. INSTALLED OPTIONAL / ADDITIONAL EQUIPMENT",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "02-airplane-and-system-descriptions",
+   "number": 2,
+   "part": 1,
+   "title": "2. AIRPLANE AND SYSTEM DESCRIPTIONS",
+   "lines": [
+    379,
+    1255
+   ],
+   "leaves": [
+    {
+     "file": "01-2-airplane-and-system-descriptions.md",
+     "title": "2. AIRPLANE AND SYSTEM DESCRIPTIONS",
+     "lines": [
+      379,
+      472
+     ],
+     "chars": 3771,
+     "figures": 2,
+     "headings": [
+      "2. AIRPLANE AND SYSTEM DESCRIPTIONS",
+      "2.1. ENGINE",
+      "CAUTION",
+      "Cooling system",
+      "NOTE",
+      "CAUTION",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Lubrication system",
+      "NOTE",
+      "2.2. PROPELLER",
+      "Savannah™-S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    },
+    {
+     "file": "02-2-3-fuel-system.md",
+     "title": "2.3. FUEL SYSTEM",
+     "lines": [
+      473,
+      670
+     ],
+     "chars": 10487,
+     "figures": 4,
+     "headings": [
+      "2.3. FUEL SYSTEM",
+      "WARNING",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "WARNING",
+      "MOGAS",
+      "AVGAS",
+      "NOTE",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "2.4. AIRFRAME",
+      "2.5. LANDING GEAR",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "CAUTION"
+     ]
+    },
+    {
+     "file": "03-2-6-flight-controls.md",
+     "title": "2.6. FLIGHT CONTROLS",
+     "lines": [
+      671,
+      750
+     ],
+     "chars": 3958,
+     "figures": 2,
+     "headings": [
+      "2.6. FLIGHT CONTROLS",
+      "Pitch control",
+      "Yaw control",
+      "Roll Control",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Flaps Control",
+      "Pitch Trim controls",
+      "EngineControls",
+      "WARNING",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    },
+    {
+     "file": "04-2-7-electric-system.md",
+     "title": "2.7. ELECTRIC SYSTEM",
+     "lines": [
+      751,
+      892
+     ],
+     "chars": 5021,
+     "figures": 3,
+     "headings": [
+      "2.7. ELECTRIC SYSTEM",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    },
+    {
+     "file": "05-2-8-cabin-and-instruments.md",
+     "title": "2.8. CABIN AND INSTRUMENTS",
+     "lines": [
+      893,
+      1067
+     ],
+     "chars": 7187,
+     "figures": 4,
+     "headings": [
+      "2.8. CABIN AND INSTRUMENTS",
+      "Doors",
+      "WARNING",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Seats",
+      "Luggage compartment",
+      "WARNING",
+      "Ventilation / heating",
+      "CAUTION",
+      "Pitot and static port system",
+      "CAUTION",
+      "Airspeed Indicator",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Basic Instruments",
+      "CAUTION",
+      "Fuel level indicator and fuel reserve light",
+      "CAUTION",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    },
+    {
+     "file": "06-2-9-aircraft-technical-specifications.md",
+     "title": "2.9. AIRCRAFT TECHNICAL SPECIFICATIONS",
+     "lines": [
+      1068,
+      1255
+     ],
+     "chars": 11095,
+     "figures": 6,
+     "headings": [
+      "2.9. AIRCRAFT TECHNICAL SPECIFICATIONS",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "03-operating-limitations",
+   "number": 3,
+   "part": 1,
+   "title": "3. OPERATING LIMITATIONS",
+   "lines": [
+    1256,
+    1412
+   ],
+   "leaves": [
+    {
+     "file": "01-3-operating-limitations.md",
+     "title": "3. OPERATING LIMITATIONS",
+     "lines": [
+      1256,
+      1412
+     ],
+     "chars": 7012,
+     "figures": 3,
+     "headings": [
+      "3. OPERATING LIMITATIONS",
+      "3.1. STALL SPEEDS ( $V{s1}$ AND $V{s0}$ )",
+      "3.2. FLAPS EXTENDED SPEED ( $V{FE}$ )",
+      "3.3. MANOEUVRING SPEED ( $VA$ )",
+      "3.4. NEVER EXCEED SPEED ( $V{NE}$ )",
+      "3.5. CROSSWIND AND WIND LIMITATIONS",
+      "3.6. SERVICE CEILING",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "3.7. MANEUVERING LIMIT LOAD FACTOR",
+      "3.8. PROHIBITED MANOEUVRES",
+      "WARNING",
+      "3.9. ENGINE LIMITS (from engine manufacturer)",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "3.10. WEIGHT AND BALANCE LIMITATIONS",
+      "NOTE",
+      "3.11. FLIGHT CREW AND PASSENGERS",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "04-weight-and-balance",
+   "number": 4,
+   "part": 1,
+   "title": "4. WEIGHT AND BALANCE",
+   "lines": [
+    1413,
+    1680
+   ],
+   "leaves": [
+    {
+     "file": "01-4-weight-and-balance.md",
+     "title": "4. WEIGHT AND BALANCE",
+     "lines": [
+      1413,
+      1556
+     ],
+     "chars": 6392,
+     "figures": 4,
+     "headings": [
+      "4. WEIGHT AND BALANCE",
+      "WARNING",
+      "4.1. STANDARD INSTALLED EQUIPMENT LIST",
+      "SAVANNAH™-S",
+      "NOTE",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "4.2. BASIC EMPTY WEIGHT AND BALANCE DETERMINATION",
+      "WARNING",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "4.3. BASIC EMPTY WEIGHT TABLE",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    },
+    {
+     "file": "02-4-4-weight-and-balance-computing-table-and-graph.md",
+     "title": "4.4. WEIGHT AND BALANCE COMPUTING TABLE AND GRAPH",
+     "lines": [
+      1557,
+      1680
+     ],
+     "chars": 5999,
+     "figures": 4,
+     "headings": [
+      "4.4. WEIGHT AND BALANCE COMPUTING TABLE AND GRAPH",
+      "WARNING",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "05-performance",
+   "number": 5,
+   "part": 1,
+   "title": "5. PERFORMANCE",
+   "lines": [
+    1681,
+    1843
+   ],
+   "leaves": [
+    {
+     "file": "01-5-performance.md",
+     "title": "5. PERFORMANCE",
+     "lines": [
+      1681,
+      1843
+     ],
+     "chars": 8018,
+     "figures": 3,
+     "headings": [
+      "5. PERFORMANCE",
+      "CAUTION",
+      "CAUTION",
+      "5.1. TAKEOFF AND LANDING DISTANCES",
+      "5.2. RATE OF CLIMB (ROTAX 912 ULS)",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "5.3. CRUISE SPEED",
+      "5.4. RPM",
+      "5.5. FUEL CONSUMPTION",
+      "CAUTION",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "5.6. STALL SPEED",
+      "5.7. OTHERS",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "06-emergency-procedures",
+   "number": 6,
+   "part": 1,
+   "title": "6. EMERGENCY PROCEDURES",
+   "lines": [
+    1844,
+    2064
+   ],
+   "leaves": [
+    {
+     "file": "01-6-emergency-procedures.md",
+     "title": "6. EMERGENCY PROCEDURES",
+     "lines": [
+      1844,
+      2064
+     ],
+     "chars": 7484,
+     "figures": 4,
+     "headings": [
+      "6. EMERGENCY PROCEDURES",
+      "6.1. ENGINE FAILURE",
+      "• ENGINE FAILURE DURING TAKEOFF ROLL",
+      "• ENGINE FAILURE IMMEDIATELY AFTER TAKEOFF",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "• ENGINE FAILURE DURING FLIGHT",
+      "6.2. ENGINE FIRE",
+      "• On ground",
+      "• In flight",
+      "6.3. ENGINE ROUGHNESS",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "6.4. LOSS OF OIL PRESSURE",
+      "6.5. LOSS OF FUEL PRESSURE",
+      "6.6. ALTERNATOR FAILURE",
+      "6.7. ELECTRICAL FIRE (Smoke in cabin)",
+      "6.8. EMERGENCY LANDING (POWER OFF)",
+      "6.9. EMERGENCY LANDING (POWER ON)",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "6.10. SPIN RECOVERY",
+      "6.11. BALLISTIC RECOVERY SYSTEM ACTIVATION (If installed)",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "07-normal-procedures",
+   "number": 7,
+   "part": 1,
+   "title": "7. NORMAL PROCEDURES",
+   "lines": [
+    2065,
+    2340
+   ],
+   "leaves": [
+    {
+     "file": "01-7-normal-procedures.md",
+     "title": "7. NORMAL PROCEDURES",
+     "lines": [
+      2065,
+      2340
+     ],
+     "chars": 10045,
+     "figures": 4,
+     "headings": [
+      "7. NORMAL PROCEDURES",
+      "7.1. PREFLIGHT CHECKLIST",
+      "NOTE",
+      "Fuel Drain",
+      "Cockpit",
+      "Engine compartment and propeller",
+      "CAUTION",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "Lh Wing and Gear",
+      "Rear fuselage",
+      "Horizontal tail",
+      "Vertical tail",
+      "Rh Wing and Gear",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "7.2. ENGINE START",
+      "7.3. TAXIING CHECKLIST",
+      "7.4. BEFORE TAKE-OFF CHECKLIST",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "7.5. NORMAL TAKE-OFF CHECKLIST",
+      "CAUTION",
+      "CAUTION",
+      "7.6. SOFT/SHORT FIELD TAKE-OFF CHECKLIST",
+      "CAUTION",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "7.7. APPROACH and LANDING",
+      "7.8. ENGINE STOPPING",
+      "7.9. PARKING / MOORING"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "08-aircraft-ground-handling-and-servicing",
+   "number": 8,
+   "part": 1,
+   "title": "8. Aircraft Ground Handling and Servicing",
+   "lines": [
+    2341,
+    2423
+   ],
+   "leaves": [
+    {
+     "file": "01-8-aircraft-ground-handling-and-servicing.md",
+     "title": "8. Aircraft Ground Handling and Servicing",
+     "lines": [
+      2341,
+      2423
+     ],
+     "chars": 3376,
+     "figures": 2,
+     "headings": [
+      "8. Aircraft Ground Handling and Servicing",
+      "8.1. AIRCRAFT TOWING",
+      "CAUTION",
+      "8.2. AIRCRAFT REFUELLING",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook",
+      "CAUTION",
+      "8.3. TIE DOWN",
+      "WARNING",
+      "CAUTION",
+      "CAUTION",
+      "NOTE",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "09-required-placard-and-markings",
+   "number": 9,
+   "part": 1,
+   "title": "9. REQUIRED PLACARD AND MARKINGS",
+   "lines": [
+    2424,
+    2486
+   ],
+   "leaves": [
+    {
+     "file": "01-9-required-placard-and-markings.md",
+     "title": "9. REQUIRED PLACARD AND MARKINGS",
+     "lines": [
+      2424,
+      2486
+     ],
+     "chars": 2838,
+     "figures": 1,
+     "headings": [
+      "9. REQUIRED PLACARD AND MARKINGS",
+      "9.1. AIRSPEED INDICATOR ARCS",
+      "9.2. OPERATING LIMITATIONS ON INSTRUMENTS",
+      "9.3. PASSENGER WARNING",
+      "9.4. MISCELLANEUS PLACARD AND IDENTIFICATION PLATE",
+      "CAUTION",
+      "Savannah™- S Ultralight Aircraft Pilot Operating Handbook"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "10-supplementary-information",
+   "number": 10,
+   "part": 1,
+   "title": "10. SUPPLEMENTARY INFORMATION",
+   "lines": [
+    2487,
+    2490
+   ],
+   "leaves": [
+    {
+     "file": "01-10-supplementary-information.md",
+     "title": "10. SUPPLEMENTARY INFORMATION",
+     "lines": [
+      2487,
+      2490
+     ],
+     "chars": 37,
+     "figures": 0,
+     "headings": [
+      "10. SUPPLEMENTARY INFORMATION"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "11-list-of-revisions",
+   "number": 11,
+   "part": 1,
+   "title": "11. LIST OF REVISIONS",
+   "lines": [
+    2491,
+    2505
+   ],
+   "leaves": [
+    {
+     "file": "01-11-list-of-revisions.md",
+     "title": "11. LIST OF REVISIONS",
+     "lines": [
+      2491,
+      2505
+     ],
+     "chars": 1859,
+     "figures": 0,
+     "headings": [
+      "11. LIST OF REVISIONS"
+     ]
+    }
+   ]
+  }
+ ]
+}

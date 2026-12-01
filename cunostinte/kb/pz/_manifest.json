@@ -1,0 +1,1212 @@
+{
+ "slug": "pz",
+ "folder": "AR-NCPZ-ATO-A Principiile Zborului - Ed.2 2024",
+ "source": "AR-NCPZ-ATO-A Principiile Zborului - Ed.2 2024/AR-NCPZ-ATO-A Principiile Zborului - Ed.md",
+ "title_ro": "Principiile zborului",
+ "title_en": "Principles of Flight",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    146
+   ],
+   "leaves": [
+    {
+     "file": "01-aeroclubul-romaniei.md",
+     "title": "AEROCLUBUL ROMÂNIEI",
+     "lines": [
+      1,
+      146
+     ],
+     "chars": 11002,
+     "figures": 1,
+     "headings": [
+      "AEROCLUBUL ROMÂNIEI",
+      "NOTE DE CURS",
+      "PRINCIPIILE ZBORULUI AVION",
+      "Lista de evidență a amendamentelor",
+      "CUPRINS"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "01-aerodinamica",
+   "number": 1,
+   "part": 1,
+   "title": "1. Aerodinamică",
+   "lines": [
+    147,
+    225
+   ],
+   "leaves": [
+    {
+     "file": "01-1-aerodinamica.md",
+     "title": "1. Aerodinamică",
+     "lines": [
+      147,
+      225
+     ],
+     "chars": 6216,
+     "figures": 0,
+     "headings": [
+      "1. Aerodinamică",
+      "1.1 Generalități",
+      "1.2 Legile lui Newton",
+      "Principiul I al mecanicii",
+      "Principiul II al mecanicii",
+      "Principiul III al mecanicii"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "02-fortele-care-actioneaza-asupra-unui-avio",
+   "number": 2,
+   "part": 1,
+   "title": "2. Forțele care acționează asupra unui avion",
+   "lines": [
+    226,
+    555
+   ],
+   "leaves": [
+    {
+     "file": "01-2-fortele-care-actioneaza-asupra-unui-avion.md",
+     "title": "2. Forțele care acționează asupra unui avion",
+     "lines": [
+      226,
+      272
+     ],
+     "chars": 3901,
+     "figures": 2,
+     "headings": [
+      "2. Forțele care acționează asupra unui avion",
+      "2.1 Distribuția celor patru forțe"
+     ]
+    },
+    {
+     "file": "02-2-2-portanta.md",
+     "title": "2.2 Portanța",
+     "lines": [
+      273,
+      346
+     ],
+     "chars": 4356,
+     "figures": 2,
+     "headings": [
+      "2.2 Portanța"
+     ]
+    },
+    {
+     "file": "03-2-3-forta-de-rezistenta-la-inaintare.md",
+     "title": "2.3 Forța de rezistență la înaintare",
+     "lines": [
+      347,
+      367
+     ],
+     "chars": 2869,
+     "figures": 1,
+     "headings": [
+      "2.3 Forța de rezistență la înaintare"
+     ]
+    },
+    {
+     "file": "04-2-4-raportul-portanta-fz-rezistenta-la-inaintare.md",
+     "title": "2.4 Raportul Portanță (Fz) / Rezistență la înaintare(Fx)",
+     "lines": [
+      368,
+      418
+     ],
+     "chars": 3895,
+     "figures": 1,
+     "headings": [
+      "2.4 Raportul Portanță (Fz) / Rezistență la înaintare(Fx)"
+     ]
+    },
+    {
+     "file": "05-2-5-zborul-la-orizontala-cu-o-greutate-constanta.md",
+     "title": "2.5 Zborul la orizontală cu o greutate constantă",
+     "lines": [
+      419,
+      516
+     ],
+     "chars": 4748,
+     "figures": 3,
+     "headings": [
+      "2.5 Zborul la orizontală cu o greutate constantă",
+      "2.6 Tracțiunea"
+     ]
+    },
+    {
+     "file": "06-2-7-greutatea.md",
+     "title": "2.7 Greutatea",
+     "lines": [
+      517,
+      555
+     ],
+     "chars": 3300,
+     "figures": 1,
+     "headings": [
+      "2.7 Greutatea",
+      "Exemplul 1:"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "03-forta-portanta-pe-un-profil-aerodinamic",
+   "number": 3,
+   "part": 1,
+   "title": "3. Forța portantă pe un profil aerodinamic",
+   "lines": [
+    556,
+    1237
+   ],
+   "leaves": [
+    {
+     "file": "01-3-forta-portanta-pe-un-profil-aerodinamic.md",
+     "title": "3. Forța portantă pe un profil aerodinamic",
+     "lines": [
+      556,
+      615
+     ],
+     "chars": 5283,
+     "figures": 2,
+     "headings": [
+      "3. Forța portantă pe un profil aerodinamic",
+      "3.1 Distribuția presiunii și curentul de aer din jurul unui profil aerodinamic",
+      "3.2 Curentul de aer din jurul unui avion"
+     ]
+    },
+    {
+     "file": "02-3-3-curgerea-curentului.md",
+     "title": "3.3 Curgerea curentului",
+     "lines": [
+      616,
+      669
+     ],
+     "chars": 3732,
+     "figures": 3,
+     "headings": [
+      "3.3 Curgerea curentului",
+      "Curgerea turbulentă"
+     ]
+    },
+    {
+     "file": "03-3-4-profilul-aerodinamic-si-principiul-lui-berno.md",
+     "title": "3.4 Profilul aerodinamic și principiul lui Bernoulli",
+     "lines": [
+      670,
+      826
+     ],
+     "chars": 11296,
+     "figures": 6,
+     "headings": [
+      "3.4 Profilul aerodinamic și principiul lui Bernoulli",
+      "Formele suprafețelor portante"
+     ]
+    },
+    {
+     "file": "04-curbura-aripii.md",
+     "title": "Curbura aripii",
+     "lines": [
+      827,
+      1036
+     ],
+     "chars": 16017,
+     "figures": 13,
+     "headings": [
+      "Curbura aripii"
+     ]
+    },
+    {
+     "file": "05-influenta-unghiului-de-incidenta-in-distribuirea.md",
+     "title": "Influența unghiului de incidență în distribuirea presiunii",
+     "lines": [
+      1037,
+      1087
+     ],
+     "chars": 4860,
+     "figures": 2,
+     "headings": [
+      "Influența unghiului de incidență în distribuirea presiunii",
+      "Centrul de presiune"
+     ]
+    },
+    {
+     "file": "06-3-5-portanta-pe-o-aripa-standard.md",
+     "title": "3.5 Portanța pe o aripă standard",
+     "lines": [
+      1088,
+      1237
+     ],
+     "chars": 11366,
+     "figures": 4,
+     "headings": [
+      "3.5 Portanța pe o aripă standard",
+      "Portanța pe un profil simetric",
+      "Aripa cu profil laminar",
+      "3.6 Clasificarea aripilor"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "04-forta-de-rezistenta-la-inaintare",
+   "number": 4,
+   "part": 1,
+   "title": "4. Forța de rezistență la înaintare",
+   "lines": [
+    1238,
+    1765
+   ],
+   "leaves": [
+    {
+     "file": "01-4-forta-de-rezistenta-la-inaintare.md",
+     "title": "4. Forța de rezistență la înaintare",
+     "lines": [
+      1238,
+      1297
+     ],
+     "chars": 5414,
+     "figures": 2,
+     "headings": [
+      "4. Forța de rezistență la înaintare",
+      "4.1 Introducere",
+      "4.2 Forța totală de rezistență la înaintare",
+      "Rezistența la înaintare parazită",
+      "Rezistența de frecare."
+     ]
+    },
+    {
+     "file": "02-rezistenta-de-forma.md",
+     "title": "Rezistența de formă.",
+     "lines": [
+      1298,
+      1426
+     ],
+     "chars": 9800,
+     "figures": 6,
+     "headings": [
+      "Rezistența de formă.",
+      "Rezistența datorată interferențelor.",
+      "Rezistența parazită și viteza aerului"
+     ]
+    },
+    {
+     "file": "03-4-3-rezistenta-indusa.md",
+     "title": "4.3 Rezistența indusă",
+     "lines": [
+      1427,
+      1508
+     ],
+     "chars": 6701,
+     "figures": 3,
+     "headings": [
+      "4.3 Rezistența indusă",
+      "Cauzele care generează rezistența indusă"
+     ]
+    },
+    {
+     "file": "04-4-4-reducerea-rezistentei-induse.md",
+     "title": "4.4 Reducerea rezistenței induse",
+     "lines": [
+      1509,
+      1646
+     ],
+     "chars": 9770,
+     "figures": 6,
+     "headings": [
+      "4.4 Reducerea rezistenței induse",
+      "Aripi cu alungire ridicată",
+      "Aripile trapezoidale",
+      "Torsiunea aripii",
+      "Apropierea de unghiul de incidență al vitezei limită (critic)"
+     ]
+    },
+    {
+     "file": "05-4-5-rezistenta-la-inaintare-totala.md",
+     "title": "4.5 Rezistența la înaintare totală",
+     "lines": [
+      1647,
+      1737
+     ],
+     "chars": 6833,
+     "figures": 3,
+     "headings": [
+      "4.5 Rezistența la înaintare totală"
+     ]
+    },
+    {
+     "file": "06-4-6-rezistenta-la-inaintare-pe-un-profil-aerodin.md",
+     "title": "4.6 Rezistența la înaintare pe un profil aerodinamic",
+     "lines": [
+      1738,
+      1765
+     ],
+     "chars": 2753,
+     "figures": 1,
+     "headings": [
+      "4.6 Rezistența la înaintare pe un profil aerodinamic"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "05-raportul-portanta-rezistenta-la-inaintar",
+   "number": 5,
+   "part": 1,
+   "title": "5. Raportul Portanță - Rezistență la înaintare",
+   "lines": [
+    1766,
+    2027
+   ],
+   "leaves": [
+    {
+     "file": "01-5-raportul-portanta-rezistenta-la-inaintare.md",
+     "title": "5. Raportul Portanță - Rezistență la înaintare",
+     "lines": [
+      1766,
+      1896
+     ],
+     "chars": 8468,
+     "figures": 3,
+     "headings": [
+      "5. Raportul Portanță - Rezistență la înaintare",
+      "5.1 Introducere",
+      "Variația raportului $Fz/Fx$ cu unghiul de incidență."
+     ]
+    },
+    {
+     "file": "02-5-2-zborul-la-orizontala-cu-o-greutate-constanta.md",
+     "title": "5.2 Zborul la orizontală cu o greutate constantă",
+     "lines": [
+      1897,
+      2027
+     ],
+     "chars": 7055,
+     "figures": 4,
+     "headings": [
+      "5.2 Zborul la orizontală cu o greutate constantă",
+      "Schimbarea altitudinilor de zbor",
+      "Modificarea suprafeței aripii"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "06-elicea-avionului",
+   "number": 6,
+   "part": 1,
+   "title": "6. Elicea avionului",
+   "lines": [
+    2028,
+    2645
+   ],
+   "leaves": [
+    {
+     "file": "01-6-elicea-avionului.md",
+     "title": "6. Elicea avionului",
+     "lines": [
+      2028,
+      2113
+     ],
+     "chars": 3917,
+     "figures": 8,
+     "headings": [
+      "6. Elicea avionului",
+      "6.1 Caracteristici constructive"
+     ]
+    },
+    {
+     "file": "02-6-2-principiul-de-functionare-al-elicei.md",
+     "title": "6.2 Principiul de funcționare al elicei",
+     "lines": [
+      2114,
+      2277
+     ],
+     "chars": 8847,
+     "figures": 6,
+     "headings": [
+      "6.2 Principiul de funcționare al elicei",
+      "Caracteristici aerodinamice:"
+     ]
+    },
+    {
+     "file": "03-6-3-variatia-tractiunii-disponibile-si-a-puterii.md",
+     "title": "6.3 Variația tracțiunii disponibile și a puterii disponibile a elicei cu înălțimea",
+     "lines": [
+      2278,
+      2429
+     ],
+     "chars": 7612,
+     "figures": 5,
+     "headings": [
+      "6.3 Variația tracțiunii disponibile și a puterii disponibile a elicei cu înălțimea",
+      "6.4 Clasificarea elicelor"
+     ]
+    },
+    {
+     "file": "04-6-5-miscarea-elicei.md",
+     "title": "6.5 Mișcarea elicei",
+     "lines": [
+      2430,
+      2543
+     ],
+     "chars": 7487,
+     "figures": 4,
+     "headings": [
+      "6.5 Mișcarea elicei",
+      "Mișcarea elicoidală."
+     ]
+    },
+    {
+     "file": "05-6-6-elicele-cu-pas-variabil-si-regulatoarele-de.md",
+     "title": "6.6 Elicele cu pas variabil și regulatoarele de turație constantă",
+     "lines": [
+      2544,
+      2575
+     ],
+     "chars": 3001,
+     "figures": 0,
+     "headings": [
+      "6.6 Elicele cu pas variabil și regulatoarele de turație constantă",
+      "Modificarea puterii motorului"
+     ]
+    },
+    {
+     "file": "06-6-7-efectele-produse-de-elice-la-decolare.md",
+     "title": "6.7 Efectele produse de elice la decolare",
+     "lines": [
+      2576,
+      2645
+     ],
+     "chars": 4799,
+     "figures": 1,
+     "headings": [
+      "6.7 Efectele produse de elice la decolare",
+      "Efectul curentului produs de elice",
+      "Reacția cuplului elicei",
+      "Efectul giroscopic.",
+      "Efectul curentului în spirală al elicei",
+      "Balansarea datorată cuplului",
+      "Balansarea datorată precesiei giroscopice"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "07-echilibrul-avionului",
+   "number": 7,
+   "part": 1,
+   "title": "7. Echilibrul avionului",
+   "lines": [
+    2646,
+    3261
+   ],
+   "leaves": [
+    {
+     "file": "01-7-echilibrul-avionului.md",
+     "title": "7. Echilibrul avionului",
+     "lines": [
+      2646,
+      2763
+     ],
+     "chars": 6897,
+     "figures": 3,
+     "headings": [
+      "7. Echilibrul avionului",
+      "7.1 Generalități",
+      "A. Echilibrul static",
+      "B. Echilibrul dinamic",
+      "7.2 Echilibrul longitudinal"
+     ]
+    },
+    {
+     "file": "02-7-3-echilibrul-transversal.md",
+     "title": "7.3 Echilibrul transversal",
+     "lines": [
+      2764,
+      2840
+     ],
+     "chars": 4251,
+     "figures": 3,
+     "headings": [
+      "7.3 Echilibrul transversal",
+      "Factori de influență"
+     ]
+    },
+    {
+     "file": "03-7-4-echilibru-de-directie.md",
+     "title": "7.4 Echilibru de direcție",
+     "lines": [
+      2841,
+      2907
+     ],
+     "chars": 3649,
+     "figures": 2,
+     "headings": [
+      "7.4 Echilibru de direcție",
+      "7.5 Stabilitatea avionului"
+     ]
+    },
+    {
+     "file": "04-7-5-1-stabilitatea-longitudinala.md",
+     "title": "7.5.1 Stabilitatea longitudinală",
+     "lines": [
+      2908,
+      3039
+     ],
+     "chars": 8340,
+     "figures": 5,
+     "headings": [
+      "7.5.1 Stabilitatea longitudinală"
+     ]
+    },
+    {
+     "file": "05-7-5-2-stabilitatea-transversala.md",
+     "title": "7.5.2 Stabilitatea transversală",
+     "lines": [
+      3040,
+      3175
+     ],
+     "chars": 9086,
+     "figures": 5,
+     "headings": [
+      "7.5.2 Stabilitatea transversală",
+      "7.5.3 Stabilitatea în direcție",
+      "7.5.4 Stabilitate statică",
+      "7.5.5 Stabilitatea dinamică"
+     ]
+    },
+    {
+     "file": "06-7-6-maneabilitatea-avionului.md",
+     "title": "7.6 Maneabilitatea avionului",
+     "lines": [
+      3176,
+      3261
+     ],
+     "chars": 4917,
+     "figures": 1,
+     "headings": [
+      "7.6 Maneabilitatea avionului",
+      "Maneabilitatea longitudinală",
+      "Maneabilitatea transversală",
+      "Maneabilitatea de direcție",
+      "Maneabilitatea laterală"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "08-comenzile-aeronavei",
+   "number": 8,
+   "part": 1,
+   "title": "8. Comenzile aeronavei",
+   "lines": [
+    3262,
+    3960
+   ],
+   "leaves": [
+    {
+     "file": "01-8-comenzile-aeronavei.md",
+     "title": "8. Comenzile aeronavei",
+     "lines": [
+      3262,
+      3382
+     ],
+     "chars": 10596,
+     "figures": 5,
+     "headings": [
+      "8. Comenzile aeronavei",
+      "8.1 Generalități",
+      "8.2 Profundorul",
+      "Ampenajul orizontal mobil"
+     ]
+    },
+    {
+     "file": "02-8-3-eleroanele.md",
+     "title": "8.3 Eleroanele",
+     "lines": [
+      3383,
+      3519
+     ],
+     "chars": 10801,
+     "figures": 6,
+     "headings": [
+      "8.3 Eleroanele",
+      "Influența rezistenței la înaintare asupra mișcarii laterale contrare a eleronului",
+      "Înclinarea este urmată de mișcarea laterală a botului avionului"
+     ]
+    },
+    {
+     "file": "03-8-4-directia.md",
+     "title": "8.4 Direcția",
+     "lines": [
+      3520,
+      3597
+     ],
+     "chars": 6069,
+     "figures": 3,
+     "headings": [
+      "8.4 Direcția",
+      "Efectul curentului de aer al elicei",
+      "Placuța fixă de compensare"
+     ]
+    },
+    {
+     "file": "04-8-5-flapsurile.md",
+     "title": "8.5 Flapsurile",
+     "lines": [
+      3598,
+      3710
+     ],
+     "chars": 9158,
+     "figures": 5,
+     "headings": [
+      "8.5 Flapsurile",
+      "Comenzile flapsurilor în cabina",
+      "Flapsurile de la bordul de fugă al aripii",
+      "Efectele flapsurilor"
+     ]
+    },
+    {
+     "file": "05-atitudinea-avionului-inclinarii-fata-de-axa-tran.md",
+     "title": "Atitudinea avionului (înclinării față de axa transversală)",
+     "lines": [
+      3711,
+      3866
+     ],
+     "chars": 14981,
+     "figures": 6,
+     "headings": [
+      "Atitudinea avionului (înclinării față de axa transversală)",
+      "Micșorarea raportului portanță/rezistență la înaintare",
+      "Rezistența la înaintare crescută",
+      "Unghi de incidență critic scazut",
+      "Flapsurile la decolare",
+      "Managementul flapsurilor la decolare",
+      "Flapsurile pe timpul aterizării",
+      "Scoaterea flapsurilor crește vizibilitatea pilotului",
+      "Tipuri de flapsuri amplasate la bordul de fugă al aripii",
+      "Dispozitive la bordul de atac al aripii."
+     ]
+    },
+    {
+     "file": "06-spoilere-distrugatoare-de-portanta.md",
+     "title": "Spoilere (distrugatoare de portanta)",
+     "lines": [
+      3867,
+      3912
+     ],
+     "chars": 5499,
+     "figures": 1,
+     "headings": [
+      "Spoilere (distrugatoare de portanta)",
+      "8.6 Trimere"
+     ]
+    },
+    {
+     "file": "07-8-7-compensarea-gravimetrica-masica.md",
+     "title": "8.7 Compensarea gravimetrică (masică)",
+     "lines": [
+      3913,
+      3960
+     ],
+     "chars": 3934,
+     "figures": 2,
+     "headings": [
+      "8.7 Compensarea gravimetrică (masică)",
+      "Placuța mobilă anti-echilibru"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "09-zborul-rectiliniu-la-orizontala",
+   "number": 9,
+   "part": 1,
+   "title": "9. Zborul rectiliniu la orizontală",
+   "lines": [
+    3961,
+    4381
+   ],
+   "leaves": [
+    {
+     "file": "01-9-zborul-rectiliniu-la-orizontala.md",
+     "title": "9. Zborul rectiliniu la orizontală",
+     "lines": [
+      3961,
+      4064
+     ],
+     "chars": 7729,
+     "figures": 3,
+     "headings": [
+      "9. Zborul rectiliniu la orizontală",
+      "9.1 Generalități",
+      "9.2 Momentele de picaj-cabraj",
+      "9.3 Variția vitezei în zborul la orizontală",
+      "9.4 Atitudinea avionului în zborul orizontal"
+     ]
+    },
+    {
+     "file": "02-9-5-efectul-greutatii-in-zborul-orizontal.md",
+     "title": "9.5 Efectul greutății în zborul orizontal",
+     "lines": [
+      4065,
+      4144
+     ],
+     "chars": 5774,
+     "figures": 2,
+     "headings": [
+      "9.5 Efectul greutății în zborul orizontal"
+     ]
+    },
+    {
+     "file": "03-9-6-performanta-in-zborul-orizontal.md",
+     "title": "9.6 Performanța în zborul orizontal",
+     "lines": [
+      4145,
+      4207
+     ],
+     "chars": 5012,
+     "figures": 3,
+     "headings": [
+      "9.6 Performanța în zborul orizontal"
+     ]
+    },
+    {
+     "file": "04-viteza-maxima-in-zborul-orizontal.md",
+     "title": "Viteza maximă în zborul orizontal",
+     "lines": [
+      4208,
+      4306
+     ],
+     "chars": 5950,
+     "figures": 2,
+     "headings": [
+      "Viteza maximă în zborul orizontal",
+      "Viteza minimă în zborul orizontal",
+      "Puterea + Atitudinea avionului = Performanță",
+      "Viteza pentru durata maximă a zborului (anduranța)"
+     ]
+    },
+    {
+     "file": "05-stabilitatea-vitezei.md",
+     "title": "Stabilitatea vitezei",
+     "lines": [
+      4307,
+      4381
+     ],
+     "chars": 5108,
+     "figures": 2,
+     "headings": [
+      "Stabilitatea vitezei",
+      "9.7 Zborul rectiliniu orizontal la altitudine"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "10-urcarea",
+   "number": 10,
+   "part": 1,
+   "title": "10. Urcarea",
+   "lines": [
+    4382,
+    4696
+   ],
+   "leaves": [
+    {
+     "file": "01-10-urcarea.md",
+     "title": "10. Urcarea",
+     "lines": [
+      4382,
+      4447
+     ],
+     "chars": 4231,
+     "figures": 2,
+     "headings": [
+      "10. Urcarea",
+      "10.1 Urcarea în șandelă și urcarea constantă",
+      "Urcarea în șandelă.",
+      "Urcarea constantă.",
+      "10.2 Forțele în urcare"
+     ]
+    },
+    {
+     "file": "02-10-3-unghiul-de-panta-la-urcare-gradientul-de-ur.md",
+     "title": "10.3 Unghiul de pantă la urcare (Gradientul de urcare)",
+     "lines": [
+      4448,
+      4511
+     ],
+     "chars": 5469,
+     "figures": 2,
+     "headings": [
+      "10.3 Unghiul de pantă la urcare (Gradientul de urcare)",
+      "10.4 Diferite viteze de urcare"
+     ]
+    },
+    {
+     "file": "03-10-5-factorii-care-afecteaza-performanta-de-urca.md",
+     "title": "10.5 Factorii care afectează performanța de urcare",
+     "lines": [
+      4512,
+      4611
+     ],
+     "chars": 5836,
+     "figures": 2,
+     "headings": [
+      "10.5 Factorii care afectează performanța de urcare",
+      "Temperatura",
+      "Altitudinea",
+      "Un zbor prea rapid",
+      "MAXIMUM RATE OF CLIMB",
+      "Zborul cu viteze mici"
+     ]
+    },
+    {
+     "file": "04-10-6-efectul-vantului-asupra-performantelor-de-u.md",
+     "title": "10.6 Efectul vântului asupra performanțelor de urcare.",
+     "lines": [
+      4612,
+      4696
+     ],
+     "chars": 6963,
+     "figures": 3,
+     "headings": [
+      "10.6 Efectul vântului asupra performanțelor de urcare.",
+      "Efectul vântului laminar",
+      "Efectul vântului de forfecare"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "11-coborarea",
+   "number": 11,
+   "part": 1,
+   "title": "11. Coborârea",
+   "lines": [
+    4697,
+    4973
+   ],
+   "leaves": [
+    {
+     "file": "01-11-coborarea.md",
+     "title": "11. Coborârea",
+     "lines": [
+      4697,
+      4775
+     ],
+     "chars": 4801,
+     "figures": 2,
+     "headings": [
+      "11. Coborârea",
+      "11.1 Zborul în coborâre"
+     ]
+    },
+    {
+     "file": "02-11-2-factorii-care-afecteaza-unghiul-de-planare.md",
+     "title": "11.2 Factorii care afectează unghiul de planare",
+     "lines": [
+      4776,
+      4854
+     ],
+     "chars": 5866,
+     "figures": 3,
+     "headings": [
+      "11.2 Factorii care afectează unghiul de planare",
+      "Viteza avionului",
+      "Folosirea flapsurilor",
+      "Greutatea"
+     ]
+    },
+    {
+     "file": "03-11-3-distanta-de-planare-fata-de-sol.md",
+     "title": "11.3 Distanța de planare față de sol",
+     "lines": [
+      4855,
+      4934
+     ],
+     "chars": 5279,
+     "figures": 3,
+     "headings": [
+      "11.3 Distanța de planare față de sol",
+      "Distanța de planare în curentul de aer laminar",
+      "11.4 Controlul coborârii cu motorul în funcțiune",
+      "Puterea motorului uniformizează coborârea",
+      "Flapsurile accentuează coborârea."
+     ]
+    },
+    {
+     "file": "04-11-4-efectul-de-sol.md",
+     "title": "11.4 Efectul de sol",
+     "lines": [
+      4935,
+      4973
+     ],
+     "chars": 3786,
+     "figures": 3,
+     "headings": [
+      "11.4 Efectul de sol"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "12-virajul",
+   "number": 12,
+   "part": 1,
+   "title": "12. Virajul",
+   "lines": [
+    4974,
+    5347
+   ],
+   "leaves": [
+    {
+     "file": "01-12-virajul.md",
+     "title": "12. Virajul",
+     "lines": [
+      4974,
+      5050
+     ],
+     "chars": 6034,
+     "figures": 3,
+     "headings": [
+      "12. Virajul",
+      "12.1 Forțele într-un viraj"
+     ]
+    },
+    {
+     "file": "02-12-2-factorul-de-sarcina-intr-un-viraj.md",
+     "title": "12.2 Factorul de sarcină într-un viraj",
+     "lines": [
+      5051,
+      5114
+     ],
+     "chars": 4565,
+     "figures": 1,
+     "headings": [
+      "12.2 Factorul de sarcină într-un viraj",
+      "12.3 Tracțiunea în viraj"
+     ]
+    },
+    {
+     "file": "03-12-4-viteza-limita-intr-un-viraj.md",
+     "title": "12.4 Viteza limită într-un viraj",
+     "lines": [
+      5115,
+      5150
+     ],
+     "chars": 2666,
+     "figures": 1,
+     "headings": [
+      "12.4 Viteza limită într-un viraj"
+     ]
+    },
+    {
+     "file": "04-12-5-suprainclinarea-subinclinarea-in-timpul-vir.md",
+     "title": "12.5 Supraînclinarea / Subînclinarea în timpul virajului",
+     "lines": [
+      5151,
+      5216
+     ],
+     "chars": 4755,
+     "figures": 3,
+     "headings": [
+      "12.5 Supraînclinarea / Subînclinarea în timpul virajului",
+      "12.5.1. Supraînclinarea în viraje la orizontală și în urcare",
+      "Subînclinarea / Supraînclinarea în timpul virajului în coborâre"
+     ]
+    },
+    {
+     "file": "05-12-6-echilibrarea-virajului.md",
+     "title": "12.6 Echilibrarea virajului",
+     "lines": [
+      5217,
+      5347
+     ],
+     "chars": 7591,
+     "figures": 7,
+     "headings": [
+      "12.6 Echilibrarea virajului",
+      "Virajul cu unghi de înclinare constant",
+      "Virajul cu o rază constantă",
+      "Virajul la viteză constantă"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "13-viteza-limita",
+   "number": 13,
+   "part": 1,
+   "title": "13. Viteza limită",
+   "lines": [
+    5348,
+    6192
+   ],
+   "leaves": [
+    {
+     "file": "01-13-viteza-limita.md",
+     "title": "13. Viteza limită",
+     "lines": [
+      5348,
+      5410
+     ],
+     "chars": 5068,
+     "figures": 2,
+     "headings": [
+      "13. Viteza limită",
+      "13.1 Atingerea vitezei limită"
+     ]
+    },
+    {
+     "file": "02-13-2-recunoasterea-vitezei-limita.md",
+     "title": "13.2 Recunoașterea vitezei limită",
+     "lines": [
+      5411,
+      5507
+     ],
+     "chars": 5669,
+     "figures": 3,
+     "headings": [
+      "13.2 Recunoașterea vitezei limită",
+      "Unghiul critic și viteza limită",
+      "13.3 Factorii care influentează viteza limită"
+     ]
+    },
+    {
+     "file": "03-valoarea-radacinii-patrate-a-portantei.md",
+     "title": "Valoarea rădăcinii pătrate a portanței",
+     "lines": [
+      5508,
+      5555
+     ],
+     "chars": 2940,
+     "figures": 0,
+     "headings": [
+      "Valoarea rădăcinii pătrate a portanței"
+     ]
+    },
+    {
+     "file": "04-estimarea-vitezei-limita-cand-apare-efectul-unui.md",
+     "title": "Estimarea vitezei limită când apare efectul unui factor de suprasarcină g",
+     "lines": [
+      5556,
+      5602
+     ],
+     "chars": 3868,
+     "figures": 1,
+     "headings": [
+      "Estimarea vitezei limită când apare efectul unui factor de suprasarcină g"
+     ]
+    },
+    {
+     "file": "05-factorul-de-sarcina.md",
+     "title": "Factorul de sarcină",
+     "lines": [
+      5603,
+      5758
+     ],
+     "chars": 12086,
+     "figures": 4,
+     "headings": [
+      "Factorul de sarcină",
+      "Greutatea",
+      "Altitudinea",
+      "Puterea motorului",
+      "Torsiunea aripii",
+      "Gheața, chiciura și alte contaminări ale aripii",
+      "Flapsurile",
+      "13.4 Dispozitive de avertizare a vitezei limită",
+      "Influența vântului:",
+      "Influența greutății:"
+     ]
+    },
+    {
+     "file": "06-13-5-vria.md",
+     "title": "13.5 Vria",
+     "lines": [
+      5759,
+      5985
+     ],
+     "chars": 13976,
+     "figures": 6,
+     "headings": [
+      "13.5 Vria",
+      "Angajarea aeronavei în vrie normală(pozitivă)",
+      "Scoaterea aeronavei din vrie normală(pozitivă)",
+      "Factori de influenta:",
+      "Folosirea greșită a eleroanelor",
+      "Spirala",
+      "13.6 Fazele aterizării",
+      "Planarea",
+      "Filarea",
+      "Rulajul"
+     ]
+    },
+    {
+     "file": "07-viteza-de-aterizare.md",
+     "title": "Viteza de aterizare",
+     "lines": [
+      5986,
+      6021
+     ],
+     "chars": 3346,
+     "figures": 0,
+     "headings": [
+      "Viteza de aterizare",
+      "Comenzile la sol",
+      "Efectul vantului lateral.",
+      "Efectul vantului din spate."
+     ]
+    },
+    {
+     "file": "08-rulajul.md",
+     "title": "Rulajul",
+     "lines": [
+      6022,
+      6192
+     ],
+     "chars": 12064,
+     "figures": 4,
+     "headings": [
+      "Rulajul"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "14-bibliografie",
+   "number": 14,
+   "part": 1,
+   "title": "14. BIBLIOGRAFIE",
+   "lines": [
+    6193,
+    6198
+   ],
+   "leaves": [
+    {
+     "file": "01-14-bibliografie.md",
+     "title": "14. BIBLIOGRAFIE",
+     "lines": [
+      6193,
+      6198
+     ],
+     "chars": 230,
+     "figures": 0,
+     "headings": [
+      "14. BIBLIOGRAFIE"
+     ]
+    }
+   ]
+  }
+ ]
+}

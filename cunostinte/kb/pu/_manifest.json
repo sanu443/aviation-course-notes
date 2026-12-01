@@ -1,0 +1,949 @@
+{
+ "slug": "pu",
+ "folder": "AR-NCPU-ATO Performanțe Umane - Ed.2 2024",
+ "source": "AR-NCPU-ATO Performanțe Umane - Ed.2 2024/AR-NCPU-ATO Performanțe Umane - Ed.md",
+ "title_ro": "Performanțe umane",
+ "title_en": "Human Performance",
+ "chapters": [
+  {
+   "dir": "00-front-matter",
+   "number": 0,
+   "part": 1,
+   "title": "Front matter: cuprins, amendamente, introducere",
+   "lines": [
+    1,
+    150
+   ],
+   "leaves": [
+    {
+     "file": "01-aeroclubul-romaniei.md",
+     "title": "AEROCLUBUL ROMÂNIEI",
+     "lines": [
+      1,
+      150
+     ],
+     "chars": 12415,
+     "figures": 1,
+     "headings": [
+      "AEROCLUBUL ROMÂNIEI",
+      "NOTE DE CURS PERFROMANȚE UMANE",
+      "Listă de evidență a amendamentelor",
+      "CUPRINS"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "01-concepte",
+   "number": 1,
+   "part": 1,
+   "title": "1. Concepte",
+   "lines": [
+    151,
+    478
+   ],
+   "leaves": [
+    {
+     "file": "01-1-concepte.md",
+     "title": "1. Concepte",
+     "lines": [
+      151,
+      227
+     ],
+     "chars": 4841,
+     "figures": 1,
+     "headings": [
+      "PARTEA I - NOȚIUNI DE BAZĂ DE FIZIOLOGIE",
+      "1. Concepte",
+      "STRUCTURA SISTEMULUI NERVOS"
+     ]
+    },
+    {
+     "file": "02-1-1-compozitia-atmosferei.md",
+     "title": "1.1. Compoziția atmosferei",
+     "lines": [
+      228,
+      401
+     ],
+     "chars": 12681,
+     "figures": 1,
+     "headings": [
+      "1.1. Compoziția atmosferei",
+      "Factorii fizici principali care acționează asupra omului în timpul zborului",
+      "COMPOZIȚIA ATMOSFEREI TERESTRE",
+      "Presiunea atmosferică",
+      "Radiația solară",
+      "Temperatura aerului",
+      "Electricitatea atmosferică",
+      "Umiditatea atmosferică",
+      "Mișcarea aerului",
+      "Forțele mecanice",
+      "Accelerația aeronavei",
+      "Zgomotul",
+      "Competențe și limitări",
+      "1.2. Legile gazelor",
+      "Ecuația continuității",
+      "Legea lui Bernoulli"
+     ]
+    },
+    {
+     "file": "03-1-3-sistemul-respirator-si-circulatia-sangelui.md",
+     "title": "1.3. Sistemul respirator și circulația sângelui",
+     "lines": [
+      402,
+      478
+     ],
+     "chars": 4943,
+     "figures": 2,
+     "headings": [
+      "1.3. Sistemul respirator și circulația sângelui"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "02-obtinerea-unui-certificat-medical",
+   "number": 2,
+   "part": 1,
+   "title": "2. Obținerea unui certificat medical",
+   "lines": [
+    479,
+    517
+   ],
+   "leaves": [
+    {
+     "file": "01-2-obtinerea-unui-certificat-medical.md",
+     "title": "2. Obținerea unui certificat medical",
+     "lines": [
+      479,
+      517
+     ],
+     "chars": 3352,
+     "figures": 0,
+     "headings": [
+      "2. Obținerea unui certificat medical"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "03-efectele-presiunii-partiale",
+   "number": 3,
+   "part": 1,
+   "title": "3. Efectele presiunii parțiale",
+   "lines": [
+    518,
+    850
+   ],
+   "leaves": [
+    {
+     "file": "01-3-efectele-presiunii-partiale.md",
+     "title": "3. Efectele presiunii parțiale",
+     "lines": [
+      518,
+      604
+     ],
+     "chars": 8234,
+     "figures": 1,
+     "headings": [
+      "3. Efectele presiunii parțiale",
+      "Asupra sistemului circulator și respirator",
+      "3.1. Efectele creșterii altitudinii",
+      "3.2. Transferul de gaze",
+      "Necesarul de oxigen pentru țesuturi",
+      "3.3. Hipoxia",
+      "3.3.1. Susceptibilitatea la hipoxie",
+      "3.3.2. Simptomele hipoxiei:"
+     ]
+    },
+    {
+     "file": "02-3-3-3-etapele-zonele-hipoxiei.md",
+     "title": "3.3.3. Etapele/zonele hipoxiei",
+     "lines": [
+      605,
+      675
+     ],
+     "chars": 4799,
+     "figures": 0,
+     "headings": [
+      "3.3.3. Etapele/zonele hipoxiei",
+      "1. Etapa / Zona indiferentă / sol - 3048 m (10000 ft)",
+      "2. Etapa compensatorie / 10.000 ft - 15.000 ft (3.048 - 4.572m)",
+      "3. Etapa / Zona de perturbare. 15000 ft - 20.000 ft (4.572 - 6092m)",
+      "4. Etapa / Zona critică. 20.000 ft - 23.000 ft (6092 - 7010 m)",
+      "Prevenire",
+      "3.3.4. Presurizarea cabinei"
+     ]
+    },
+    {
+     "file": "03-3-3-5-durata-de-mentinere-a-cunostintei.md",
+     "title": "3.3.5. Durata de menținere a cunoștinței",
+     "lines": [
+      676,
+      718
+     ],
+     "chars": 5169,
+     "figures": 0,
+     "headings": [
+      "3.3.5. Durata de menținere a cunoștinței",
+      "3.3.6. Utilizarea măștii de oxigen și coborârea rapidă (de urgență)"
+     ]
+    },
+    {
+     "file": "04-3-4-monoxidul-de-carbon.md",
+     "title": "3.4. Monoxidul de carbon",
+     "lines": [
+      719,
+      767
+     ],
+     "chars": 2435,
+     "figures": 0,
+     "headings": [
+      "3.4. Monoxidul de carbon",
+      "Simptomele intoxicației cu monoxid de carbon",
+      "Tratamentul intoxicației cu monoxid de carbon",
+      "Susceptibilitate la intoxicații cu monoxid de carbon"
+     ]
+    },
+    {
+     "file": "05-3-5-hiperventilatia.md",
+     "title": "3.5. Hiperventilația",
+     "lines": [
+      768,
+      850
+     ],
+     "chars": 6381,
+     "figures": 0,
+     "headings": [
+      "3.5. Hiperventilația",
+      "3.5.1. Simptome",
+      "3.5.2. Evitare",
+      "3.6. Efecte ale accelerației",
+      "3.7. Hipertensiunea"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "04-oxigenul",
+   "number": 4,
+   "part": 1,
+   "title": "4. Oxigenul",
+   "lines": [
+    851,
+    986
+   ],
+   "leaves": [
+    {
+     "file": "01-4-oxigenul.md",
+     "title": "4. Oxigenul",
+     "lines": [
+      851,
+      986
+     ],
+     "chars": 11754,
+     "figures": 5,
+     "headings": [
+      "4. Oxigenul",
+      "4.1. Rolul oxigenului",
+      "4.2. Reducerea cantității de oxigen în altitudine",
+      "4.3. Sisteme de oxigen",
+      "4.3.1. Sisteme de oxigen în aviație"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "05-vederea",
+   "number": 5,
+   "part": 1,
+   "title": "5. Vederea",
+   "lines": [
+    987,
+    1335
+   ],
+   "leaves": [
+    {
+     "file": "01-5-vederea.md",
+     "title": "5. Vederea",
+     "lines": [
+      987,
+      1035
+     ],
+     "chars": 5891,
+     "figures": 1,
+     "headings": [
+      "5. Vederea",
+      "5.1. Fiziologia vederii"
+     ]
+    },
+    {
+     "file": "02-5-2-limite-ale-sistemului-vederii.md",
+     "title": "5.2. Limite ale sistemului vederii",
+     "lines": [
+      1036,
+      1108
+     ],
+     "chars": 6020,
+     "figures": 1,
+     "headings": [
+      "5.2. Limite ale sistemului vederii",
+      "Adaptarea"
+     ]
+    },
+    {
+     "file": "03-5-2-1-defectele-vederii.md",
+     "title": "5.2.1. Defectele vederii",
+     "lines": [
+      1109,
+      1220
+     ],
+     "chars": 11987,
+     "figures": 4,
+     "headings": [
+      "5.2.1. Defectele vederii",
+      "Pata oarbă",
+      "Efectul de lumină strălucitoare",
+      "Efectul luminii intermitente",
+      "Percepția în profunzime",
+      "Adaptarea ochilor la întuneric",
+      "Protejarea vederii pe timp de noapte",
+      "Observarea altor aeronave",
+      "Observarea aeronavelor pe timp de noapte"
+     ]
+    },
+    {
+     "file": "04-5-2-2-iluzii-optice.md",
+     "title": "5.2.2. Iluzii optice",
+     "lines": [
+      1221,
+      1335
+     ],
+     "chars": 11938,
+     "figures": 4,
+     "headings": [
+      "5.2.2. Iluzii optice",
+      "False așteptări",
+      "Orizonturi false",
+      "Iluzii optice în zborul de apropiere",
+      "Apropierea „întunecată”",
+      "5.2.3. Dezorientarea spațială",
+      "5.2.4. Evitarea dezorientării"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "06-auzul",
+   "number": 6,
+   "part": 1,
+   "title": "6. Auzul",
+   "lines": [
+    1336,
+    1680
+   ],
+   "leaves": [
+    {
+     "file": "01-6-auzul.md",
+     "title": "6. Auzul",
+     "lines": [
+      1336,
+      1413
+     ],
+     "chars": 8104,
+     "figures": 1,
+     "headings": [
+      "6. Auzul",
+      "6.1. Fiziologia auzului",
+      "6.2. Senzitivitatea urechi externe"
+     ]
+    },
+    {
+     "file": "02-6-3-efectele-schimbarii-altitudinii.md",
+     "title": "6.3. Efectele schimbării altitudinii",
+     "lines": [
+      1414,
+      1437
+     ],
+     "chars": 4588,
+     "figures": 0,
+     "headings": [
+      "6.3. Efectele schimbării altitudinii"
+     ]
+    },
+    {
+     "file": "03-6-4-zgomotul-si-pierderea-auzului.md",
+     "title": "6.4. Zgomotul și pierderea auzului",
+     "lines": [
+      1438,
+      1482
+     ],
+     "chars": 4307,
+     "figures": 0,
+     "headings": [
+      "6.4. Zgomotul și pierderea auzului",
+      "Oboseala și leziunile cauzate de zgomot",
+      "Pierderea auzului",
+      "Pierderea auzului poate să rezulte din:",
+      "6.4.1. Protecția la zgomot",
+      "Prevenirea sau reducerea pierderii auzului"
+     ]
+    },
+    {
+     "file": "04-6-5-echilibrul.md",
+     "title": "6.5. Echilibrul",
+     "lines": [
+      1483,
+      1538
+     ],
+     "chars": 6272,
+     "figures": 1,
+     "headings": [
+      "6.5. Echilibrul",
+      "Senzația de accelerație",
+      "Senzația de accelerație unghiulară",
+      "Senzația de gravitație și accelerații liniare",
+      "6.6. Dezorientarea spațială"
+     ]
+    },
+    {
+     "file": "05-6-6-1-conflictul-intre-auz-si-vaz.md",
+     "title": "6.6.1. Conflictul între auz și văz",
+     "lines": [
+      1539,
+      1680
+     ],
+     "chars": 13276,
+     "figures": 2,
+     "headings": [
+      "6.6.1. Conflictul între auz și văz",
+      "Iluzia în timpul unui viraj constant la același nivel de zbor",
+      "Iluzia de inclinare",
+      "Iluzia de urcare când suntem în viraj",
+      "Iluzia de coborâre după executarea unui viraj la orizontală",
+      "Iluzia „căderii pe spate” datorită accelerației liniare puternice",
+      "Iluzia „inclinării în față” din cauza decelerației liniare puternice",
+      "6.6.2. Prevenirea dezorientării",
+      "Sindromul lui KORSAKOV:",
+      "Reacție acută la stres",
+      "Semne și simptome"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "07-afectiuni-de-miscare",
+   "number": 7,
+   "part": 1,
+   "title": "7. Afecțiuni de mișcare",
+   "lines": [
+    1681,
+    1738
+   ],
+   "leaves": [
+    {
+     "file": "01-7-afectiuni-de-miscare.md",
+     "title": "7. Afecțiuni de mișcare",
+     "lines": [
+      1681,
+      1738
+     ],
+     "chars": 6132,
+     "figures": 0,
+     "headings": [
+      "7. Afecțiuni de mișcare",
+      "Mișcări, accelerare, verticalitate",
+      "Răul de zbor / mișcare",
+      "7.1. Cauze",
+      "7.2. Simptome",
+      "7.3. Prevenire"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "08-zborul-sanatatea-si-igiena",
+   "number": 8,
+   "part": 1,
+   "title": "8. Zborul, sănătatea și igiena",
+   "lines": [
+    1739,
+    2544
+   ],
+   "leaves": [
+    {
+     "file": "01-8-zborul-sanatatea-si-igiena.md",
+     "title": "8. Zborul, sănătatea și igiena",
+     "lines": [
+      1739,
+      1819
+     ],
+     "chars": 8129,
+     "figures": 1,
+     "headings": [
+      "8. Zborul, sănătatea și igiena",
+      "8.1. Cerințe medicale",
+      "8.2. Efectele scufundărilor",
+      "8.3. Efecte ale alimentației și tratamentelor"
+     ]
+    },
+    {
+     "file": "02-8-3-1-raceli.md",
+     "title": "8.3.1. Răceli",
+     "lines": [
+      1820,
+      1887
+     ],
+     "chars": 6808,
+     "figures": 0,
+     "headings": [
+      "8.3.1. Răceli",
+      "Mecanism fiziopatologic",
+      "Mod de transmitere",
+      "Tratament",
+      "Probleme de tract respirator superior"
+     ]
+    },
+    {
+     "file": "03-8-3-2-incarcarea-stomacului.md",
+     "title": "8.3.2. Încărcarea stomacului",
+     "lines": [
+      1888,
+      1924
+     ],
+     "chars": 4152,
+     "figures": 0,
+     "headings": [
+      "8.3.2. Încărcarea stomacului",
+      "Alimente permise în cazul bolilior de stomac",
+      "Alimente interzise în cazul bolilior de stomac"
+     ]
+    },
+    {
+     "file": "04-8-3-3-droguri-medicamente-si-efecte-secundare.md",
+     "title": "8.3.3. Droguri, medicamente și efecte secundare",
+     "lines": [
+      1925,
+      1980
+     ],
+     "chars": 5560,
+     "figures": 0,
+     "headings": [
+      "8.3.3. Droguri, medicamente și efecte secundare",
+      "8.3.4. Alcoolul"
+     ]
+    },
+    {
+     "file": "05-8-3-5-obezitatea.md",
+     "title": "8.3.5. Obezitatea",
+     "lines": [
+      1981,
+      2034
+     ],
+     "chars": 7181,
+     "figures": 0,
+     "headings": [
+      "8.3.5. Obezitatea",
+      "Nutriție și igienă alimentară",
+      "RETINEȚI: NU ZBURAȚI NICIODATĂ PE STOMACUL GOL!"
+     ]
+    },
+    {
+     "file": "06-8-3-6-oboseala.md",
+     "title": "8.3.6. Oboseala",
+     "lines": [
+      2035,
+      2097
+     ],
+     "chars": 7590,
+     "figures": 0,
+     "headings": [
+      "8.3.6. Oboseala",
+      "8.4. Aptitudinea proprie"
+     ]
+    },
+    {
+     "file": "07-8-5-grija-fata-de-pasageri.md",
+     "title": "8.5. Grija față de pasageri",
+     "lines": [
+      2098,
+      2155
+     ],
+     "chars": 8994,
+     "figures": 0,
+     "headings": [
+      "8.5. Grija față de pasageri",
+      "Activitatea pilotului comandant",
+      "Prioritățile la îmbarcare și la bord",
+      "Verificarea echipamentului de urgență înainte de zbor",
+      "La bordul aeronavei",
+      "Informarea pasagerilor",
+      "8.6. Zborul la înălțime - precauții înaintea zborului"
+     ]
+    },
+    {
+     "file": "08-8-7-riscul-la-toxine.md",
+     "title": "8.7. Riscul la toxine",
+     "lines": [
+      2156,
+      2276
+     ],
+     "chars": 12213,
+     "figures": 1,
+     "headings": [
+      "8.7. Riscul la toxine",
+      "Factori de risc",
+      "Factori de risc pentru sindromul de șoc toxic menstrual",
+      "8.7.1. Bunuri periculoase",
+      "8.7.2. Monoxidul de carbon provenit de la încălzitoare",
+      "Common Symptoms",
+      "8.8. Barotrauma cavității nazale secundare",
+      "8.9. Nevralgia dentară",
+      "8.10. Flatuozitatea de înălțime"
+     ]
+    },
+    {
+     "file": "09-8-11-algiile.md",
+     "title": "8.11. Algiile",
+     "lines": [
+      2277,
+      2304
+     ],
+     "chars": 3141,
+     "figures": 0,
+     "headings": [
+      "8.11. Algiile",
+      "8.12. Senzația de sufocare"
+     ]
+    },
+    {
+     "file": "10-8-13-lesinul.md",
+     "title": "8.13. Leșinul",
+     "lines": [
+      2305,
+      2356
+     ],
+     "chars": 7187,
+     "figures": 0,
+     "headings": [
+      "8.13. Leșinul",
+      "8.14. Somnul",
+      "8.14.1. Scopul somnului",
+      "8.14.2. Strategii pentru un somn odihnitor",
+      "8.14.3. Dereglarea somnului",
+      "8.14.4. Medicația pentru somn"
+     ]
+    },
+    {
+     "file": "11-8-14-5-etapele-somnului.md",
+     "title": "8.14.5. Etapele somnului",
+     "lines": [
+      2357,
+      2406
+     ],
+     "chars": 3194,
+     "figures": 1,
+     "headings": [
+      "8.14.5. Etapele somnului"
+     ]
+    },
+    {
+     "file": "12-8-14-6-tipurile-de-somn.md",
+     "title": "8.14.6. Tipurile de somn",
+     "lines": [
+      2407,
+      2478
+     ],
+     "chars": 4327,
+     "figures": 2,
+     "headings": [
+      "8.14.6. Tipurile de somn"
+     ]
+    },
+    {
+     "file": "13-8-14-7-ritmul-biologic.md",
+     "title": "8.14.7. Ritmul biologic",
+     "lines": [
+      2479,
+      2544
+     ],
+     "chars": 5498,
+     "figures": 2,
+     "headings": [
+      "8.14.7. Ritmul biologic",
+      "8.15. Contraindicațiile zborului din punct de vedere medical",
+      "SPAȚIU LĂSAT INTENȚIONAT LIBER"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "09-procesul-de-informare",
+   "number": 9,
+   "part": 1,
+   "title": "9. Procesul de informare",
+   "lines": [
+    2545,
+    2979
+   ],
+   "leaves": [
+    {
+     "file": "01-9-procesul-de-informare.md",
+     "title": "9. Procesul de informare",
+     "lines": [
+      2545,
+      2571
+     ],
+     "chars": 3787,
+     "figures": 0,
+     "headings": [
+      "PARTEA II - NOȚIUNI DE PSIHOLOGIE",
+      "9. Procesul de informare",
+      "9.1. Concepte ale senzațiilor"
+     ]
+    },
+    {
+     "file": "02-9-1-1-prelucrarea-informatiilor-umane.md",
+     "title": "9.1.1. Prelucrarea informațiilor umane",
+     "lines": [
+      2572,
+      2646
+     ],
+     "chars": 4577,
+     "figures": 2,
+     "headings": [
+      "9.1.1. Prelucrarea informațiilor umane"
+     ]
+    },
+    {
+     "file": "03-9-1-2-atentia-si-vigilenta.md",
+     "title": "9.1.2. Atenția și vigilența",
+     "lines": [
+      2647,
+      2673
+     ],
+     "chars": 3796,
+     "figures": 0,
+     "headings": [
+      "9.1.2. Atenția și vigilența"
+     ]
+    },
+    {
+     "file": "04-9-1-3-perceptia.md",
+     "title": "9.1.3. Percepția",
+     "lines": [
+      2674,
+      2707
+     ],
+     "chars": 4442,
+     "figures": 2,
+     "headings": [
+      "9.1.3. Percepția",
+      "Iluzii perceptive",
+      "Subiectivitatea perceptivă"
+     ]
+    },
+    {
+     "file": "05-9-1-4-memoria.md",
+     "title": "9.1.4. Memoria",
+     "lines": [
+      2708,
+      2815
+     ],
+     "chars": 13474,
+     "figures": 2,
+     "headings": [
+      "9.1.4. Memoria",
+      "Memoria pe termen scurt (senzorială)",
+      "Memoria pe termen lung",
+      "Memoria de lucru",
+      "Memoria motorie (abilități)",
+      "9.2. Eroarea umană și fiabilitatea",
+      "Strategiile folosite includ:",
+      "9.2.1. Fiabilitatea comportamentului uman",
+      "9.2.2. Generarea erorilor",
+      "Mediu social"
+     ]
+    },
+    {
+     "file": "06-9-2-3-luarea-deciziilor.md",
+     "title": "9.2.3. Luarea deciziilor",
+     "lines": [
+      2816,
+      2891
+     ],
+     "chars": 8071,
+     "figures": 0,
+     "headings": [
+      "9.2.3. Luarea deciziilor",
+      "Conceptele de luare a deciziilor",
+      "Faze de structură",
+      "Limite",
+      "Evaluarea riscurilor",
+      "Aplicarea practică a managementului riscurilor"
+     ]
+    },
+    {
+     "file": "07-9-3-evitarea-si-gestionarea-erorilor.md",
+     "title": "9.3. Evitarea și gestionarea erorilor",
+     "lines": [
+      2892,
+      2907
+     ],
+     "chars": 3230,
+     "figures": 0,
+     "headings": [
+      "9.3. Evitarea și gestionarea erorilor",
+      "Managementul cockpitului",
+      "Conștientizarea zonei de risc",
+      "Conștientizarea situației"
+     ]
+    },
+    {
+     "file": "08-9-4-comunicarea.md",
+     "title": "9.4. Comunicarea",
+     "lines": [
+      2908,
+      2921
+     ],
+     "chars": 3857,
+     "figures": 0,
+     "headings": [
+      "9.4. Comunicarea",
+      "9.4.1. Comunicarea verbală și nonverbală",
+      "9.4.2. Bariere de comunicare"
+     ]
+    },
+    {
+     "file": "09-9-5-comportamentul-uman.md",
+     "title": "9.5. Comportamentul uman",
+     "lines": [
+      2922,
+      2943
+     ],
+     "chars": 5528,
+     "figures": 0,
+     "headings": [
+      "9.5. Comportamentul uman",
+      "9.5.1. Personalitate și atitudini",
+      "9.5.2. Dezvoltarea",
+      "9.5.3. Influențele de mediu"
+     ]
+    },
+    {
+     "file": "10-9-6-identificarea-atitudinilor-periculoase.md",
+     "title": "9.6. Identificarea atitudinilor periculoase",
+     "lines": [
+      2944,
+      2979
+     ],
+     "chars": 2954,
+     "figures": 1,
+     "headings": [
+      "9.6. Identificarea atitudinilor periculoase",
+      "9.6.1. Supraîncărcare și subîncărcare umană",
+      "Excitarea"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "10-stresul",
+   "number": 10,
+   "part": 1,
+   "title": "10. Stresul",
+   "lines": [
+    2980,
+    3100
+   ],
+   "leaves": [
+    {
+     "file": "01-10-stresul.md",
+     "title": "10. Stresul",
+     "lines": [
+      2980,
+      3013
+     ],
+     "chars": 4612,
+     "figures": 1,
+     "headings": [
+      "10. Stresul",
+      "10.1. Cauze",
+      "Stresul poate fi acut sau cronic:"
+     ]
+    },
+    {
+     "file": "02-10-2-reactii-la-stres.md",
+     "title": "10.2. Reacții la stres",
+     "lines": [
+      3014,
+      3035
+     ],
+     "chars": 3015,
+     "figures": 0,
+     "headings": [
+      "10.2. Reacții la stres",
+      "1.Reacția de alarmă (psihologică)",
+      "2. Rezistența (psihosomatică)",
+      "3. Epuizarea (somatică)",
+      "Anxietatea și relația sa cu stresul"
+     ]
+    },
+    {
+     "file": "03-10-3-efectele-stresului.md",
+     "title": "10.3. Efectele stresului",
+     "lines": [
+      3036,
+      3058
+     ],
+     "chars": 3532,
+     "figures": 0,
+     "headings": [
+      "10.3. Efectele stresului",
+      "Instrucțiuni"
+     ]
+    },
+    {
+     "file": "04-10-4-managementul-oboselii-si-al-stresului.md",
+     "title": "10.4. Managementul oboselii și al stresului",
+     "lines": [
+      3059,
+      3100
+     ],
+     "chars": 4963,
+     "figures": 0,
+     "headings": [
+      "10.4. Managementul oboselii și al stresului",
+      "Acțiunile de abordare a stresului includ următoarele:",
+      "CONCLUZIE"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "11-bibliografie",
+   "number": 11,
+   "part": 1,
+   "title": "11. BIBLIOGRAFIE",
+   "lines": [
+    3101,
+    3104
+   ],
+   "leaves": [
+    {
+     "file": "01-11-bibliografie.md",
+     "title": "11. BIBLIOGRAFIE",
+     "lines": [
+      3101,
+      3104
+     ],
+     "chars": 152,
+     "figures": 0,
+     "headings": [
+      "11. BIBLIOGRAFIE"
+     ]
+    }
+   ]
+  }
+ ]
+}

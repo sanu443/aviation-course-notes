@@ -1,0 +1,7 @@
+__pycache__/
+app/.venv/
+app/.runtime/
+app/build/
+app/dist/
+app/.venv-test/
+cunostinte/.claude/settings.local.json
