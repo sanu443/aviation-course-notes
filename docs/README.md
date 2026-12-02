@@ -7,7 +7,7 @@ Entry point: [AGENTS.md](../AGENTS.md). Each folder has a `README.md` that says 
 | [architecture.md](architecture.md) | Parts, processes, one question end to end |
 | [code-map.md](code-map.md) | Every source file and its main functions |
 | [authentication/](authentication/README.md) | GitHub Copilot, ChatGPT, why not Claude, tokens, adding a provider |
-| [agent/](agent/README.md) | Running `copilot.exe`, its events, the ChatGPT relay |
+| [agent/](agent/README.md) | Running `copilot.exe` and `codex.exe`, their events |
 | [backend/](backend/README.md) | Server, HTTP API, stored files, window |
 | [ui/](ui/README.md) | Screens, rendering, figures, courses, quiz |
 | [knowledge-base/](knowledge-base/README.md) | How the course folder works and how the app uses it |

@@ -2,6 +2,7 @@
 import http.client
 import json
 import os
+import re
 import threading
 import time
 
@@ -232,6 +233,19 @@ def test_quiz_page_figures(server):
     assert [s['nume'] for s in api(server, 'chestionar')] == ['Oficiale din 2021', 'Teste de la Aerodrom Barza']
     assert 'QNH' in api(server, 'pagina', adresa='met/10/02')['text'] and api(server, 'pagina', adresa='x') == {}
     assert api(server, 'figuri', adrese=['nav/p1-04/05'], text='busola') and api(server, 'figuri') == []
+
+
+ANSWER = ('„Erorile cauzate de accelerații sunt maxime atunci când aeronava se deplasează pe capurile magnetice est (090) '
+          'sau vest (270) și zero atunci când se afla pe capurile magnetice nord (360) sau sud (180).” (nav/p1-04/05)')
+
+
+def test_sources_name_the_page_and_its_paragraphs(server):
+    s = api(server, 'surse', adrese=['nav/p1-04/05', 'chest/05/01', 'x'], text=ANSWER)
+    assert len(s) == 1 and s[0]['curs'] == 'Navigație' and s[0]['capitol'].startswith('4.') and s[0]['evidentiate']
+    p = api(server, 'pagina', adresa='nav/p1-04/05', text=ANSWER)
+    blocks = re.split(r'\n\s*\n', p['text'])
+    assert [i for i in p['evidentiate'] if 'sunt maxime' in blocks[i]] == p['evidentiate'][:1]
+    assert 'evidentiate' not in api(server, 'pagina', adresa='nav/p1-04/05') and api(server, 'surse') == []
 
 
 def test_bad_company_address(server):

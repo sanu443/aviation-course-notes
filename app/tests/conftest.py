@@ -19,6 +19,7 @@ EXE = os.path.join(APP, 'dist', 'Asistent-Aeroclubul-Romaniei.exe')
 
 def pytest_addoption(parser):
     parser.addoption('--live', action='store_true', help='also ask real questions (uses Copilot credits of the signed-in account)')
+    parser.addoption('--model', default='gpt-6-luna', help='ChatGPT model of the live ChatGPT tests (auto = the account default)')
 
 
 def pytest_collection_modifyitems(config, items):
@@ -39,6 +40,7 @@ def server():
     app = main.Handler.app = main.App()
     assert app.ready.wait(60), app.fatal
     app.agent.exe = [sys.executable, os.path.join(HERE, 'fake_copilot.py')]
+    app.codex.exe = app.chatgpt.exe = [sys.executable, os.path.join(HERE, 'fake_codex.py')]      # ChatGPT plan
     app.signed_in = True
 
     async def status():

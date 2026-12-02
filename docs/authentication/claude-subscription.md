@@ -1,5 +1,7 @@
 # Claude subscription: not offered
 
+**Not implemented.** No file in `app/` (Python, JavaScript, build scripts) refers to Claude or Anthropic; checked 2026-12-02. The only place the word appears in code is `.claude` in the list of folders `pack.py` does not ship.
+
 There is no code for it. Checked on 2026-12-01 at `https://code.claude.com/docs/en/legal-and-compliance`:
 
 > "Anthropic does not permit third-party developers to offer Claude.ai login into their own applications, or to route requests through Free, Pro, Max, or Ultra plan credentials on behalf of their users."

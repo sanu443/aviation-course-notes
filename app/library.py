@@ -9,7 +9,7 @@ import unicodedata
 import uuid
 
 COLOURS = ('galben', 'verde', 'albastru', 'roz')
-HIDDEN = ('chest',)         # the questions have their own tab
+HIDDEN = ('chest', 'ulm')   # the questions have their own tab; ulm is exam notes, not a course
 SIZES = range(13, 25)       # text size, px
 
 

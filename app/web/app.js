@@ -12,6 +12,32 @@ async function api(nume, date = {}) {
   return j;
 }
 const asteapta = ms => new Promise(r => setTimeout(r, ms));
+// What goes wrong in the page itself reaches the journal too.
+function noteaza_eroare(mesaj, unde) { fetch('/api/jurnal', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({mesaj: String(mesaj), unde})}).catch(() => {}); }
+addEventListener('error', e => noteaza_eroare(e.message, `${(e.filename || '').split('/').pop()}:${e.lineno}`));
+addEventListener('unhandledrejection', e => noteaza_eroare(e.reason && (e.reason.stack || e.reason.message) || e.reason, 'promise'));
+// One press: a file on the Desktop, shown in Explorer; the text can also be copied.
+async function salveazaJurnal() {
+  let r;
+  try { r = await api('jurnal_export'); } catch (e) { return intreaba('Log-ul nu a putut fi salvat: ' + e.message); }
+  const d = $('jurnal-gata');
+  d.querySelector('h2').textContent = r.fisier ? 'Log-ul a fost salvat' : 'Log-ul nu a putut fi salvat ca fișier';
+  d.querySelector('p').textContent = r.fisier
+    ? `Fișierul „${r.nume}” este pe ${r.folder === 'Desktop' ? 'Desktop' : 'calculator, în ' + r.folder}. Trimiteți-l (de exemplu pe e-mail) persoanei care v-a dat aplicația. Nu conține parole.`
+    : 'Apăsați „Copiază textul” și lipiți-l într-un e-mail către persoana care v-a dat aplicația.';
+  $('b-jurnal-copiaza').textContent = 'Copiază textul';
+  $('b-jurnal-copiaza').onclick = async () => { await copiaza(r.text); $('b-jurnal-copiaza').textContent = 'Copiat'; };
+  d.showModal();
+}
+for (const b of document.querySelectorAll('.jurnal')) b.onclick = () => { $('meniu').hidden = true; salveazaJurnal(); };
+$('b-jurnal-folder').onclick = () => { $('meniu').hidden = true; api('jurnal_folder'); };
+// The last run ended without closing normally (a crash, or the computer turned off): offer the report once.
+async function anuntaCadere() {
+  const d = $('cadere'); d.returnValue = ''; d.showModal();
+  await new Promise(r => d.addEventListener('close', r, {once: true}));
+  api('cadere_vazuta').catch(() => {});
+  if (d.returnValue === 'salveaza') salveazaJurnal();
+}
 function arata(id) { for (const x of ['splash', 'conectare', 'app']) $(x).hidden = x !== id; }
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 function svg(d) { const t = document.createElement('template'); t.innerHTML = `<svg viewBox="0 0 24 24"><path d="${d}"/></svg>`; return t.content.firstChild; }
@@ -22,7 +48,19 @@ function eroare(cutie, mesaj, detalii) {
 }
 
 /* ---- rendering ---- */
-function randeaza(md, tinta) {
+// An answer names each course page once: the model cites a page after every paragraph and again in a final „Surse:"
+// line, and the card „Surse din curs" lists them all under the answer. Later repeats are dropped, then what is left
+// empty: „()" and a „Surse:" line with no page.
+const ADRESA = String.raw`\b(?:cga|com|la|met|nav|po|ppz|pu|pz|savannah|ulm)\/(?:p\d-)?\d\d\/\d\d\b`;
+const GRUP_ADRESE = new RegExp(`${ADRESA}(?:[ \t]*[,;][ \t]*${ADRESA})*`, 'g');
+function oSinguraData(md) {
+  const vazute = new Set();
+  return md.replace(GRUP_ADRESE, g => g.split(/[ \t]*[,;][ \t]*/).filter(a => !vazute.has(a) && vazute.add(a)).join(', '))
+    .replace(/[ \t]*\([ \t]*\)/g, '')
+    .replace(/^[ \t>*_-]*Surs[ăaei]\w*(?:[ \t]+din[ \t]+curs\w*)?[ \t]*:?[ \t*_]*[.;,]?[ \t*_]*$/gmi, '');
+}
+function randeaza(md, tinta, raspuns) {
+  if (raspuns) md = oSinguraData(md);
   const formule = [];
   const pune = (tex, bloc) => { formule.push([tex, bloc]); return `${formule.length - 1}`; };
   md = md.replace(/!\[[^\]]*(\]\([^)]*)?$/, '')                         // figure still being written
@@ -52,7 +90,7 @@ function randeaza(md, tinta) {
   }
   const w = document.createTreeWalker(t.content, NodeFilter.SHOW_TEXT), noduri = [];
   while (w.nextNode()) noduri.push(w.currentNode);
-  const R = /(\d+)|\b(cga|com|la|met|nav|po|ppz|pu|pz|savannah|ulm|chest)\/((?:p\d-)?\d\d)\/(\d\d)\b/g;
+  const R = /(\d+)|\b(cga|com|la|met|nav|po|ppz|pu|pz|savannah|ulm)\/((?:p\d-)?\d\d)\/(\d\d)\b/g;
   for (const n of noduri) {
     const s = n.nodeValue; let m, i = 0; const bucati = []; R.lastIndex = 0;
     while ((m = R.exec(s))) {
@@ -63,7 +101,8 @@ function randeaza(md, tinta) {
         bucati.push(k);
       } else {
         const b = el('button', 'sursa', `${CURSURI[m[2]]} · ${m[3].replace('p1-', 'partea 1, ').replace('p2-', 'partea 2, ')}/${m[4]}`);
-        const adresa = m[0]; b.title = 'Deschide pagina din curs'; b.onclick = () => deschidePagina(adresa); bucati.push(b);
+        const adresa = m[0]; b.title = 'Deschide pagina din curs'; b.dataset.adresa = adresa;
+        b.onclick = () => deschidePagina(adresa, b.closest('.msg') && b.closest('.msg').raspuns); bucati.push(b);
       }
     }
     if (i) { bucati.push(s.slice(i)); n.replaceWith(...bucati); }
@@ -77,35 +116,84 @@ const POZA_CALE = /(?:\.{0,2}\/)*(?:AR-|Savannah\/)[^\n|`<>[\]]*?([0-9a-f]{8})[0
 function poze(md) {
   return md.replace(POZA_LINK, '![$1](/fig/$2)').replace(POZA_COD, '![](/fig/$1)').replace(POZA_CALE, '![](/fig/$1)');
 }
-// Pictures of the pages cited in an answer, under it; drawn only when opened.
-async function figuri(text, cutie) {
-  const adrese = [...new Set([...text.matchAll(/\b(?:cga|com|la|met|nav|po|ppz|pu|pz|savannah|ulm)\/(?:p\d-)?\d\d\/\d\d\b/g)].map(m => m[0]))];
+// „Surse din curs" under an answer: course, chapter, page, section of each cited page; a press opens it beside,
+// with the paragraphs the answer comes from highlighted. A new answer opens the first one by itself (deschide).
+const ADRESE_CURS = /\b(?:cga|com|la|met|nav|po|ppz|pu|pz|savannah|ulm)\/(?:p\d-)?\d\d\/\d\d\b/g;
+async function surse(text, cutie, deschide) {
+  const adrese = [...new Set(text.match(ADRESE_CURS) || [])];
   if (!adrese.length) return;
-  let f;
-  try { f = await api('figuri', {adrese, text}); } catch { return; }
-  const are = new Set([...poze(text).replaceAll('(fig:', '(/fig/').matchAll(/\]\(\/fig\/([0-9a-f]{8})\)/g)].map(m => m[1]));
-  f = f.filter(x => !are.has(x.id));                    // the model already showed these
-  const md = l => l.map(x => `![${x.legenda.replace(/[[\]\n]/g, ' ')}](fig:${x.id})`).join('\n\n');
-  // The model showed none: the ones next to the paragraphs it used are part of the answer.
-  const langa = are.size ? [] : f.filter(x => x.paragraf);
-  if (langa.length) { const c = el('div', 'text figuri-raspuns'); randeaza(md(langa), c); cutie.querySelector('.text').after(c); f = f.filter(x => !x.paragraf); }
-  if (!f.length) return;
-  const d = el('details', 'figuri'), g = el('div');
-  d.append(el('summary', '', `Alte figuri din paginile citate (${f.length})`), g);
-  if (!are.size && !langa.length) d.firstChild.textContent = `Figuri din paginile citate (${f.length})`;
-  d.addEventListener('toggle', () => randeaza(md(f), g), {once: true});
-  cutie.append(d);
+  let s = [];
+  try { s = await api('surse', {adrese, text}); } catch { return; }
+  if (!s.length || !cutie.isConnected) return;
+  const d = el('div', 'surse');
+  d.append(el('div', 'surse-titlu', s.length > 1 ? 'Surse din curs' : 'Sursa din curs'));
+  for (const x of s) {
+    const b = el('button', 'sursa-carte'); b.dataset.adresa = x.adresa; b.title = 'Arată pagina din curs, cu paragrafele evidențiate';
+    const t = el('span', 'sc-text');
+    t.append(el('b', '', x.curs), el('span', '', `${x.capitol.replace(/^[\d.]+\s*/, '')} › ${x.titlu.replace(/^[\d.]+\s*/, '')}`));
+    if (x.sectiune) t.append(el('span', 'sc-sectiune', x.sectiune));
+    const n = x.evidentiate.length;
+    b.append(t, el('span', 'sc-actiune', n ? (n === 1 ? 'Arată paragraful' : `Arată cele ${n} paragrafe`) : 'Deschide pagina'));
+    b.onclick = () => deschidePagina(x.adresa, text);
+    d.append(b);
+    for (const v of cutie.querySelectorAll('.text .sursa'))         // the codes in the text get the page's name too
+      if (v.dataset.adresa === x.adresa) v.textContent = `${x.curs} › ${x.titlu.replace(/^[\d.]+\s*/, '')}`;
+  }
+  const f = laFinal(), u = cutie.querySelector(':scope > .unelte');
+  u ? cutie.insertBefore(d, u) : cutie.append(d);
+  if (deschide && innerWidth >= 1100 && !$('chat').hidden) await deschidePagina(s[0].adresa, text);    // narrower: it would cover the chat
+  if (f) jos(true);
 }
-async function deschidePagina(adresa) {
-  let p = {};
-  try { p = await api('pagina', {adresa}); } catch {}
-  $('b-citeste').hidden = !p.titlu || adresa.startsWith('chest/');
+let panouAdresa = '', panouEvid = [], panouPoz = 0;
+// The page beside the conversation, block by block (split as knowledge.BLOCKS splits it), so that the blocks the
+// answer was written from can be highlighted and reached with ‹ ›.
+async function deschidePagina(adresa, raspuns) {
+  let p = {}; panouAdresa = adresa;
+  try { p = await api('pagina', raspuns ? {adresa, text: raspuns} : {adresa}); } catch {}
+  $('b-citeste').hidden = !p.titlu || /^(chest|ulm)\//.test(adresa);
   $('b-citeste').onclick = () => { $('panou').hidden = true; citeste(adresa); };
-  $('panou-curs').textContent = p.curs || '';
+  $('panou-curs').textContent = [p.curs, p.capitol && p.capitol !== p.titlu ? p.capitol : ''].filter(Boolean).join(' › ');
   $('panou-titlu').textContent = p.titlu || 'Pagina nu a fost găsită';
-  randeaza(p.text || 'Adresa indicată nu există în cursuri.', $('panou-text'));
-  $('panou').hidden = false; $('panou-text').scrollTop = 0;
+  const tinta = $('panou-text'), evid = new Set(p.evidentiate || []);
+  tinta.replaceChildren();
+  if (!p.text) randeaza('Adresa indicată nu există în cursuri.', tinta);
+  else p.text.split(/\n\s*\n/).forEach((b, i) => {
+    const d = el('div', 'bloc' + (evid.has(i) ? ' evidentiat' : '')); randeaza(b, d); tinta.append(d);
+  });
+  panouEvid = [...tinta.querySelectorAll('.evidentiat')]; panouPoz = 0;
+  $('panou-nav').hidden = !panouEvid.length;
+  for (const b of document.querySelectorAll('.sursa-carte')) b.classList.toggle('activ', b.dataset.adresa === adresa && !!raspuns);
+  $('panou').hidden = false; tinta.scrollTop = 0;
+  mergiLa(0);
 }
+function mergiLa(i) {
+  if (!panouEvid.length) return;
+  panouPoz = (i + panouEvid.length) % panouEvid.length;
+  panouEvid.forEach((b, j) => b.classList.toggle('curent', j === panouPoz));
+  $('panou-poz').textContent = panouEvid.length > 1 ? `${panouPoz + 1} din ${panouEvid.length}` : '';
+  $('panou-inapoi').hidden = $('panou-inainte').hidden = panouEvid.length < 2;
+  const t = $('panou-text'), b = panouEvid[panouPoz];
+  t.scrollTo({top: t.scrollTop + b.getBoundingClientRect().top - t.getBoundingClientRect().top - 24, behavior: 'smooth'});
+}
+$('panou-inapoi').onclick = () => mergiLa(panouPoz - 1);
+$('panou-inainte').onclick = () => mergiLa(panouPoz + 1);
+// Widths dragged at an edge and kept for next time: the source panel (left edge) and the sidebar (right edge).
+// Double-click on the handle = the initial width.
+function redimensionabil(maner, variabila, cheie, latime, clasa) {
+  const m = $(maner), rad = document.documentElement.style, pune = w => rad.setProperty(variabila, `${Math.round(w)}px`);
+  const salvat = +localStorage.getItem(cheie); if (salvat) pune(salvat);
+  m.onpointerdown = e => {
+    m.setPointerCapture(e.pointerId); document.body.classList.add('trage', clasa);
+    m.onpointermove = ev => pune(latime(ev.clientX));
+  };
+  m.onpointerup = m.onlostpointercapture = () => {
+    m.onpointermove = null; document.body.classList.remove('trage', clasa);
+    const w = parseInt(rad.getPropertyValue(variabila)); if (w) localStorage.setItem(cheie, w);
+  };
+  m.ondblclick = () => { rad.removeProperty(variabila); localStorage.removeItem(cheie); };
+}
+redimensionabil('panou-maner', '--panou', 'panou-latime', x => Math.min(Math.max(innerWidth - x, 420), innerWidth - 640), 'trage-panou');
+redimensionabil('bara-maner', '--bara', 'bara-latime', x => Math.min(Math.max(x - $('bara').getBoundingClientRect().left, 220), 480), 'trage-bara');
 
 /* ---- start and sign-in ---- */
 async function porneste() {
@@ -113,7 +201,7 @@ async function porneste() {
     try { stare = await api('stare'); } catch (e) { stare = {eroare: e.message, detalii: e.detalii}; }
     if (stare.eroare) {
       $('splash-text').textContent = stare.eroare + ' Închideți aplicația și încercați din nou.';
-      $('splash-detalii').textContent = stare.detalii || ''; $('splash-detalii').hidden = !stare.detalii;
+      $('splash-detalii').textContent = stare.detalii || ''; $('splash-detalii').hidden = !stare.detalii; $('b-jurnal-splash').hidden = false;
       return arata('splash');
     }
     if (stare.pornit) break;
@@ -121,6 +209,7 @@ async function porneste() {
   }
   tema(stare.setari.tema);
   stare.conectat ? intra() : arataConectare();
+  if (stare.cadere) anuntaCadere();
 }
 const pasStart = v => { $('pas-start').hidden = !v; $('pas-asteptare').hidden = v; };
 function arataConectare() {
@@ -141,7 +230,7 @@ async function conecteaza(furnizor, metoda) {
   let l;
   try { l = await api('conectare', {furnizor, gazda, metoda}); } catch (e) { l = {stare: 'eroare', mesaj: e.message, detalii: e.detalii}; }
   for (;;) {
-    if (l.stare === 'browser' && gpt) $('asteptare-text').textContent = 'S-a deschis browserul. Conectați-vă la ChatGPT ca de obicei (Google, Microsoft, Apple sau e-mail), alegeți contul și permiteți folosirea planului, apoi reveniți aici.';
+    if (l.stare === 'browser' && gpt) $('asteptare-text').textContent = 'S-a deschis browserul. Conectați-vă la ChatGPT ca de obicei (Google, Microsoft, Apple sau e-mail), alegeți contul și apăsați „Continuă”, apoi reveniți aici. Fereastra aplicației trece singură mai departe.';
     else if (l.stare === 'browser') $('asteptare-text').textContent = 'S-a deschis browserul. Alegeți contul GitHub (personal sau de companie) și aprobați accesul, apoi reveniți aici.' + (gazda === 'github.com' ? '' : ` Dacă pagina nu se deschide, verificați adresa „${gazda}” și conexiunea (VPN).`);
     if (l.stare === 'cod') { $('asteptare-text').textContent = 'Scrieți acest cod în pagina GitHub care s-a deschis:'; $('cod-valoare').value = l.cod; }
     if (l.stare === 'verificare') $('asteptare-text').textContent = `Se verifică accesul la ${NUME[furnizor]}…`;
@@ -162,11 +251,11 @@ $('b-inapoi').onclick = () => schimba(inapoi);
 async function primaData() {
   if (localStorage.getItem('chatgpt-anuntat')) return;
   localStorage.setItem('chatgpt-anuntat', '1');
-  await intreaba('Folosiți planul ChatGPT. Întrebările din aplicație consumă din planul sau creditele dvs.; consumul se vede și se limitează în setările ChatGPT.');
+  await intreaba('Folosiți planul ChatGPT. Întrebările din aplicație consumă din planul sau creditele dvs.; cât s-a folosit se vede sub caseta de întrebare, iar aplicația vă anunță la 50, 75 și 90%.');
 }
 let inapoi = null;      // the connected subscription the user came from
 async function schimba(furnizor) {
-  if (ruleaza) { $('s-furnizor').value = stare.setari.furnizor; return intreaba('Așteptați sfârșitul răspunsului, apoi schimbați abonamentul.'); }
+  if (ruleaza) { $('s-furnizor').value = stare.setari.furnizor; return intreaba('Așteptați finalizarea răspunsului, apoi schimbați abonamentul.'); }
   const vechi = stare.conectat ? stare.setari.furnizor : null;
   await api('setari', {furnizor});
   $('meniu').hidden = true;
@@ -185,39 +274,58 @@ async function copiaza(t) {
 }
 
 /* ---- main screen ---- */
+// Two themes: light (the default) and dark. Any other saved value (older versions had more) means light.
 function tema(t) {
-  const d = matchMedia('(prefers-color-scheme: dark)').matches;
-  document.documentElement.dataset.tema = t === 'auto' ? (d ? 'dark' : 'light') : t;
+  t = t === 'dark' ? 'dark' : 'light';
+  document.documentElement.dataset.tema = t;
   $('s-tema').value = t;
 }
-matchMedia('(prefers-color-scheme: dark)').onchange = () => stare.setari && tema(stare.setari.tema);
 async function intra() {
   arata('app');
   $('cont-nume').textContent = stare.cont; $('cont-initiala').textContent = (stare.cont || '?')[0].toUpperCase();
   $('b-cont').title = `${stare.cont} (${stare.gazda})`;
   $('s-furnizor').value = stare.setari.furnizor; $('plan-chatgpt').hidden = stare.setari.furnizor !== 'chatgpt';
+  $('alerta-consum').hidden = true; $('consum').textContent = 'Se folosește planul ChatGPT';
   nou(); lista();
   const cheie = cheieModel();
   let gata = false;
+  economic = null;
   try {
     const m = await api('modele');
     if (cheie !== cheieModel()) return;         // the subscription was changed meanwhile
-    $('s-model').replaceChildren(new Option('Implicit (recomandat)', 'auto'), ...m.map(x => new Option(x.nume, x.id))); gata = true;
+    economic = m.find(x => x.recomandat) || null;
+    // ChatGPT's „auto" is the account's strongest everyday model, not a choice per question: the light one is recommended.
+    const implicit = economic ? 'Implicit (consum mai mare)' : 'Implicit (recomandat)';
+    $('s-model').replaceChildren(new Option(implicit, 'auto'), ...m.map(x => new Option(x.recomandat ? x.nume + ' (recomandat, economic)' : x.nume, x.id)));
+    gata = true;
   } catch {}
   $('s-model').value = stare.setari[cheie];
-  if (!$('s-model').value) { $('s-model').value = 'auto'; if (gata) api('setari', {[cheie]: 'auto'}); }
+  if (!$('s-model').value) {
+    const v = economic ? economic.id : 'auto';
+    $('s-model').value = v; if (gata) stare.setari = await api('setari', {[cheie]: v});
+  }
+  deseneazaModel();
+  consum();
 }
 const cheieModel = () => stare.setari.furnizor === 'chatgpt' ? 'model_chatgpt' : 'model';
-let toate = [];
-async function lista() { try { toate = await api('conversatii'); } catch { return; } deseneazaLista(); }
+// The list: all conversations, or with words in #i-cauta those whose title or messages contain them all (searched by the
+// server, case and diacritics ignored; `fragment` shows the words in context).
+let toate = [], cautareNr = 0;
+async function lista() {
+  const q = $('i-cauta').value.trim(), nr = ++cautareNr;
+  let r; try { r = await api('conversatii', q ? {text: q} : {}); } catch { return; }
+  if (nr !== cautareNr) return;         // a newer search started meanwhile
+  toate = r; deseneazaLista();
+}
 function deseneazaLista() {
-  const q = $('i-cauta').value.trim().toLowerCase(), azi = new Date().setHours(0, 0, 0, 0) / 1000, copii = [];
+  const q = $('i-cauta').value.trim(), azi = new Date().setHours(0, 0, 0, 0) / 1000, copii = [];
   let grup = '';
-  for (const c of toate.filter(c => c.titlu.toLowerCase().includes(q))) {
+  for (const c of toate) {
     const g = c.data >= azi ? 'Azi' : c.data >= azi - 86400 ? 'Ieri' : c.data >= azi - 7 * 86400 ? 'Ultimele 7 zile' : 'Mai vechi';
     if (g !== grup) copii.push(el('h3', '', grup = g));
     const r = el('div', 'conv' + (c.id === curent ? ' activ' : '')), b = el('button', '', c.titlu);
-    b.title = c.titlu; b.onclick = () => deschide(c.id);
+    if (c.fragment) { b.append(el('small', 'fragment', c.fragment)); r.classList.add('cu-fragment'); }
+    b.title = c.fragment ? `${c.titlu}\n${c.fragment}` : c.titlu; b.onclick = () => deschide(c.id);
     const e = el('button', 'icon'), s = el('button', 'icon');
     e.title = e.ariaLabel = 'Redenumește'; e.append(svg('M4 20h4L19 9l-4-4L4 16z'));
     e.onclick = async () => { const t = await intreaba('Numele conversației', c.titlu); if (t) { await api('redenumire', {id: c.id, titlu: t}); lista(); } };
@@ -225,9 +333,10 @@ function deseneazaLista() {
     s.onclick = async () => { if (await intreaba(`Ștergeți conversația „${c.titlu}”?`)) { await api('stergere', {id: c.id}); if (c.id === curent) nou(); lista(); } };
     r.append(b, e, s); copii.push(r);
   }
+  if (q && !copii.length) copii.push(el('p', 'gol', 'Nicio conversație nu conține aceste cuvinte.'));
   $('lista').replaceChildren(...copii);
 }
-$('i-cauta').oninput = deseneazaLista;
+{ let t; $('i-cauta').oninput = () => { clearTimeout(t); t = setTimeout(lista, 200); }; }
 function intreaba(text, valoare) {
   const d = $('intreaba'), i = d.querySelector('input');
   d.querySelector('p').textContent = text; i.hidden = valoare === undefined; i.value = valoare || '';
@@ -250,7 +359,7 @@ async function deschide(id) {
   const m = $('mesaje'); m.replaceChildren();
   for (const x of c.mesaje) x.rol === 'user' ? adaugaUser(x.text) : adaugaRaspuns(x.text);
   if (ruleaza && ruleaza.id === id) m.append(ruleaza.box);
-  else if (c.lucru) { m.append(el('div', 'pasi lucru', 'Scriu răspunsul…')); urmareste(id); }
+  else if (c.lucru) { m.append(el('div', 'pasi lucru', 'Se redactează răspunsul…')); urmareste(id); }
   else if (c.mesaje.length && c.mesaje.at(-1).rol === 'user') reia(c.mesaje.at(-1).text);
   deseneazaLista(); butoane(); jos(true);
 }
@@ -265,18 +374,20 @@ async function urmareste(id) {
 $('b-nou').onclick = nou;
 function adaugaUser(t) { const d = el('div', 'msg user'); d.append(el('div', '', t)); $('mesaje').append(d); return d; }
 function adaugaRaspuns(t) {
-  const d = el('div', 'msg'), c = el('div', 'text'); randeaza(t, c); d.append(c, unelte(t)); $('mesaje').append(d); figuri(t, d); return d;
+  const d = el('div', 'msg'), c = el('div', 'text'); d.raspuns = t; randeaza(t, c, true); d.append(c, unelte(t)); $('mesaje').append(d);
+  surse(t, d, false); return d;
 }
 function unelte(t) {
   const u = el('div', 'unelte'), b = el('button', '', 'Copiază');
   b.onclick = async () => { await copiaza(t.replace(/!\[([^\]]*)\]\([^)]*\)\n*/g, '')); b.textContent = 'Copiat'; setTimeout(() => b.textContent = 'Copiază', 1500); };
   u.append(b); return u;
 }
-function reia(text, cutie) {
+function reia(text, cutie, cuJurnal) {
   const u = el('div', 'unelte'), b = el('button', '', 'Încearcă din nou');
+  if (cuJurnal) { const j = el('button', '', 'Salvează Log-ul'); j.title = 'Pentru debug'; j.onclick = salveazaJurnal; u.append(j); }
   const tinta = cutie || el('div', 'msg');
   b.onclick = () => { if (ruleaza) return; tinta.remove(); trimite(text, true); };
-  u.append(b); tinta.append(u);
+  u.prepend(b); tinta.append(u);
   if (!cutie) $('mesaje').append(tinta);
 }
 const flux = $('flux');
@@ -292,22 +403,22 @@ function butoane() {
 async function trimite(text, repeta) {
   $('gol').hidden = true;
   if (!repeta) adaugaUser(text);
-  const box = el('div', 'msg'), pasi = el('div', 'pasi lucru', 'Mă gândesc…'), corp = el('div', 'text');
+  const box = el('div', 'msg'), pasi = el('div', 'pasi lucru', 'Se analizează întrebarea…'), corp = el('div', 'text');
   box.append(pasi, corp); $('mesaje').append(box); jos(true);
   const r = ruleaza = {id: curent, box};
   butoane();
   let txt = '', cadru = 0, gata = false;
   const deseneaza = () => {
-    cadru = 0; const f = laFinal(); randeaza(txt, corp);
+    cadru = 0; const f = laFinal(); randeaza(txt, corp, true);
     if (box.isConnected) jos(f);
   };
   const ev = e => {
     if (e.t === 'id') { const nou = curent === r.id; r.id = e.id; if (nou) curent = e.id; lista(); butoane(); }
     else if (e.t === 'pas') { const f = laFinal(); pasi.textContent = e.v; jos(f); }
     else if (e.t === 'sterge') txt = '';
-    else if (e.t === 'delta') { txt += e.v; if (txt.trim()) pasi.textContent = 'Scriu răspunsul…'; }
-    else if (e.t === 'gata') { gata = true; txt = e.v || txt; pasi.remove(); deseneaza(); if (txt) { box.append(unelte(txt)); figuri(txt, box); } if (e.oprit) box.append(el('div', 'pasi', 'Răspuns oprit.')); if (!txt) reia(text, box); }
-    else if (e.t === 'eroare') { gata = true; pasi.remove(); corp.replaceChildren(); const d = el('div', 'error'); eroare(d, e.v, e.detalii); box.append(d); reia(text, box); }
+    else if (e.t === 'delta') { txt += e.v; if (txt.trim()) pasi.textContent = 'Se redactează răspunsul…'; }
+    else if (e.t === 'gata') { gata = true; txt = e.v || txt; pasi.remove(); deseneaza(); if (txt) { box.raspuns = txt; box.append(unelte(txt)); surse(txt, box, !e.oprit && r.id === curent); } if (e.oprit) box.append(el('div', 'pasi', 'Răspunsul a fost oprit.')); if (!txt) reia(text, box); }
+    else if (e.t === 'eroare') { gata = true; pasi.remove(); corp.replaceChildren(); const d = el('div', 'error'); eroare(d, e.v, e.detalii); box.append(d); reia(text, box, true); }
     if (!gata && !cadru && (e.t === 'delta' || e.t === 'sterge')) cadru = requestAnimationFrame(deseneaza);
   };
   try {
@@ -324,16 +435,76 @@ async function trimite(text, repeta) {
     if (!gata) throw new Error('Răspunsul s-a întrerupt.');
   } catch (e) { if (!gata) ev({t: 'eroare', v: e.message}); }
   cancelAnimationFrame(cadru);
-  ruleaza = null; butoane(); lista();
+  ruleaza = null; butoane(); lista(); consum(true);
   if (box.isConnected) jos(laFinal());
 }
+
+/* ---- the ChatGPT plan's usage: a meter under the question box, an alert at 50, 75, 90 % and at the limit ---- */
+let economic = null;            // the account's light model, offered when the plan runs low
+const PRAGURI = [90, 75, 50];
+const NUME_FER = {'5h': 'limita de 5 ore', saptamana: 'limita săptămânală'};
+const cand = s => new Date(s * 1000).toLocaleString('ro-RO', {weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit'});
+async function consum(nou) {
+  if (stare.setari.furnizor !== 'chatgpt') return;
+  let c; try { c = await api('consum', {nou: !!nou}); } catch { return; }
+  if (stare.setari.furnizor !== 'chatgpt' || !c.ferestre || !c.ferestre.length) return;
+  deseneazaConsum(c); alerteaza(c);
+}
+function deseneazaConsum(c) {
+  const parti = c.ferestre.map(f => {
+    const s = el('span', 'fer ' + (f.procent >= 90 ? 'critic' : f.procent >= 75 ? 'atentie' : '')), b = el('span', 'bara'), i = el('i');
+    i.style.width = f.procent + '%'; b.append(i);
+    s.append(el('span', '', f.fel === '5h' ? '5 ore' : f.fel === 'saptamana' ? 'săptămână' : f.fel), b, el('b', '', f.procent + '%'));
+    s.title = `${NUME_FER[f.fel] || f.fel}: ${f.procent}% folosit, se reînnoiește ${cand(f.resetare)}`;
+    return s;
+  });
+  $('consum').replaceChildren('Plan ChatGPT:', ...parti);
+  $('consum').title = 'Cât s-a folosit din limitele Codex ale planului ChatGPT. Sunt comune cu orice altă folosire a Codex pe acest cont.';
+}
+function alerteaza(c) {
+  let tinta = null;
+  for (const f of c.ferestre) {
+    const prag = c.blocat && f.procent >= 100 ? 100 : PRAGURI.find(x => f.procent >= x);
+    if (prag && (!tinta || prag > tinta.prag)) tinta = {f, prag};
+  }
+  if (c.blocat && !tinta) tinta = {f: c.ferestre[0], prag: 100};
+  const a = $('alerta-consum');
+  if (!tinta) return (a.hidden = true);
+  const cheie = `${tinta.f.fel}-${tinta.f.resetare}-${tinta.prag}`;
+  if ((stare.setari.consum_vazut || []).includes(cheie)) return;
+  const peEconomic = economic && stare.setari.model_chatgpt === economic.id;
+  let t = tinta.prag === 100
+    ? `Limita planului ChatGPT a fost atinsă. Asistentul poate răspunde din nou ${cand(tinta.f.resetare)}.`
+    : `Ați folosit ${tinta.f.procent}% din ${NUME_FER[tinta.f.fel] || 'limita'} a planului ChatGPT; se reînnoiește ${cand(tinta.f.resetare)}.`;
+  if (economic && !peEconomic) t += ` Modelul ${economic.nume} răspunde bine la întrebările din curs și consumă de multe ori mai puțin.`;
+  else if (peEconomic && tinta.prag < 100) t += ' Folosiți deja modelul cel mai economic.';
+  a.querySelector('p').textContent = t;
+  a.className = tinta.prag >= 90 ? 'critic' : '';
+  $('b-economic').hidden = !economic || peEconomic;
+  if (economic) $('b-economic').textContent = 'Treceți la ' + economic.nume;
+  a.dataset.cheie = cheie; a.hidden = false;
+}
+async function vazut() {        // kept in the settings: the page's storage is lost at each start (the port changes)
+  $('alerta-consum').hidden = true;
+  stare.setari = await api('setari', {consum_vazut: [...(stare.setari.consum_vazut || []), $('alerta-consum').dataset.cheie].slice(-8)});
+}
+$('b-alerta-inchide').onclick = vazut;
+$('b-economic').onclick = async () => {
+  stare.setari = await api('setari', {model_chatgpt: economic.id});
+  if (cheieModel() === 'model_chatgpt') { $('s-model').value = economic.id; deseneazaModel(); }
+  await vazut();
+};
+setInterval(() => { if (!$('app').hidden && !document.hidden) consum(); }, 5 * 60 * 1000);
 
 /* ---- Chestionar ---- */
 let quiz = null, sursa = 'oficiale';
 const alegeri = {}, deschise = new Set();       // question key -> chosen option; open categories
 const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+let dinCurs = false;       // the question was started from the course reader: offer the way back
 function vedere(v) {
   if (v !== 'cursuri') { retinePozitia(); ascundePop(); }
+  if (v !== 'chat') dinCurs = false;
+  $('b-inapoi-curs').hidden = !(v === 'chat' && dinCurs);
   for (const x of ['cursuri', 'chestionar', 'chat']) $(x).hidden = x !== v;
   $('b-cursuri').classList.toggle('activ', v === 'cursuri');
   $('b-chestionar').classList.toggle('activ', v === 'chestionar');
@@ -391,7 +562,16 @@ function intrebare(q, cheie) {
   };
   arata();
   if (q.detalii) d.append(el('div', 'q-meta', q.detalii));
+  const b = el('button', 'q-intreaba'); b.append(svg('M5 5h14v10H10l-5 4z'), 'Cere explicația asistentului');
+  d.dataset.q = cheie; d.intreaba = b.onclick = () => intreabaAsistentul(textIntrebare(q), true, 'chestionar');
+  d.append(b);
   return d;
+}
+// The question as the user would type it; says whether it is official (rule of the project).
+function textIntrebare(q) {
+  const s = quiz.find(x => x.id === sursa), fel = sursa === 'oficiale' ? 'chestionarul oficial al Aeroclubului României' : `chestionarul neoficial „${s.nume}”`;
+  return `Explică-mi întrebarea ${q.nr.replace(/^N/, '')} din ${fel} și de ce acesta este răspunsul corect:\n\n${q.text}\n`
+    + q.variante.map((x, i) => `${'abcde'[i]}) ${x}`).join('\n') + `\n\nRăspuns indicat: ${'abcde'[q.corect]})`;
 }
 $('q-cauta').oninput = deseneazaChestionar;
 $('q-arata').onchange = deseneazaChestionar;
@@ -399,6 +579,64 @@ $('q-reia').onclick = () => { for (const k in alegeri) delete alegeri[k]; desene
 
 /* ---- input ---- */
 const camp = $('i-text');
+// Puts a question about something on screen into a conversation: sent at once, or left in the box to be completed.
+// From Cursuri (de = 'curs') or Chestionar (de = 'chestionar') it always opens a new conversation, never a follow-up.
+function intreabaAsistentul(text, acum, de) {
+  if (de) nou(); else { $('panou').hidden = true; vedere('chat'); }
+  if (de === 'curs') { dinCurs = true; $('b-inapoi-curs').hidden = false; }
+  if (acum && !ruleaza && !camp.value.trim()) return trimite(text);
+  camp.value = text + (camp.value.trim() ? '\n\n' + camp.value : acum || text.endsWith(' ') ? '' : '\n\n');
+  inaltime(); camp.focus(); camp.setSelectionRange(camp.value.length, camp.value.length); camp.scrollTop = camp.scrollHeight;
+}
+const scurt = t => t.length > 1500 ? t.slice(0, 1500) + '…' : t;
+$('b-inapoi-curs').onclick = () => $('b-cursuri').click();
+
+/* ---- right-click menu: what can be done with the thing under the mouse, without copying it by hand ---- */
+function meniuCtx(e) {
+  if (e.target.closest('input, textarea, select, dialog')) return null;          // Windows' own menu: paste, undo
+  const tinta = e.target.nodeType === 1 ? e.target : e.target.parentElement, m = [];
+  const ales = getSelection().toString().replace(/\s+/g, ' ').trim();
+  const x = pagina && $('c-text').contains(tinta) ? dinSelectie() : null;          // a selection in the course reader
+  const q = tinta.closest('.q'), msg = tinta.closest('#mesaje .msg'), conv = tinta.closest('.conv');
+  if (x) {
+    m.push(['Întreabă asistentul despre textul ales', () => intreabaDespre(x)], ['Explică-mi textul ales', () => intreabaDespre(x, true)], null,
+      ['Evidențiază', () => { getSelection().removeAllRanges(); puneInsemnare({...x, culoare: 'galben'}); }],
+      ['Adaugă o notă', () => { getSelection().removeAllRanges(); noteaza(x); }], ['Copiază', () => copiaza(x.text)]);
+  } else if (ales && tinta.closest('#mesaje, #panou-text, #q-lista, #c-text')) {
+    const unde = tinta.closest('#panou-text') && panouAdresa ? ` (${panouAdresa})` : '';
+    const de = tinta.closest('#q-lista') ? 'chestionar' : tinta.closest('#c-text') ? 'curs' : undefined;
+    m.push(['Întreabă asistentul despre textul ales', () => intreabaAsistentul(`„${scurt(ales)}”${unde}`, false, de)],
+      ['Explică-mi textul ales', () => intreabaAsistentul(`Explică-mi pe înțeles: „${scurt(ales)}”${unde}`, true, de)], null, ['Copiază', () => copiaza(ales)]);
+  } else if (q) m.push(['Cere explicația asistentului', q.intreaba], ['Copiază întrebarea', () => copiaza(q.querySelector('.q-text').textContent)]);
+  else if (pagina && tinta.closest('#c-foaie')) {
+    const s = cititor.semne.includes(pagina.adresa);
+    m.push(['Întreabă asistentul despre această pagină', () => $('c-intreaba').click()], [s ? 'Scoate semnul de carte' : 'Pune semn de carte', () => $('c-semn').click()],
+      ['Caută în acest curs', () => { lateral(true); fila('cautare'); $('c-cauta').select(); }]);
+  } else if (tinta.closest('#panou-text') && panouAdresa && !panouAdresa.startsWith('chest/'))
+    m.push(['Întreabă asistentul despre această pagină', () => intreabaAsistentul(`Despre pagina ${panouAdresa}: `)], ['Deschide în Cursuri', () => $('b-citeste').click()]);
+  else if (msg && msg.querySelector('.text')) {
+    const b = [...msg.querySelectorAll('.unelte button')];
+    if (msg.classList.contains('user')) m.push(['Copiază întrebarea', () => copiaza(msg.textContent)], ['Pune din nou această întrebare', () => intreabaAsistentul(msg.textContent)]);
+    else if (b.length) m.push(['Copiază răspunsul', () => b[0].click()]);
+  } else if (conv) m.push(['Deschide', () => conv.children[0].click()], ['Redenumește', () => conv.children[1].click()], ['Șterge', () => conv.children[2].click()]);
+  return m;
+}
+function inchideCtx() { $('ctx').hidden = true; }
+document.addEventListener('contextmenu', e => {
+  const m = meniuCtx(e);
+  if (!m) return inchideCtx();
+  e.preventDefault(); ascundePop();
+  if (!m.length) return inchideCtx();
+  const c = $('ctx');
+  c.replaceChildren(...m.map(x => { if (!x) return el('hr'); const b = el('button', '', x[0]); b.setAttribute('role', 'menuitem'); b.onclick = () => { inchideCtx(); x[1](); }; return b; }));
+  c.hidden = false;
+  c.style.left = Math.max(6, Math.min(e.clientX, innerWidth - c.offsetWidth - 6)) + 'px';
+  c.style.top = Math.max(6, Math.min(e.clientY, innerHeight - c.offsetHeight - 6)) + 'px';
+});
+$('ctx').onmousedown = e => e.preventDefault();          // keeps the selection the menu is about
+document.addEventListener('mousedown', e => { if (!$('ctx').contains(e.target)) inchideCtx(); });
+document.addEventListener('scroll', inchideCtx, true);
+addEventListener('blur', inchideCtx); addEventListener('resize', inchideCtx);
 const inaltime = () => { camp.style.height = 'auto'; camp.style.height = camp.scrollHeight + 'px'; butoane(); };
 camp.oninput = inaltime;
 camp.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('compune').requestSubmit(); } };
@@ -417,8 +655,40 @@ $('b-panou').onclick = () => $('panou').hidden = true;
 $('lupa').onclick = () => $('lupa').close();
 $('b-cont').onclick = e => { e.stopPropagation(); $('meniu').hidden = !$('meniu').hidden; };
 document.addEventListener('click', e => { if (!$('meniu').contains(e.target)) $('meniu').hidden = true; });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { $('meniu').hidden = true; if (!document.querySelector('dialog[open]')) $('panou').hidden = true; } });
-$('s-model').onchange = async e => stare.setari = await api('setari', {[cheieModel()]: e.target.value});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { $('meniu').hidden = $('meniu-model').hidden = true; inchideCtx(); if (!document.querySelector('dialog[open]')) $('panou').hidden = true; } });
+// The model is chosen in the question box, as in ChatGPT: #b-model shows it, #meniu-model lists the account's models.
+// #s-model (hidden) keeps the list and the choice.
+const numeModel = o => o ? o.text.replace(/\s*\(.*\)$/, '') : '';
+const notaModel = o => (/\((.*)\)$/.exec(o.text) || [])[1] || '';
+function deseneazaModel() {
+  const o = $('s-model').selectedOptions[0];
+  $('model-nume').textContent = numeModel(o);
+  $('b-model').title = `Modelul care răspunde: ${o ? o.text : ''}. Apăsați pentru a-l schimba.`;
+}
+async function alegeModel(v) {
+  $('meniu-model').hidden = true; $('b-model').setAttribute('aria-expanded', false);
+  if (v === $('s-model').value) return;
+  $('s-model').value = v; deseneazaModel();
+  stare.setari = await api('setari', {[cheieModel()]: v});
+}
+$('b-model').onclick = e => {
+  e.stopPropagation();
+  const m = $('meniu-model');
+  if (!m.hidden) { m.hidden = true; $('b-model').setAttribute('aria-expanded', false); return; }
+  const ales = $('s-model').value;
+  m.replaceChildren(el('div', 'mm-titlu', 'Model'), ...[...$('s-model').options].map(o => {
+    const b = el('button', o.value === ales ? 'activ' : ''); b.type = 'button'; b.setAttribute('role', 'menuitemradio');
+    b.setAttribute('aria-checked', o.value === ales); b.dataset.model = o.value;
+    const t = el('span', 'mm-text'); t.append(el('b', '', numeModel(o)));
+    if (notaModel(o)) t.append(el('small', '', notaModel(o)));
+    b.append(t, svg('M5 12l5 5 9-10')); b.onclick = () => alegeModel(o.value);
+    return b;
+  }));
+  m.hidden = false; $('b-model').setAttribute('aria-expanded', true);
+  (m.querySelector('.activ') || m.querySelector('button')).focus();
+};
+document.addEventListener('click', e => { if (!$('meniu-model').contains(e.target)) { $('meniu-model').hidden = true; $('b-model').setAttribute('aria-expanded', false); } });
+$('s-model').onchange = async e => { deseneazaModel(); stare.setari = await api('setari', {[cheieModel()]: e.target.value}); };
 $('s-furnizor').onchange = e => schimba(e.target.value);
 $('s-tema').onchange = async e => { stare.setari = await api('setari', {tema: e.target.value}); tema(stare.setari.tema); };
 $('b-deconectare').onclick = async () => {

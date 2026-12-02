@@ -12,9 +12,8 @@ class CopilotError(Exception):
     pass
 
 
-def environment(folder, home, ambient=False, extra=None):
-    """folder = course folder, home = Copilot's data folder of this app. Sign-in and questions must see the same account.
-    extra = the ChatGPT relay (chatgpt_relay.py), only when that plan answers."""
+def environment(folder, home, ambient=False):
+    """folder = course folder, home = Copilot's data folder of this app. Sign-in and questions must see the same account."""
     env = {k: v for k, v in os.environ.items()
            if not k.upper().startswith('_PYI') and (ambient or k.upper() not in TOKEN_VARS)}
     if not ambient:
@@ -28,7 +27,6 @@ def environment(folder, home, ambient=False, extra=None):
         env['COPILOT_HOME'] = home
     env['COPILOT_AUTO_UPDATE'] = 'false'
     env['COPILOT_DISABLE_RESUME_AUTO_CD'] = '1'     # an updated program lives in another folder
-    env.update(extra or {})
     return env
 
 
@@ -45,10 +43,12 @@ MESSAGES = {
     'alta': 'A apărut o eroare la GitHub Copilot. Încercați din nou.'}
 CHATGPT_MESSAGES = {
     'expirat': 'Conectarea la ChatGPT a expirat. Deconectați-vă din meniul contului și conectați-vă din nou.',
-    'plan': ('Contul ChatGPT nu permite folosirea abonamentului în această aplicație. Conectați-vă din nou și acceptați folosirea '
-             'planului ChatGPT, sau verificați chatgpt.com/settings/usage.'),
-    'cota': ('S-a atins limita de consum a planului ChatGPT (sau limita acestei aplicații). Verificați la chatgpt.com/settings/usage sau '
+    'plan': ('Contul ChatGPT nu are un plan care include Codex (asistentul folosit de aplicație). Verificați planul la '
+             'chatgpt.com/settings sau alegeți alt abonament din meniul contului.'),
+    'cota': ('S-a atins limita de consum a planului ChatGPT. Încercați mai târziu, verificați la chatgpt.com/settings/usage sau '
              'alegeți alt abonament din meniul contului.'),
+    'sandbox': ('Windows nu a permis asistentului să citească folderul cursurilor (protecția Codex nu a pornit). Reporniți '
+                'aplicația; dacă se repetă, trimiteți jurnalul din meniul contului.'),
     'model': MESSAGES['model'], 'ritm': MESSAGES['ritm'],
     'capabilitate': 'ChatGPT a refuzat cererea: modelul ales nu acceptă ceva din ea. Alegeți alt model din meniul contului.',
     'retea': 'Nu mă pot conecta la ChatGPT. Verificați internetul (sau VPN-ul companiei) și încercați din nou.',
@@ -79,23 +79,25 @@ def kind(err):
 
 
 def chatgpt_kind(err):
-    """Codes: developers.openai.com/siwc/token-sharing-open-source/errors-and-recovery."""
+    """Texts of Codex CLI and of OpenAI's API behind it."""
     low = str(err).lower()
-    if 'usage_limit' in low or 'insufficient_quota' in low:
+    if re.search(r'usage.?limit|insufficient_quota|quota', low):
         return 'cota'
-    if 'plan scope' in low or 'not_eligible' in low or 'chatpass_v2' in low:
+    if 'blocked by policy' in low or 'sandbox' in low:
+        return 'sandbox'
+    if 'not_eligible' in low or 'not supported when using codex with a chatgpt account' in low and 'model' not in low or 'plan' in low and 'upgrade' in low:
         return 'plan'
     if 'unsupported_capability' in low:
         return 'capabilitate'
-    if 'model' in low and re.search(r'not.(available|found)', low):
+    if 'model' in low and re.search(r'not.(available|found|supported)|does not exist', low):
         return 'model'
-    if 'not authenticated' in low or 'invalid_user' in low or re.search(r'\b401\b', low):
+    if re.search(r'not authenticated|not logged in|invalid_user|token.{0,20}(expired|invalid|revoked)|sign in again|\b401\b', low):
         return 'expirat'
     if re.search(r'\b429\b|rate.?limit', low):
         return 'ritm'
     if re.search(r'\b403\b', low):
         return 'plan'
-    if re.search(r'urlopen|dns|getaddrinfo|connect|network|timed out|timeout', low):
+    if re.search(r'urlopen|dns|getaddrinfo|connect|network|timed out|timeout|error sending request', low):
         return 'retea'
     return 'alta'
 

@@ -55,7 +55,7 @@ CASES = [
     ('deviația compasului', ['nav/p1-04', 'cga/10']),
     ('ce este o ortodromă și o loxodromă', ['nav/p1-01', 'nav/p1-05']),
     ('cum se calculează triunghiul vântului', ['nav/p1-08', 'nav/p1-09', 'nav/p1-10']),
-    ('regula 1 la 60', ['nav/p1-10', 'nav/p1-08']),
+    ('regula 1 la 60', ['nav/p2-04/05', 'nav/p1-10', 'nav/p1-08']),
     ('cum funcționează VOR', ['nav/p2-04', 'cga/13']),
     ('ce este NDB și ADF', ['nav/p2-03', 'cga/13']),
     ('câți sateliți sunt necesari pentru GPS', ['nav/p2-07']),

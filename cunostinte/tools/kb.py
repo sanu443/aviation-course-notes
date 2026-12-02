@@ -282,7 +282,11 @@ def load():
         h.update(f.read())
     key = h.hexdigest()
     # Per-user cache in the OS temp directory, so the repository stays free of generated binaries.
-    cache = os.path.join(tempfile.gettempdir(), f'aviation-kb-{hashlib.sha1(KB.encode()).hexdigest()[:10]}.pickle')
+    try:
+        tmp = tempfile.gettempdir()
+    except OSError:     # read-only sandbox (Codex): nothing is writable, but a cache written earlier can still be read
+        tmp = os.environ.get('TEMP') or os.environ.get('TMP') or os.path.dirname(KB)
+    cache = os.path.join(tmp, f'aviation-kb-{hashlib.sha1(KB.encode()).hexdigest()[:10]}.pickle')
     try:
         with open(cache, 'rb') as f:
             data = pickle.load(f)
@@ -436,6 +440,8 @@ def cmd_ask(a):
     data = load()
     queries = [a.query] if isinstance(a.query, str) else a.query
     course = courses(a.course)
+    if course and course - {'savannah', 'chest'}:      # `ulm` holds the exam answers of every AR subject: a course filter keeps it
+        course |= {'ulm'}
     hits = merged(data, queries, course)
     if not hits:
         print('no match — try other words (RO or EN) or `toc`')
@@ -479,7 +485,7 @@ def cmd_ask(a):
     said = ' '.join(u['text'] for u in curated + passages)
     figs = figures_about([u['addr'] for u in passages + curated], said, word_weight(data), ' '.join(queries))
     if figs:
-        out.append('\nFiguri lângă aceste pasaje (copiază rândul în răspuns, sub paragraful pe care îl ilustrează):')
+        out.append('\nFiguri lângă aceste pasaje (doar dacă arată exact ce explici: anunță figura în text, apoi copiază rândul imediat după acel paragraf):')
         out += [f"{fig_md(f)} ({f['addr']})" for f in figs]
     if more:
         out.append('\nAlte pagini posibile: ' + ' · '.join(f'{ad} {clip(leaf_title(ad), 45)}' for ad in more))

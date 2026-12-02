@@ -339,6 +339,7 @@ function pop(x, r) {
   }
   buton(x.nota ? 'Vezi nota' : 'Notă', () => { getSelection().removeAllRanges(); noteaza(x); });
   buton('Întreabă', () => intreabaDespre(x));
+  buton('Explică', () => intreabaDespre(x, true));
   buton('Copiază', () => copiaza(x.text));
   if (x.id) buton('Șterge', () => stergeInsemnare(x.id));
   p.replaceChildren(...copii); p.hidden = false;
@@ -347,13 +348,13 @@ function pop(x, r) {
   p.style.top = (r.top - h - 8 > q.top + 50 ? r.top - h - 8 : Math.min(r.bottom + 8, q.bottom - h - 8)) - q.top + 'px';
 }
 function ascundePop() { $('c-pop').hidden = true; }
-// Opens a conversation with the passage quoted; the reader writes the question.
-function intreabaDespre(x) {
-  const citat = x.text.length > 1500 ? x.text.slice(0, 1500) + '…' : x.text;
-  vedere('chat');
-  camp.value = `„${citat}” (${x.adresa})\n\n${camp.value}`;
-  inaltime(); camp.focus(); camp.setSelectionRange(camp.value.length, camp.value.length); camp.scrollTop = camp.scrollHeight;
+// Opens the conversation with the passage quoted: the reader writes the question, or (acum) asks for an explanation at once.
+function intreabaDespre(x, acum) {
+  getSelection().removeAllRanges();
+  const citat = `„${scurt(x.text)}” (${x.adresa})`;
+  intreabaAsistentul(acum ? `Explică-mi pe înțeles acest fragment din curs: ${citat}` : citat, acum, 'curs');
 }
+$('c-intreaba').onclick = () => pagina && intreabaAsistentul(`Despre pagina „${pagina.lista[pagina.i].titlu}” (${pagina.adresa}): `, false, 'curs');
 const laSelectie = () => setTimeout(() => { const x = pagina && !$('cursuri').hidden && dinSelectie(); if (x) pop(x, x.dreptunghi); }, 0);
 let dinText = false;        // the mouse was pressed in the text
 document.addEventListener('mouseup', e => { if (e.button === 0 && dinText) laSelectie(); dinText = false; });

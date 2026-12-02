@@ -28,7 +28,7 @@ MARK = {'adresa': 'met/10/02', 'inceput': 10, 'sfarsit': 30, 'text': 'douăzeci 
 
 
 def test_contents(lib, k):
-    assert [c['id'] for c in lib.courses] == [s for s in k.kb.SLUGS if s != 'chest']
+    assert [c['id'] for c in lib.courses] == [s for s in k.kb.SLUGS if s not in ('chest', 'ulm')]
     for a in lib.addresses:
         assert ADDR.fullmatch(a) and k.page(a)['text'], a
     nav = next(c for c in lib.courses if c['id'] == 'nav')
@@ -96,7 +96,7 @@ def test_search(lib):
 
 def test_over_http(server):
     r = api(server, 'cursuri')
-    assert len(r['cursuri']) == 11 and r['stare']['insemnari'] == []
+    assert len(r['cursuri']) == 10 and r['stare']['insemnari'] == []
     api(server, 'curs_stare', pagina='met/10/02', pozitie=2.5)
     m = api(server, 'insemnare', **MARK)
     s = api(server, 'cursuri')['stare']

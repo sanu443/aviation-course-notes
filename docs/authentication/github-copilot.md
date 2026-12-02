@@ -22,3 +22,13 @@ Uses the Copilot SDK (`microsoft-copilot-sdk`) over the same `copilot.exe` that 
 `environment` in `app/copilot_runtime.py` removes GitHub tokens, every `COPILOT_*` variable, PATH and Python variables, and sets `COPILOT_HOME` to the app's folder. `--cont-local` (development) keeps this computer's account and settings.
 
 The organization must allow the „Copilot CLI" policy. Error texts: `MESSAGES` and `kind`.
+
+## Details
+
+- `Account.login['stare']` goes `nimic` → `pornire` → `browser` or `cod` (→ `acord`) → `verificare` → `gata` or `eroare`; `eroare` carries `mesaj` (Romanian) and `detalii` (first 600 characters of the technical text). `_login_message` handles expired code, refusal, unreachable host and unsaved account, else `friendly`.
+- `begin_login` cancels an earlier attempt first; `cancel_login` stops one, except during `verificare`, which gets 20 s to finish. The login runs in a temporary SDK session with no tools, deleted afterwards (`forget_session`).
+- `models` lists the account's models without `auto` (the app adds its own „Implicit"). `status` returns `{conectat, cont, gazda}`.
+- Account data: `<data>/copilot/config.json` (name), token in Windows Credential Manager.
+- Error kinds (`kind` in `app/copilot_runtime.py`, texts in `MESSAGES`): `model`, `expirat`, `politica`, `cota`, `ritm`, `licenta`, `retea`, `alta`. `NO_ACCESS` = `expirat`, `politica`, `licenta`. `friendly(err, provider)` picks `MESSAGES` or `CHATGPT_MESSAGES` (via `chatgpt_kind`).
+
+Not implemented: sign-in with a personal access token typed by the user, GitHub Enterprise Server (self-hosted), choosing between several accounts.

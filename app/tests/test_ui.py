@@ -86,7 +86,8 @@ def test_answer(page):
     a = page.locator('.msg:not(.user)')
     expect(a.locator('strong')).to_have_text('QNH')
     assert a.locator('.katex').count() == 1 and '5$ sau 10$' in a.inner_text()
-    assert a.locator('.sursa').all_inner_texts() == ['Meteorologie · 10/02', 'Cunoașterea aeronavei · 09/05']
+    expect(a.locator('.text .sursa')).to_have_text(['Meteorologie › Calări STD (standard), QNH, QFE', 'Cunoașterea generală a aeronavei › Altimetrul'])
+    expect(a.locator('.sursa-carte')).to_have_count(2)
     assert 'Caut mai întâi' not in a.inner_text() and page.locator('.pasi').count() == 0
     expect(page.locator('.conv.activ')).to_contain_text('Ce este QNH?')
     expect(page.locator('#i-text')).to_have_value('')
@@ -152,15 +153,19 @@ def test_figures_named_by_file(page):
     expect(page.locator('#lupa')).to_be_hidden()
 
 
-def test_figures_of_cited_pages(page):
+def test_no_list_of_other_figures(page):
     ask(page, 'FIGURA')
     answered(page)
-    d = page.locator('.figuri')
-    expect(d).to_be_visible()
-    assert d.locator('img').count() == 0
-    d.locator('summary').click()
-    expect(d.locator('img').first).to_be_visible()
-    assert 1 <= d.locator('img').count() <= 6
+    expect(page.locator('.msg .text figure img')).to_have_count(4)
+    assert page.locator('details').count() == 0 and page.locator('.figuri-raspuns').count() == 0
+
+
+def test_question_addresses_are_not_sources(page):
+    page.evaluate("""() => { adaugaRaspuns('Întrebarea face parte din setul oficial. chest/05/01 · *Sursă: met/10/02*');
+      document.getElementById('gol').hidden = true; }""")
+    b = page.locator('.msg .sursa')
+    expect(b).to_have_count(1)
+    expect(b).not_to_contain_text('Chestionar')
 
 
 def test_stop(page):
@@ -168,7 +173,7 @@ def test_stop(page):
     expect(page.locator('.msg .text')).to_contain_text('rând lung', timeout=15000)
     page.locator('#b-opreste').click()
     expect(page.locator('#b-trimite')).to_be_visible(timeout=10000)
-    expect(page.locator('.msg').last).to_contain_text('Răspuns oprit.')
+    expect(page.locator('.msg').last).to_contain_text('Răspunsul a fost oprit.')
     ask(page, 'după oprire')
     expect(page.locator('.msg').last).to_contain_text('Ai întrebat: după oprire', timeout=15000)
 
@@ -276,10 +281,12 @@ def test_conversations(page):
 def test_reopened_conversation_looks_the_same(page):
     ask(page, 'Identic?')
     answered(page)
+    expect(page.locator('.sursa-carte')).to_have_count(2)        # the codes in the text are named by then
     before = page.locator('.msg .text').inner_html()
     page.reload()
     page.locator('.conv button', has_text='Identic?').first.click()
     expect(page.locator('.msg .text')).to_have_count(1)
+    expect(page.locator('.sursa-carte')).to_have_count(2)
     assert page.locator('.msg .text').inner_html() == before
 
 
@@ -294,7 +301,7 @@ def test_menu_theme_model(page):
     page.reload()
     expect(page.locator('html')).to_have_attribute('data-tema', 'dark')
     page.locator('#b-cont').click()
-    page.locator('#s-tema').select_option('auto')
+    page.locator('#s-tema').select_option('light')
     expect(page.locator('html')).to_have_attribute('data-tema', 'light')
     page.locator('main').click()
     expect(page.locator('#meniu')).to_be_hidden()
@@ -533,11 +540,11 @@ def test_course_select_with_the_mouse_over_paragraphs(course):
     shot(course, 'curs-evidentiat')
 
 
-def test_answer_without_pictures_gets_those_of_its_paragraphs(page, server):
+def test_answer_without_pictures_gets_none_added(page, server):
     page.evaluate("""async () => { const d = adaugaRaspuns('Pe cap estic, la accelerare busola arată un viraj spre nord, iar la decelerare spre sud: '
       + 'sunt erorile busolei.\\n\\n*Sursă: nav/p1-04/05*'); document.getElementById('gol').hidden = true; }""")
-    expect(page.locator('.figuri-raspuns img').first).to_be_visible()
-    shot(page, 'figuri-raspuns')
+    expect(page.locator('.msg .surse')).to_be_visible()
+    assert page.locator('.msg .text img').count() == 0
 
 
 def test_course_ask_about_selection(course):
@@ -560,7 +567,46 @@ def test_course_search_bookmark_pages(course):
     assert course.locator('#c-text').inner_text() != before
     expect(course.locator('#c-cuprins button.citit')).not_to_have_count(0)
     course.locator('#c-inapoi').click()
-    expect(course.locator('.c-carte')).to_have_count(11)
+    expect(course.locator('.c-carte')).to_have_count(10)
+
+
+def test_answer_opens_its_source_with_the_paragraph_highlighted(page):
+    ask(page, 'BUSOLA')
+    answered(page)
+    card = page.locator('.surse .sursa-carte')
+    expect(card).to_have_count(1)
+    expect(card).to_contain_text('Navigație')
+    expect(card).to_contain_text('Arată paragraful')
+    expect(page.locator('.msg .text .sursa').first).to_contain_text('Navigație ›')
+    expect(page.locator('#panou')).to_be_visible()                 # opened by itself
+    expect(page.locator('#panou-curs')).to_contain_text('Navigație ›')
+    mark = page.locator('#panou-text .evidentiat')
+    expect(mark).to_have_count(1)
+    expect(mark).to_contain_text('Erorile cauzate de accelerații sunt maxime')
+    expect(mark).to_be_in_viewport()
+    expect(page.locator('#panou-nav')).to_be_visible()
+    assert page.locator('#panou').bounding_box()['width'] >= 560
+    shot(page, 'sursa-evidentiata')
+    page.locator('#b-panou').click()
+    card.click()
+    expect(page.locator('#panou-text .evidentiat')).to_be_in_viewport()
+
+
+def test_panel_width_is_kept(page):
+    ask(page, 'BUSOLA')
+    answered(page)
+    box = page.locator('#panou-maner').bounding_box()
+    page.mouse.move(box['x'] + 4, 300)
+    page.mouse.down()
+    page.mouse.move(560, 300, steps=6)
+    page.mouse.up()
+    w = page.locator('#panou').bounding_box()['width']
+    assert w > 590
+    page.reload()
+    expect(page.locator('#app')).to_be_visible(timeout=20000)
+    page.locator('#lista .conv').first.click()
+    page.locator('.sursa-carte').first.click()
+    assert abs(page.locator('#panou').bounding_box()['width'] - w) < 3
 
 
 def test_source_panel_opens_the_course(page):
@@ -577,6 +623,8 @@ def test_source_panel_opens_the_course(page):
 @pytest.mark.parametrize('dark', [False, True])
 def test_window_sizes(server, browser, w, h, dark):
     server.signed_in = True
+    import main
+    main.set_settings(tema='dark' if dark else 'light')
     ctx = browser.new_context(viewport={'width': w, 'height': h}, color_scheme='dark' if dark else 'light')
     pg = ctx.new_page()
     errors = []
@@ -623,3 +671,367 @@ def test_window_sizes(server, browser, w, h, dark):
         expect(pg.locator('#c-lateral')).to_be_hidden()
     ctx.close()
     assert errors == []
+
+
+# ---- asking without copying by hand: right-click menus, buttons, the way back ----
+def menu(page):
+    return page.locator('#ctx button').all_inner_texts()
+
+
+def test_right_click_on_a_course_selection(course):
+    select_text(course, 'calajul altimetrului')
+    r = course.evaluate('(() => { const r = getSelection().getRangeAt(0).getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()')
+    course.mouse.click(r[0], r[1], button='right')                  # on the chosen words, as a person would
+    expect(course.locator('#ctx')).to_be_visible()
+    assert menu(course) == ['Întreabă asistentul despre textul ales', 'Explică-mi textul ales', 'Evidențiază', 'Adaugă o notă', 'Copiază']
+    shot(course, 'meniu-clic-dreapta')
+    course.locator('#ctx button', has_text='Explică-mi textul ales').click()
+    expect(course.locator('#ctx')).to_be_hidden()
+    expect(course.locator('#mesaje .msg.user')).to_have_text('Explică-mi pe înțeles acest fragment din curs: „calajul altimetrului” (met/10/02)')
+    answered(course)
+    expect(course.locator('#b-inapoi-curs')).to_be_visible()
+    shot(course, 'intrebare-din-curs')
+    course.locator('#b-inapoi-curs').click()                        # back where the reading stopped
+    expect(course.locator('#c-text')).to_be_visible()
+    expect(course.locator('#c-text')).to_contain_text('calajul altimetrului')
+    course.locator('#b-nou').click()
+    expect(course.locator('#b-inapoi-curs')).to_be_hidden()
+
+
+def test_course_pop_explains_at_once(course):
+    select_text(course, 'calajul altimetrului')
+    course.locator('#c-pop button', has_text='Explică').click()
+    expect(course.locator('#mesaje .msg.user')).to_contain_text('„calajul altimetrului” (met/10/02)')
+    answered(course)
+
+
+def test_ask_about_the_open_page(course):
+    course.locator('#c-intreaba').click()
+    expect(course.locator('#chat')).to_be_visible()
+    value = course.locator('#i-text').input_value()
+    assert value.startswith('Despre pagina „') and value.endswith('” (met/10/02): ')
+    expect(course.locator('#i-text')).to_be_focused()
+    course.locator('#b-inapoi-curs').click()
+    course.locator('#c-foaie').click(button='right', position={'x': 30, 'y': 300})
+    assert menu(course)[0] == 'Întreabă asistentul despre această pagină' and 'semn de carte' in menu(course)[1]
+    course.keyboard.press('Escape')
+    expect(course.locator('#ctx')).to_be_hidden()
+
+
+def test_right_click_in_the_conversation(page):
+    ask(page, 'Ce e QNH?')
+    answered(page)
+    page.locator('#mesaje .msg .text').last.click(button='right', position={'x': 8, 'y': 8})
+    assert menu(page) == ['Copiază răspunsul']
+    page.locator('#ctx button').click()
+    assert 'presiunea redusă' in page.evaluate('navigator.clipboard.readText()')
+    page.evaluate("""() => { const p = document.querySelector('#mesaje .msg:not(.user) .text strong'), r = new Range();
+      r.selectNodeContents(p); getSelection().removeAllRanges(); getSelection().addRange(r); }""")
+    page.locator('#mesaje .msg:not(.user) .text strong').click(button='right')
+    assert menu(page) == ['Întreabă asistentul despre textul ales', 'Explică-mi textul ales', 'Copiază']
+    page.locator('#ctx button').first.click()
+    assert page.locator('#i-text').input_value() == '„QNH”\n\n'
+    page.locator('#i-text').click(button='right')                   # a text box keeps the menu of Windows (paste)
+    expect(page.locator('#ctx')).to_be_hidden()
+    page.locator('#i-text').fill('')
+    page.locator('.conv').first.click(button='right')
+    assert menu(page) == ['Deschide', 'Redenumește', 'Șterge']
+    page.mouse.click(600, 300)
+    expect(page.locator('#ctx')).to_be_hidden()
+
+
+@pytest.mark.parametrize('tab,kind', [(None, 'chestionarul oficial al Aeroclubului României'), ('Barza', 'chestionarul neoficial „Teste de la Aerodrom Barza”')])
+def test_ask_about_a_quiz_question_names_its_source(page, tab, kind):
+    page.get_by_role('button', name='Chestionar', exact=True).click()
+    if tab:
+        page.get_by_role('tab', name=tab).click()
+    page.locator('.q-cat summary').first.click()
+    first = page.locator('.q').first
+    first.locator('.q-intreaba').click()
+    sent = page.locator('#mesaje .msg.user').inner_text()
+    assert sent.startswith('Explică-mi întrebarea ') and kind in sent and 'Răspuns indicat: ' in sent and '\na) ' in sent
+    answered(page)
+    page.get_by_role('button', name='Chestionar', exact=True).click()
+    page.locator('.q .q-text').first.click(button='right')
+    assert menu(page) == ['Cere explicația asistentului', 'Copiază întrebarea']
+    shot(page, 'meniu-chestionar' + ('-barza' if tab else ''))
+
+
+def test_asking_from_quiz_or_course_starts_a_new_conversation(page, server):
+    ask(page, 'Ce e QNH?')
+    answered(page)
+    first = page.locator('.conv.activ').inner_text()
+    page.get_by_role('button', name='Chestionar', exact=True).click()
+    page.locator('.q-cat summary').first.click()
+    page.locator('.q .q-intreaba').first.click()
+    answered(page)
+    expect(page.locator('#mesaje .msg.user')).to_have_count(1)          # not a follow-up of „Ce e QNH?"
+    expect(page.locator('.conv.activ')).not_to_have_text(first)
+    if os.path.exists(server.library.path):
+        os.remove(server.library.path)
+    page.locator('#b-cursuri').click()
+    page.locator('.c-carte[data-curs=met]').click()
+    page.locator('#c-intreaba').click()
+    expect(page.locator('#mesaje .msg')).to_have_count(0)
+    expect(page.locator('#gol')).to_be_visible()
+
+
+def test_only_light_and_dark_themes_light_by_default(page):
+    assert [o.get_attribute('value') for o in page.locator('#s-tema option').all()] == ['light', 'dark']
+    page.evaluate("tema('solarized')")                 # a value saved by an older version
+    expect(page.locator('html')).to_have_attribute('data-tema', 'light')
+    import main
+    assert main.settings.__module__ == 'main' and "'tema': 'light'" in open(main.__file__, encoding='utf-8').read()
+
+
+def test_each_course_page_is_named_once_in_an_answer(page):
+    page.evaluate("""() => { adaugaRaspuns('Primul paragraf (met/10/02).\\n\\nAl doilea (met/10/02, cga/09/05).\\n\\n'
+      + 'Al treilea (met/10/02).\\n\\n*Surse: met/10/02, cga/09/05*'); document.getElementById('gol').hidden = true; }""")
+    t = page.locator('.msg .text').last
+    expect(t.locator('.sursa')).to_have_count(2)
+    expect(page.locator('.msg .sursa-carte')).to_have_count(2)
+    assert '()' not in t.inner_text() and 'Surse' not in t.inner_text() and 'Al treilea.' in t.inner_text()
+
+
+def test_model_is_chosen_in_the_question_box(page, server):
+    expect(page.locator('#model-nume')).to_have_text('Implicit')
+    expect(page.locator('#meniu')).to_be_hidden()
+    page.locator('#b-model').click()
+    m = page.locator('#meniu-model')
+    expect(m).to_be_visible()
+    expect(m.locator('button')).to_have_count(2)
+    expect(m.locator('button.activ')).to_contain_text('Implicit')
+    shot(page, 'alege-model')
+    m.locator('button', has_text='Model A').click()
+    expect(m).to_be_hidden()
+    expect(page.locator('#model-nume')).to_have_text('Model A')
+    expect(page.locator('#s-model')).to_have_value('model-a')
+    page.reload()
+    expect(page.locator('#model-nume')).to_have_text('Model A')
+    page.locator('#b-model').click()
+    page.keyboard.press('Escape')
+    expect(page.locator('#meniu-model')).to_be_hidden()
+    page.locator('#b-model').click()
+    page.locator('#meniu-model button', has_text='Implicit').click()
+    expect(page.locator('#model-nume')).to_have_text('Implicit')
+
+
+def test_empty_screen_explains_without_suggesting_questions(page):
+    expect(page.locator('#gol .indiciu')).to_contain_text('clic dreapta')
+    expect(page.locator('#gol')).not_to_contain_text('Savannah')
+    assert page.locator('#chat').get_by_text('documentele oficiale').count() == 0
+    assert page.locator('#gol button').count() == 0
+
+
+# ---- the journal for support ----
+def test_save_the_journal_from_the_menu(page, server, tmp_path, monkeypatch):
+    monkeypatch.setenv('ASISTENT_EXPORT', str(tmp_path))
+    page.locator('#b-cont').click()
+    page.locator('#b-jurnal').click()
+    expect(page.locator('#jurnal-gata')).to_be_visible()
+    expect(page.locator('#jurnal-gata p')).to_contain_text('este pe Desktop')
+    shot(page, 'jurnal-salvat')
+    files = os.listdir(tmp_path)
+    assert len(files) == 1 and files[0].startswith('Asistent-jurnal-')
+    page.locator('#b-jurnal-copiaza').click()
+    expect(page.locator('#b-jurnal-copiaza')).to_have_text('Copiat')
+    assert page.evaluate('navigator.clipboard.readText()').startswith('# Asistent Aeroclubul României: raport de diagnostic')
+    page.locator('#jurnal-gata button.primary').click()
+    expect(page.locator('#jurnal-gata')).to_be_hidden()
+
+
+def test_an_error_offers_the_journal(page, server, tmp_path, monkeypatch):
+    monkeypatch.setenv('ASISTENT_EXPORT', str(tmp_path))
+    ask(page, 'EROARE')
+    answered(page)
+    expect(page.locator('.msg .error')).to_be_visible()
+    assert page.locator('.msg .unelte button').all_inner_texts() == ['Încearcă din nou', 'Salvează Log-ul']
+    shot(page, 'eroare-cu-jurnal')
+    page.locator('.msg .unelte button', has_text='Log-ul').click()
+    expect(page.locator('#jurnal-gata')).to_be_visible()
+    with open(os.path.join(tmp_path, os.listdir(tmp_path)[0]), encoding='utf-8') as f:
+        assert '"ev": "eroare"' in f.read()
+
+
+def test_sign_in_screen_offers_the_journal_and_chatgpt(page, server):
+    server.signed_in = False
+    page.reload()
+    expect(page.locator('#conectare')).to_be_visible(timeout=20000)
+    expect(page.locator('#b-jurnal-conectare')).to_be_visible()
+    expect(page.locator('#b-chatgpt')).to_be_visible()
+    shot(page, 'conectare')
+    server.signed_in = True
+
+
+def test_script_errors_reach_the_journal(server, browser):
+    import json
+    import main
+    ctx = browser.new_context()
+    pg = ctx.new_page()
+    pg.goto(server.url)
+    expect(pg.locator('#app')).to_be_visible(timeout=20000)
+    pg.evaluate("setTimeout(() => { throw new Error('stricat-de-test'); }, 0)")
+    pg.wait_for_timeout(600)
+    ctx.close()
+    with open(main.log.path, encoding='utf-8') as f:
+        assert any(x['ev'] == 'pagina_eroare' and 'stricat-de-test' in x['mesaj'] for x in map(json.loads, f))
+
+
+# ---- ChatGPT plan: usage meter and alerts ----
+def test_chatgpt_usage_meter_and_alerts(page, server):
+    from conftest import wait_for
+    from test_server import api
+    api(server, 'conectare', furnizor='chatgpt')
+    assert wait_for(lambda: api(server, 'conectare_stare')['stare'] == 'gata', 20)
+    acc = server.chatgpt
+    try:
+        api(server, 'setari', model_chatgpt='gpt-x', consum_vazut=[])
+        acc.env['FAKE_CODEX_USAGE'], acc._usage = '[76, 20]', (0, None)
+        page.reload()
+        meter = page.locator('#consum')
+        expect(meter.locator('.fer')).to_have_count(2)
+        expect(meter).to_contain_text('5 ore')
+        expect(meter).to_contain_text('76%')
+        expect(meter.locator('.fer.atentie')).to_have_count(1)
+        alert = page.locator('#alerta-consum')
+        expect(alert).to_be_visible()
+        expect(alert).to_contain_text('76% din limita de 5 ore')
+        expect(page.locator('#s-model option[value="gpt-x-luna"]')).to_have_text('GPT-X-Luna (recomandat, economic)')
+        expect(page.locator('#s-model option[value="auto"]')).to_have_text('Implicit (consum mai mare)')
+        shot(page, 'consum-alerta')
+        page.locator('#b-economic').click()                     # „Treceți la GPT-X-Luna"
+        expect(alert).to_be_hidden()
+        expect(page.locator('#s-model')).to_have_value('gpt-x-luna')
+        assert api(server, 'stare')['setari']['model_chatgpt'] == 'gpt-x-luna'
+        page.reload()                                           # a dismissed alert does not come back for the same threshold
+        expect(meter).to_contain_text('76%')
+        expect(alert).to_be_hidden()
+        acc.env['FAKE_CODEX_USAGE'] = '[92, 20]'                # read again after each answer
+        ask(page, 'Ce e QNH?')
+        answered(page)
+        expect(alert).to_be_visible()
+        expect(alert).to_have_class('critic')
+        expect(alert).to_contain_text('Folosiți deja modelul cel mai economic')
+        expect(page.locator('#b-economic')).to_be_hidden()
+        page.locator('#b-alerta-inchide').click()
+        acc.env['FAKE_CODEX_USAGE'], acc._usage = '[100, 30]', (0, None)
+        page.reload()
+        expect(alert).to_contain_text('Limita planului ChatGPT a fost atinsă')
+    finally:
+        api(server, 'setari', furnizor='github', model_chatgpt='gpt-6-luna', consum_vazut=[])
+        acc.env.pop('FAKE_CODEX_USAGE', None)
+        acc._usage = (0, None)
+    page.reload()
+    expect(page.locator('#plan-chatgpt')).to_be_hidden()
+    expect(page.locator('#alerta-consum')).to_be_hidden()
+
+
+# ---- sidebar: brand, width, search in messages ----
+def test_brand_is_only_the_name(page):
+    expect(page.locator('.marca b')).to_have_text('Asistent Aeroclubul României')
+    assert 'Asistent de instruire' not in page.content()
+
+
+def drag(page, handle, to_x):
+    box = page.locator(handle).bounding_box()
+    y = box['y'] + box['height'] / 2
+    page.mouse.move(box['x'] + box['width'] / 2, y)
+    page.mouse.down()
+    page.mouse.move(to_x, y, steps=8)
+    page.mouse.up()
+
+
+def test_sidebar_width_is_dragged_clamped_kept_and_reset(page):
+    w0 = page.locator('#bara').bounding_box()['width']
+    drag(page, '#bara-maner', 400)
+    w = page.locator('#bara').bounding_box()['width']
+    assert abs(w - 400) < 8 and w > w0
+    drag(page, '#bara-maner', 900)
+    assert abs(page.locator('#bara').bounding_box()['width'] - 480) < 2
+    drag(page, '#bara-maner', 10)
+    assert abs(page.locator('#bara').bounding_box()['width'] - 220) < 2
+    drag(page, '#bara-maner', 350)
+    assert page.evaluate("localStorage.getItem('bara-latime')") is not None
+    w = page.locator('#bara').bounding_box()['width']
+    page.reload()
+    expect(page.locator('#app')).to_be_visible(timeout=20000)
+    assert abs(page.locator('#bara').bounding_box()['width'] - w) < 3
+    no_sideways_scroll(page)
+    page.locator('#bara-maner').dblclick()
+    assert abs(page.locator('#bara').bounding_box()['width'] - w0) < 3
+    assert page.evaluate("localStorage.getItem('bara-latime')") is None
+
+
+def test_sidebar_handle_is_hidden_on_narrow_windows(page):
+    page.set_viewport_size({'width': 800, 'height': 700})
+    expect(page.locator('#bara-maner')).to_be_hidden()
+
+
+def test_search_finds_words_inside_messages(page):
+    ask(page, 'BUSOLA')
+    answered(page)
+    ask(page, 'altceva')
+    answered(page)
+    search = page.locator('#i-cauta')
+    search.fill('ACCELERAȚI capurile')          # only in the answer; case and diacritics do not matter
+    rows = page.locator('.conv')
+    expect(page.locator('.conv small.fragment').first).to_be_visible()      # the search has answered (it waits 200 ms)
+    expect(page.locator('.conv', has_text='altceva')).to_have_count(0)      # the list may hold older BUSOLA conversations
+    n = rows.count()
+    assert n >= 1
+    expect(page.locator('.conv small.fragment')).to_have_count(n)
+    expect(page.locator('.conv small.fragment').first).to_contain_text('accelera')
+    search.fill('accelerati est')
+    expect(page.locator('.conv small.fragment').first).to_be_visible()
+    search.fill('accelerati cuvantinexistent')
+    expect(page.locator('#lista p.gol')).to_have_text('Nicio conversație nu conține aceste cuvinte.')
+    expect(page.locator('.conv')).to_have_count(0)
+    search.fill('')
+    expect(page.locator('.conv').first).to_be_visible()
+    expect(page.locator('.conv small.fragment')).to_have_count(0)
+
+
+# ---- crash notice, log folder ----
+def crashed_page(server, browser):
+    ctx = browser.new_context(viewport={'width': 1240, 'height': 820})
+    pg = ctx.new_page()
+    pg.goto(server.url)
+    return ctx, pg
+
+
+@pytest.mark.parametrize('button, saves', [('Nu acum', False), ('Salvează Log-ul', True)])
+def test_crash_notice(server, browser, tmp_path, monkeypatch, button, saves):
+    import main
+    from test_server import api
+    monkeypatch.setenv('ASISTENT_EXPORT', str(tmp_path))
+    monkeypatch.setattr(main.log, 'previous', {'run': 'x'})
+    ctx, pg = crashed_page(server, browser)
+    try:
+        expect(pg.locator('#cadere')).to_be_visible(timeout=20000)
+        pg.locator('#cadere button', has_text=button).click()
+        expect(pg.locator('#cadere')).to_be_hidden()
+        if saves:
+            expect(pg.locator('#jurnal-gata')).to_be_visible(timeout=10000)
+            assert len(os.listdir(tmp_path)) == 1
+        else:
+            pg.wait_for_timeout(500)
+            expect(pg.locator('#jurnal-gata')).to_be_hidden()
+            assert os.listdir(tmp_path) == []
+        assert not main.log.previous                      # answered once, not offered again
+        assert api(server, 'stare')['cadere'] is False
+    finally:
+        ctx.close()
+
+
+def test_no_crash_notice_normally(page):
+    expect(page.locator('#cadere')).to_be_hidden()
+
+
+def test_log_folder_menu_item(page, tmp_path, monkeypatch):
+    monkeypatch.setenv('ASISTENT_EXPORT', str(tmp_path))
+    page.locator('#b-cont').click()
+    expect(page.locator('#b-jurnal-folder')).to_have_text('Folderul cu log-uri')
+    with page.expect_response(lambda r: r.url.endswith('/api/jurnal_folder')) as r:
+        page.locator('#b-jurnal-folder').click()
+    assert r.value.json()['folder']
+    expect(page.locator('#meniu')).to_be_hidden()

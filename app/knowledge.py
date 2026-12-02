@@ -17,6 +17,8 @@ import argparse, difflib, hashlib, json, pickle, shutil, tempfile, types, unicod
 from collections import defaultdict  # noqa: F401
 
 IMG = re.compile(r'!\[([^\]]*)\]\(([^)]+)\)')
+BLOCKS = re.compile(r'\n\s*\n')     # a page's blocks (paragraph, list, table); app.js splits the same way
+CAPTION = re.compile(r'\W*Fig(ura|\.)?\s*\d', re.I)
 ADDR = re.compile(r'\b(cga|com|la|met|nav|po|ppz|pu|pz|savannah|ulm|chest)/((?:p\d-)?\d\d)/(\d\d)\b')
 FIG_WORDS = {'fig', 'figur', 'figu', 'foto'}
 LOGO = '935eed7a'           # the emblem in every course header
@@ -136,6 +138,7 @@ class Knowledge:
                 path = self.kb.leaf_path(addr)
                 course = next(c for c in self.kb.COURSES if c[0] == m[1])[2]
                 title = self.kb.leaf_title(addr)
+                chapter = self.kb.resolve(addr.rsplit('/', 1)[0])[2]['title']
         except (SystemExit, LookupError, StopIteration, ValueError):
             return None
         with open(path, encoding='utf-8') as f:
@@ -149,7 +152,45 @@ class Knowledge:
             if not (x.startswith('🧭') or x.startswith('> Sursă:')):
                 out.append(re.sub(r'(?<!!)\[([^\]]+)\]\((?!https?:|fig:)[^)]*\)', r'\1', x))   # links between files
             i += 1
-        return {'adresa': addr, 'titlu': title, 'curs': course, 'text': '\n'.join(out).strip()}
+        return {'adresa': addr, 'titlu': title, 'curs': course, 'capitol': chapter, 'text': '\n'.join(out).strip()}
+
+    # ---- where in a page an answer comes from --------------------------------------------------------------
+    def passages(self, addr, answer, most=5):
+        """The page, with the blocks it was split into (BLOCKS, as app.js splits it) that the answer was written from.
+
+        A block counts when most of its weighted words are in the answer, or in one paragraph of the answer
+        (the shorter of the two counts). `sectiune` = the heading above the first one."""
+        p = self.page(addr)
+        if not p:
+            return None
+        blocks = BLOCKS.split(p['text'])
+        with self._lock:
+            if self._weight is None:
+                self._weight = self.kb.word_weight(self.kb.load())
+        mass = self._mass
+
+        def words(s):
+            return {t for t in self.kb.tokens(s) if not t.isdigit()}
+        parts = [b for b in (words(ADDR.sub(' ', x)) for x in re.split(r'\n\s*\n|\n(?=[-*\d])', answer)) if len(b) > 3]
+        said = set().union(*parts) if parts else set()
+        scored = []
+        for i, b in enumerate(blocks):
+            if b.lstrip().startswith(('#', '![')) or CAPTION.match(b.strip()):
+                continue
+            t = words(IMG.sub(' ', b))
+            if len(t) < 5:
+                continue
+            s = mass(t & said) / mass(t)
+            for a in parts:
+                common = t & a
+                if len(common) > 2:
+                    s = max(s, mass(common) / min(mass(t), mass(a)))
+            scored.append((s, i))
+        scored.sort(key=lambda x: (-x[0], x[1]))
+        best = sorted([i for s, i in scored if s >= 0.5][:most] or [i for s, i in scored[:1] if s >= 0.35])
+        heads = [b.strip().lstrip('#').strip(' *') for b in blocks[:best[0]] if b.lstrip().startswith('#')] if best else []
+        section = heads[-1] if heads else ''
+        return {**p, 'evidentiate': best, 'sectiune': '' if section == p['titlu'] else section}
 
     @staticmethod
     def _block_end(lines, i):

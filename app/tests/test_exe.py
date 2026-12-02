@@ -181,8 +181,11 @@ def test_window_and_sections(start):
     assert app.close()
     time.sleep(1)
     assert app.children() == []                     # nothing left running
-    log = os.path.join(app.data, 'jurnal.txt')
-    assert not os.path.exists(log), open(log, encoding='utf-8').read()
+    log = os.path.join(app.data, 'jurnal', 'jurnal.jsonl')
+    with open(log, encoding='utf-8') as f:                  # the journal tells a start without trouble
+        events = [json.loads(x) for x in f]
+    assert [e for e in events if 'ero' in e['ev'] or 'esuat' in e['ev']] == [] and events[0]['ev'] == 'pornire'
+    assert next(e for e in events if e['ev'] == 'verificare_cursuri')['ok']
 
 
 def test_started_twice(start):
@@ -262,7 +265,7 @@ def test_real_question_in_the_window(start):
     p.keyboard.press('Enter')
     expect(p.locator('#b-opreste')).to_be_visible()
     expect(p.locator('#b-opreste')).to_be_hidden(timeout=180000)
-    assert 'QFE' in p.locator('.msg .text').last.inner_text()
+    assert 'QFE' in p.locator('.msg').last.inner_text()          # the answer; figures under it are a .text block too
     conv = os.listdir(os.path.join(app.data, 'conversatii'))
     assert len(conv) == 1
     assert app.close() and app.children() == []
@@ -275,7 +278,57 @@ def test_closed_while_answering(start):
     expect(p.locator('#app')).to_be_visible(timeout=90000)
     p.locator('#i-text').fill('Explică pe larg, în 1500 de cuvinte, toate tipurile de ceață.')
     p.keyboard.press('Enter')
-    expect(p.locator('.pasi')).to_contain_text(re.compile('Caut|Citesc|Consult|Scriu'), timeout=90000)
+    expect(p.locator('.pasi')).to_contain_text(re.compile('Caut|Citesc|Consult|redactează|analizează'), timeout=90000)
     assert app.close()
     time.sleep(2)
     assert app.children() == []
+
+
+# ---- the launcher's own diagnostic report (works when the program cannot start or has crashed) ----
+def reports(folder):
+    return sorted(f for f in os.listdir(folder) if f.startswith('Asistent-jurnal-') and f.endswith('.txt'))
+
+
+def fake_journal(data):
+    j = os.path.join(data, 'jurnal')
+    os.makedirs(j)
+    with open(os.path.join(j, 'jurnal.jsonl'), 'w', encoding='utf-8') as f:
+        for i in range(3):
+            f.write(json.dumps({'ev': 'proba', 'n': i}) + '\n')
+    with open(os.path.join(j, 'cadere-python.txt'), 'w', encoding='utf-8') as f:
+        f.write('Fatal "Python" error\n  File "x.py", line 1 \\ ă\n')
+
+
+def test_launcher_writes_the_report_on_request(tmp_path):
+    data, out = str(tmp_path / 'date'), str(tmp_path / 'raport')
+    fake_journal(data)
+    r = subprocess.run([EXE, '--jurnal'], env=clean_env(ASISTENT_DATE=data, ASISTENT_EXPORT=out, ASISTENT_FARA_DIALOG='1'), timeout=60)
+    assert r.returncode == 0
+    files = reports(out)
+    assert len(files) == 1
+    with open(os.path.join(out, files[0]), encoding='utf-8') as f:
+        lines = f.read().splitlines()
+    assert lines[0].startswith('# Asistent Aeroclubul României: raport de diagnostic')
+    events = [json.loads(x) for x in lines if not x.startswith('#')]
+    assert events[0]['ev'] == 'lansator' and events[0]['cod'] is None
+    assert events[1] == {'ev': 'fisier', 'nume': 'cadere-python.txt', 'text': 'Fatal "Python" error\n  File "x.py", line 1 \\ ă'}
+    assert [e['n'] for e in events if e['ev'] == 'proba'] == [0, 1, 2]
+
+
+def test_launcher_reports_a_crash(start, tmp_path):
+    out = str(tmp_path / 'raport')
+    app = start(ASISTENT_EXPORT=out, ASISTENT_FARA_DIALOG='1')
+    expect(app.page.locator('#app')).to_be_visible(timeout=90000)
+    app.browser.close()
+    subprocess.run(['taskkill', '/F', '/PID', str(app.pid)], capture_output=True)
+    end = time.time() + 60
+    while time.time() < end and not (os.path.isdir(out) and reports(out)):
+        time.sleep(0.5)
+    assert os.path.isdir(out) and len(reports(out)) == 1
+    with open(os.path.join(out, reports(out)[0]), encoding='utf-8') as f:
+        events = [json.loads(x) for x in f.read().splitlines() if not x.startswith('#')]
+    assert events[0]['ev'] == 'lansator' and events[0]['cod'] not in (None, 0)
+    assert any(e['ev'] == 'fisier' and e['nume'] == 'lansator.txt' and 'codul' in e['text'] for e in events)
+    with open(os.path.join(app.data, 'jurnal', 'lansator.txt'), encoding='utf-8') as f:
+        assert 'codul' in f.read()
+    app.errors.clear()          # the page died with the process

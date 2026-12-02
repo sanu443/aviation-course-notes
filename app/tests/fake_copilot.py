@@ -58,6 +58,10 @@ elif 'FIGURA' in prompt:
         'Generală a Aeronavei - Ed.2 2024/ceacc532e2a10e3ab8d1c08c44c1a524_img.jpg`\n\nsau '
         'AR-NCN-ATO/401fe9e8dac2a2e82e8bd3be55e6d832_img.jpg\n\n![lipsa](kb/ffffffffffffffffffffffffffffffff_img.jpg)\n\n'
         '[Altă figură](<../AR-NCN-ATO/c85b57b2414f341860dfc338e1cf2509_img.jpg>)\n\n*Sursă: nav/p1-04/05*')
+elif 'BUSOLA' in prompt:
+    say('Pe cap est sau vest busola greșește când accelerați: „Erorile cauzate de accelerații sunt maxime atunci când aeronava se '
+        'deplasează pe capurile magnetice est (090) sau vest (270) și zero atunci când se afla pe capurile magnetice nord (360) '
+        'sau sud (180).” (nav/p1-04/05)\n\n*Surse: nav/p1-04/05*')
 elif 'LUNG' in prompt:
     say('\n\n'.join(f'Paragraful {i} ' + 'cuvânt ' * 30 for i in range(60)) + '\n\n*Sursă: met/10/02*', 400)
 elif 'URIAS' in prompt:
